@@ -6,9 +6,13 @@
 //
 // No dependencies: paste this file into a Cloudflare Worker in the dashboard, or deploy with wrangler.
 // The papers come from https://expert.wiki/<slug>/corpus.json, built by tools/build_experts.py.
+// With an AI binding (see wrangler.toml) and /<slug>/embeddings.json, built by tools/build_embeddings.py,
+// questions are matched to papers by meaning as well as by shared words.
 
 const SLUG = /^[a-z]+(-[a-z]+)+$/;
 const MAX_PAPERS = 40; // larger corpora are narrowed to the most relevant papers first
+const SEM_SLOTS = 30; // of those, how many are picked by meaning; the rest by shared words
+const EMBED_MODEL = "@cf/baai/bge-small-en-v1.5"; // same weights as tools/build_embeddings.py
 const STOP = new Set("a an and are as at be by can do does for from how in is it of on or that the this to was what when which who why with you your about his her their they there these those has have had not".split(" "));
 
 const words = (s) => (String(s).toLowerCase().match(/[a-z0-9+\-]{2,}/g) || []).filter((w) => !STOP.has(w));
@@ -27,8 +31,8 @@ function cors(env, req) {
 const json = (body, status, headers) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", ...headers } });
 
-async function loadCorpus(env, slug, ctx) {
-  const url = `${env.SITE_URL || "https://expert.wiki"}/${slug}/corpus.json`;
+async function loadJson(env, path, ctx) {
+  const url = `${env.SITE_URL || "https://expert.wiki"}/${path}`;
   const cache = caches.default;
   let res = await cache.match(url);
   if (!res) {
@@ -41,8 +45,36 @@ async function loadCorpus(env, slug, ctx) {
   return res.json();
 }
 
-// Keep the papers that share the most words with the question (simple BM25-style score).
-function narrow(papers, question) {
+// What narrow() needs to rank by meaning: the abstracts' vectors and the question embedded with the same
+// model. Returns null if either is missing, and narrow() then ranks by shared words alone.
+async function semantic(env, slug, question, ctx) {
+  if (!env.AI) return null;
+  try {
+    const [emb, out] = await Promise.all([
+      loadJson(env, `${slug}/embeddings.json`, ctx),
+      env.AI.run(EMBED_MODEL, { text: [question], pooling: "cls" }),
+    ]);
+    const qvec = out?.data?.[0];
+    if (!emb || !EMBED_MODEL.endsWith("/" + emb.model) || !qvec || qvec.length !== emb.dim) return null;
+    return { ...decodeEmbeddings(emb), qvec };
+  } catch (err) {
+    console.error("embedding error", err?.message);
+    return null;
+  }
+}
+
+// embeddings.json holds one int8 vector per paper, base64-encoded; row i belongs to paper ids[i].
+function decodeEmbeddings(emb) {
+  const bin = atob(emb.vectors);
+  const vecs = new Int8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) vecs[i] = bin.charCodeAt(i);
+  return { vecs, dim: emb.dim, row: new Map(emb.ids.map((id, i) => [id, i])) };
+}
+
+// Keep the papers most relevant to the question. Without `sem`: the papers that share the most words
+// with it (simple BM25-style score). With `sem`: the SEM_SLOTS papers closest in meaning, so a question
+// in everyday words finds papers written in technical words, then the best word matches.
+function narrow(papers, question, sem) {
   if (papers.length <= MAX_PAPERS) return papers;
   const q = words(question);
   const docs = papers.map((p) => words(`${p.title} ${p.title} ${p.abstract || ""}`));
@@ -57,7 +89,25 @@ function narrow(papers, question) {
     return { p, s, i };
   });
   scored.sort((a, b) => b.s - a.s || a.i - b.i);
-  return scored.slice(0, MAX_PAPERS).map((x) => x.p);
+  if (!sem) return scored.slice(0, MAX_PAPERS).map((x) => x.p);
+
+  const { vecs, dim, row, qvec } = sem;
+  const byMeaning = [];
+  papers.forEach((p, i) => {
+    const r = row.get(p.id);
+    if (r === undefined) return; // no vector yet: the paper can still get in by words
+    let s = 0;
+    for (let j = 0, o = r * dim; j < dim; j++) s += vecs[o + j] * qvec[j];
+    byMeaning.push({ p, s, i });
+  });
+  byMeaning.sort((a, b) => b.s - a.s || a.i - b.i);
+  const picked = new Set(byMeaning.slice(0, SEM_SLOTS).map((x) => x.p));
+  // Fill the remaining places with word matches, then with whatever ranks next.
+  for (const x of [...scored.filter((x) => x.s > 0), ...byMeaning, ...scored]) {
+    if (picked.size >= MAX_PAPERS) break;
+    picked.add(x.p);
+  }
+  return [...picked];
 }
 
 // Expert panel review: critique a submitted abstract or proposal against one expert's published findings.
@@ -91,9 +141,12 @@ export default {
     const question = String((review ? body.text : body.question) || "").trim().slice(0, review ? 8000 : 600);
     if (!SLUG.test(slug) || !question) return json({ error: review ? "Need expert and text" : "Need expert and question" }, 400, h);
 
-    const corpus = await loadCorpus(env, slug, ctx);
+    const corpus = await loadJson(env, `${slug}/corpus.json`, ctx);
     if (!corpus) return json({ error: "Unknown expert" }, 404, h);
-    const papers = narrow(corpus.papers.filter((p) => p.abstract), question);
+    const all = corpus.papers.filter((p) => p.abstract);
+    // Review text is long and already in the papers' vocabulary, so shared words are enough there.
+    const sem = !review && all.length > MAX_PAPERS ? await semantic(env, slug, question, ctx) : null;
+    const papers = narrow(all, question, sem);
 
     const documents = papers.map((p, i) => ({
       type: "document",
