@@ -9,7 +9,7 @@ ALLOWED_ORIGINS = "https://expert.wiki,https://www.expert.wiki"
 MODEL = "claude-opus-5-5"
 EFFORT = "low"
 
-# Workers AI embeds each question so it can be matched to papers by meaning
+# Workers AI, used to embed the question
 [ai]
 binding = "AI"
 

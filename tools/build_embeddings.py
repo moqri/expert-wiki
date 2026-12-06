@@ -1,22 +1,20 @@
 #!/usr/bin/env python3
-"""Precompute abstract embeddings so the Ask box can match meaning, not only words.
+"""Build abstract embeddings for the Ask box.
 
     pip install sentence-transformers
     python3 tools/build_embeddings.py                      # every expert
     python3 tools/build_embeddings.py henrik-zetterberg    # one expert
-    python3 tools/build_embeddings.py --questions worker/test/questions.json
+    python3 tools/build_embeddings.py --questions worker/test/question_vectors.json
 
 Writes /<slug>/embeddings.json next to corpus.json. The Worker embeds the
-visitor's question with the same model (Workers AI, cls pooling) and ranks the
-abstracts by similarity, so "working out" finds papers that say "physical
-exercise". See worker/README.md.
+question with the same model and uses these to find papers by meaning
+(see worker/README.md).
 
-Run it after papers.json changes. Only new or changed abstracts are embedded;
-the rest are reused from the existing file. A paper without a vector still
-works: the Worker ranks it by word overlap alone.
+Run it again when papers.json changes. Abstracts that didn't change are not
+embedded again.
 
---questions fills in "vector" for each entry of a {"questions": [{"question": ...}]}
-file, for tests and evals that run without Workers AI.
+--questions adds a "vector" to each question in the given file. The tests
+use it, since they can't call Workers AI.
 """
 import base64
 import hashlib
@@ -26,16 +24,16 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 EXPERTS = ROOT / "experts"
-MODEL = "BAAI/bge-small-en-v1.5"   # same weights as EMBED_MODEL in worker/src/index.js
+MODEL = "BAAI/bge-small-en-v1.5"   # must match EMBED_MODEL in worker/src/index.js
 DIM = 384
-SCALE = 127                        # unit vectors are stored as int8: round(x * 127)
-MAX_PAPERS = 40                    # as in the Worker: smaller corpora are sent whole, no ranking needed
+SCALE = 127                        # vectors are saved as int8
+MAX_PAPERS = 40                    # same as the Worker, smaller corpora need no ranking
 
 _model = None
 
 
 def embed(texts):
-    """One unit-length vector per text."""
+    """Normalized vectors, one per text."""
     global _model
     if _model is None:
         from sentence_transformers import SentenceTransformer
@@ -44,7 +42,7 @@ def embed(texts):
 
 
 def text_of(p):
-    # The same text the Worker gives Claude for this paper.
+    # same text the Worker sends to Claude
     return f"{p['title']}\n\n{p['abstract']}"
 
 
@@ -59,7 +57,7 @@ def build(slug):
         out.unlink(missing_ok=True)
         return f"{len(papers)} abstracts, sent whole, no embeddings needed"
 
-    # Reuse vectors of unchanged abstracts, keyed by a hash of the embedded text.
+    # keep the old vectors for abstracts that didn't change
     old = {}
     if out.exists():
         prev = json.loads(out.read_text())
@@ -79,9 +77,9 @@ def build(slug):
     blob = b"".join(new.get(h) or old[h] for h in hashes)
     out.write_text(json.dumps({
         "model": MODEL.split("/")[-1], "pooling": "cls", "dim": DIM, "scale": SCALE,
-        "ids": [p["id"] for p in papers],        # row i of vectors belongs to paper ids[i]
+        "ids": [p["id"] for p in papers],        # row i is paper ids[i]
         "hashes": hashes,
-        "vectors": base64.b64encode(blob).decode(),   # int8, len(ids) x dim, row-major
+        "vectors": base64.b64encode(blob).decode(),   # int8, one row per paper
     }, separators=(",", ":")))
     return f"{len(papers)} abstracts, {len(todo)} embedded, {len(papers) - len(todo)} reused"
 

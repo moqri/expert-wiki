@@ -6,13 +6,13 @@
 //
 // No dependencies: paste this file into a Cloudflare Worker in the dashboard, or deploy with wrangler.
 // The papers come from https://expert.wiki/<slug>/corpus.json, built by tools/build_experts.py.
-// With an AI binding (see wrangler.toml) and /<slug>/embeddings.json, built by tools/build_embeddings.py,
-// questions are matched to papers by meaning as well as by shared words.
+// Papers are also matched by meaning when the AI binding and /<slug>/embeddings.json
+// (from tools/build_embeddings.py) are available.
 
 const SLUG = /^[a-z]+(-[a-z]+)+$/;
 const MAX_PAPERS = 40; // larger corpora are narrowed to the most relevant papers first
-const SEM_SLOTS = 30; // of those, how many are picked by meaning; the rest by shared words
-const EMBED_MODEL = "@cf/baai/bge-small-en-v1.5"; // same weights as tools/build_embeddings.py
+const SEM_SLOTS = 30; // how many of the 40 are picked by meaning
+const EMBED_MODEL = "@cf/baai/bge-small-en-v1.5"; // must match tools/build_embeddings.py
 const STOP = new Set("a an and are as at be by can do does for from how in is it of on or that the this to was what when which who why with you your about his her their they there these those has have had not".split(" "));
 
 const words = (s) => (String(s).toLowerCase().match(/[a-z0-9+\-]{2,}/g) || []).filter((w) => !STOP.has(w));
@@ -45,8 +45,8 @@ async function loadJson(env, path, ctx) {
   return res.json();
 }
 
-// What narrow() needs to rank by meaning: the abstracts' vectors and the question embedded with the same
-// model. Returns null if either is missing, and narrow() then ranks by shared words alone.
+// Loads the paper vectors and embeds the question. Returns null if either fails,
+// then narrow() uses words only.
 async function semantic(env, slug, question, ctx) {
   if (!env.AI) return null;
   try {
@@ -63,7 +63,7 @@ async function semantic(env, slug, question, ctx) {
   }
 }
 
-// embeddings.json holds one int8 vector per paper, base64-encoded; row i belongs to paper ids[i].
+// Vectors are stored as base64 int8, one row per paper, in the same order as ids.
 function decodeEmbeddings(emb) {
   const bin = atob(emb.vectors);
   const vecs = new Int8Array(bin.length);
@@ -71,9 +71,8 @@ function decodeEmbeddings(emb) {
   return { vecs, dim: emb.dim, row: new Map(emb.ids.map((id, i) => [id, i])) };
 }
 
-// Keep the papers most relevant to the question. Without `sem`: the papers that share the most words
-// with it (simple BM25-style score). With `sem`: the SEM_SLOTS papers closest in meaning, so a question
-// in everyday words finds papers written in technical words, then the best word matches.
+// Keep the most relevant papers: first the SEM_SLOTS closest in meaning (if we have vectors),
+// then the ones that share the most words with the question (simple BM25-style score).
 function narrow(papers, question, sem) {
   if (papers.length <= MAX_PAPERS) return papers;
   const q = words(question);
@@ -95,14 +94,14 @@ function narrow(papers, question, sem) {
   const byMeaning = [];
   papers.forEach((p, i) => {
     const r = row.get(p.id);
-    if (r === undefined) return; // no vector yet: the paper can still get in by words
+    if (r === undefined) return; // no vector for this paper
     let s = 0;
     for (let j = 0, o = r * dim; j < dim; j++) s += vecs[o + j] * qvec[j];
     byMeaning.push({ p, s, i });
   });
   byMeaning.sort((a, b) => b.s - a.s || a.i - b.i);
   const picked = new Set(byMeaning.slice(0, SEM_SLOTS).map((x) => x.p));
-  // Fill the remaining places with word matches, then with whatever ranks next.
+  // fill the rest with word matches
   for (const x of [...scored.filter((x) => x.s > 0), ...byMeaning, ...scored]) {
     if (picked.size >= MAX_PAPERS) break;
     picked.add(x.p);
@@ -144,7 +143,7 @@ export default {
     const corpus = await loadJson(env, `${slug}/corpus.json`, ctx);
     if (!corpus) return json({ error: "Unknown expert" }, 404, h);
     const all = corpus.papers.filter((p) => p.abstract);
-    // Review text is long and already in the papers' vocabulary, so shared words are enough there.
+    // Review text is long and technical, word matching is enough there.
     const sem = !review && all.length > MAX_PAPERS ? await semantic(env, slug, question, ctx) : null;
     const papers = narrow(all, question, sem);
 

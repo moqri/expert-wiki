@@ -1,9 +1,8 @@
-// Retrieval test for issue #89: a question in everyday words should find the same papers as the
-// technical version. Run from the repo root or from worker/:  node --test
+// Test for issue #89: everyday and technical wording should find the same papers.
+// Run: node --test (in worker/)
 //
-// Reads the built /henrik-zetterberg/corpus.json and embeddings.json. The Worker embeds the question
-// with Workers AI; here the two question vectors come from question_vectors.json, made with the same
-// model by:  python3 tools/build_embeddings.py --questions worker/test/question_vectors.json
+// Tests can't call Workers AI, so the question vectors are saved in question_vectors.json.
+// Rebuild with: python3 tools/build_embeddings.py --questions worker/test/question_vectors.json
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -11,8 +10,7 @@ import vm from "node:vm";
 
 const read = (path) => fs.readFileSync(new URL(`../../${path}`, import.meta.url), "utf8");
 
-// index.js has no named exports (it can be pasted into the Cloudflare dashboard as it is),
-// so run it in a sandbox and pick out the functions under test.
+// narrow() isn't exported, so load index.js in a sandbox.
 const sandbox = vm.createContext({ atob });
 vm.runInContext(read("worker/src/index.js").replace(/^export default/m, "const worker =") +
   "\n;globalThis.api = { narrow, decodeEmbeddings, MAX_PAPERS };", sandbox);
@@ -22,10 +20,10 @@ const papers = JSON.parse(read("henrik-zetterberg/corpus.json")).papers.filter((
 const embeddings = decodeEmbeddings(JSON.parse(read("henrik-zetterberg/embeddings.json")));
 const vectors = Object.fromEntries(JSON.parse(read("worker/test/question_vectors.json")).questions.map((q) => [q.question, q.vector]));
 
-// The two questions from issue #89.
+// The two questions from the issue.
 const EVERYDAY = "Does working out help prevent dementia?";
 const TECHNICAL = "Does physical exercise affect Alzheimer's biomarkers?";
-// The papers both should find: those whose title names exercise, physical activity or fitness.
+// Papers with exercise, physical activity or fitness in the title.
 const expected = papers.filter((p) => /exercis|physical activity|fitness/i.test(p.title));
 
 const found = (question, sem) => {
@@ -50,7 +48,7 @@ test("technical words find the exercise papers", () => {
 });
 
 test("without embeddings it falls back to word matching", () => {
-  // The state before the fix, and what the Worker does when Workers AI or embeddings.json is unavailable.
+  // same as before the fix, and what happens when Workers AI is down
   assert.ok(found(TECHNICAL, null) >= 0.75 * expected.length);
   assert.ok(found(EVERYDAY, null) < withMeaning(EVERYDAY));
 });
