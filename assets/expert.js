@@ -206,13 +206,16 @@
 
   var localSearch = function (q) {
     return corpus().then(function (c) {
-      var qw = words(q), N = c.papers.length, df = {};
+      // Same abstract requirement as narrow() in worker/src/index.js: a paper with no
+      // abstract can only match on its title, and then has no sentence to quote.
+      var papers = c.papers.filter(function (p) { return p.abstract; });
+      var qw = words(q), N = papers.length, df = {};
       if (!qw.length) return [];
-      c.papers.forEach(function (p) {
+      papers.forEach(function (p) {
         p._w = words(p.title + ' ' + p.title + ' ' + (p.abstract || ''));
         var seen = {}; p._w.forEach(function (w) { if (!seen[w]) { seen[w] = 1; df[w] = (df[w] || 0) + 1; } });
       });
-      var scored = c.papers.map(function (p) {
+      var scored = papers.map(function (p) {
         var s = 0; qw.forEach(function (w) {
           var tf = p._w.filter(function (x) { return x === w || (w.length > 4 && x.indexOf(w.slice(0, -1)) === 0); }).length;
           if (tf) s += Math.log(1 + N / (df[w] || 1)) * (tf / (tf + 1.5));
