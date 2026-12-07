@@ -1610,20 +1610,6 @@
   "citations": 15
  },
  {
-  "id": "pmid-41162716",
-  "title": "Retraction Note: sFRP2 in the aged microenvironment drives melanoma metastasis and therapy resistance",
-  "journal": "Nature",
-  "year": 2025,
-  "doi": "10.1038/s41586-025-09719-z",
-  "pmid": "41162716",
-  "first_author": "Kaur",
-  "n_authors": 46,
-  "position": 14,
-  "type": "Article",
-  "abstract": "",
-  "citations": 1
- },
- {
   "id": "pmid-41094017",
   "title": "EMito-Metrix enables automated evaluation of mitochondrial morphology across species",
   "journal": "Nat Metab",
@@ -12991,20 +12977,6 @@
   "citations": 18
  },
  {
-  "id": "pmid-27383789",
-  "title": "Corrigendum: sFRP2 in the aged microenvironment drives melanoma metastasis and therapy resistance",
-  "journal": "Nature",
-  "year": 2016,
-  "doi": "10.1038/nature18939",
-  "pmid": "27383789",
-  "first_author": "Kaur",
-  "n_authors": 46,
-  "position": 14,
-  "type": "Article",
-  "abstract": "",
-  "citations": 6
- },
- {
   "id": "pmid-26975983",
   "title": "Age-Related Change in Mobility: Perspectives From Life Course Epidemiology and Geroscience",
   "journal": "J Gerontol A Biol Sci Med Sci",
@@ -13479,20 +13451,6 @@
   "type": "Article",
   "abstract": "The role of insulin-like growth factors (IGF) in prostate cancer development is not fully understood. To investigate the association between circulating concentrations of IGFs (IGF-I, IGF-II, IGFBP-1, IGFBP-2, and IGFBP-3) and prostate cancer risk, we pooled individual participant data from 17 prospective and two cross-sectional studies, including up to 10,554 prostate cancer cases and 13,618 control participants. Conditional logistic regression was used to estimate the ORs for prostate cancer based on the study-specific fifth of each analyte. Overall, IGF-I, IGF-II, IGFBP-2, and IGFBP-3 concentrations were positively associated with prostate cancer risk (Ptrend all ≤ 0.005), and IGFBP-1 was inversely associated weakly with risk (Ptrend = 0.05). However, heterogeneity between the prospective and cross-sectional studies was evident (Pheterogeneity = 0.03), unless the analyses were restricted to prospective studies (with the exception of IGF-II, Pheterogeneity = 0.02). For prospective studies, the OR for men in the highest versus the lowest fifth of each analyte was 1.29 (95% confidence interval, 1.16-1.43) for IGF-I, 0.81 (0.68-0.96) for IGFBP-1, and 1.25 (1.12-1.40) for IGFBP-3. These associations did not differ significantly by time-to-diagnosis or tumor stage or grade. After mutual adjustment for each of the other analytes, only IGF-I remained associated with risk. Our collaborative study represents the largest pooled analysis of the relationship between prostate cancer risk and circulating concentrations of IGF-I, providing strong evidence that IGF-I is highly likely to be involved in prostate cancer development. Cancer Res; 76(8); 2288-300. ©2016 AACR.",
   "citations": 129
- },
- {
-  "id": "pmid-27042933",
-  "title": "sFRP2 in the aged microenvironment drives melanoma metastasis and therapy resistance",
-  "journal": "Nature",
-  "year": 2016,
-  "doi": "10.1038/nature17392",
-  "pmid": "27042933",
-  "first_author": "Kaur",
-  "n_authors": 46,
-  "position": 14,
-  "type": "Article",
-  "abstract": "Cancer is a disease of ageing. Clinically, aged cancer patients tend to have a poorer prognosis than young. This may be due to accumulated cellular damage, decreases in adaptive immunity, and chronic inflammation. However, the effects of the aged microenvironment on tumour progression have been largely unexplored. Since dermal fibroblasts can have profound impacts on melanoma progression, we examined whether age-related changes in dermal fibroblasts could drive melanoma metastasis and response to targeted therapy. Here we find that aged fibroblasts secrete a Wnt antagonist, sFRP2, which activates a multi-step signalling cascade in melanoma cells that results in a decrease in β-catenin and microphthalmia-associated transcription factor (MITF), and ultimately the loss of a key redox effector, APE1. Loss of APE1 attenuates the response of melanoma cells to DNA damage induced by reactive oxygen species, rendering the cells more resistant to targeted therapy (vemurafenib). Age-related increases in sFRP2 also augment both angiogenesis and metastasis of melanoma cells. These data provide an integrated view of how fibroblasts in the aged microenvironment contribute to tumour progression, offering new possibilities for the design of therapy for the elderly.",
-  "citations": 331
  },
  {
   "id": "pmid-27211567",
@@ -14207,20 +14165,6 @@
   "type": "Article",
   "abstract": "Chronically elevated circulating inflammatory markers are common in older persons but mechanisms are unclear. Many blood transcripts (>800 genes) are associated with interleukin-6 protein levels (IL6) independent of age. We aimed to identify gene transcripts statistically mediating, as drivers or responders, the increasing levels of IL6 protein in blood at older ages. Blood derived in-vivo RNA from the Framingham Heart Study (FHS, n=2422, ages 40-92 yrs) and InCHIANTI study (n=694, ages 30-104 yrs), with Affymetrix and Illumina expression arrays respectively (>17,000 genes tested), were tested for statistical mediation of the age-IL6 association using resampling techniques, adjusted for confounders and multiple testing. In FHS, IL6 expression was not associated with IL6 protein levels in blood. 102 genes (0.6% of 17,324 expressed) statistically mediated the age-IL6 association of which 25 replicated in InCHIANTI (including 5 of the 10 largest effect genes). The largest effect gene (SLC4A10, coding for NCBE, a sodium bicarbonate transporter) mediated 19% (adjusted CI 8.9 to 34.1%) and replicated by PCR in InCHIANTI (n=194, 35.6% mediated, p=0.01). Other replicated mediators included PRF1 (perforin, a cytolytic protein in cytotoxic T lymphocytes and NK cells) and IL1B (Interleukin 1 beta): few other cytokines were significant mediators. This transcriptome-wide study on human blood identified a small distinct set of genes that statistically mediate the age-IL6 association. Findings are robust across two cohorts and different expression technologies. Raised IL6 levels may not derive from circulating white cells in age related inflammation.",
   "citations": 21
- },
- {
-  "id": "pmid-25969469",
-  "title": "Asymmetry in CT Scan Measures of Thigh Muscle 2 Months After Hip Fracture: The Baltimore Hip Studies",
-  "journal": "J Gerontol A Biol Sci Med Sci",
-  "year": 2015,
-  "doi": "10.1093/gerona/glv053",
-  "pmid": "25969469",
-  "first_author": "Miller",
-  "n_authors": 12,
-  "position": 11,
-  "type": "Article",
-  "abstract": "Hip fracture is an important problem for older adults with significant functional consequences. After hip fracture, reduced muscle loading can result in muscle atrophy. We compared thigh muscle characteristics in the fractured leg to those in the nonfractured leg in participants from the Baltimore Hip Studies 7th cohort using computed tomography scan imaging. At 2 months postfracture, a single 10mm axial computed tomography scan was obtained at the midthigh level in 43 participants (23 men, 20 women) with a mean age of 79.9 years (range: 65-96 years), and thigh muscle cross-sectional area, cross-sectional area of intermuscular adipose tissue, and mean radiologic attenuation were measured. Total thigh muscle cross-sectional area was less on the side of the fracture by 9.46cm(2) (95% CI: 5.97cm(2), 12.95cm(2)) while the cross-sectional area of intermuscular adipose tissue was greater by 2.97cm(2) (95% CI: 1.94cm(2), 4.01cm(2)) on the fractured side. Mean muscle attenuation was lower on the side of the fracture by 3.66 Hounsfield Units (95% CI: 2.98 Hounsfield Units, 4.34 Hounsfield Units). The observed asymmetry is consistent with the effect of disuse and inflammation in the affected limb along with training effects in the unaffected limb due to the favoring of this leg with ambulation during the postfracture period.",
-  "citations": 7
  },
  {
   "id": "pmid-25469926",

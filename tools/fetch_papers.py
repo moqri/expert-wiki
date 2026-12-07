@@ -17,6 +17,15 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+# Never put corrections, retraction notices or retracted papers in the Q&A corpus. PubMed tags most of them
+# with a publication type; some notices (e.g. a "Corrigendum: ...") are only recognizable by their title.
+SKIP_TYPES = {"Published Erratum", "Retraction Notice", "Retraction of Publication", "Retracted Publication"}
+SKIP_TITLE = re.compile(r"^\s*\[?(erratum\b|corrigendum\b|correction( to\b|:)|retraction( note| notice)?( to\b|:))", re.I)
+
+
+def is_notice_or_retracted(art):
+    types = {x.text for x in art.findall(".//PublicationType")}
+    return bool(SKIP_TYPES & types) or bool(SKIP_TITLE.match(art.findtext(".//ArticleTitle") or ""))
 
 
 def get(url):
@@ -69,7 +78,7 @@ def main():
                     excluded.append((art.findtext(".//PMID"), near, text(art.find(".//ArticleTitle"))[:80]))
                 continue
             types = [t.text for t in art.findall(".//PublicationType")]
-            if "Published Erratum" in types:
+            if is_notice_or_retracted(art):
                 continue
             kind = "Article"
             for key, label in [("Preprint", "Preprint"), ("Review", "Review"), ("Letter", "Letter"),

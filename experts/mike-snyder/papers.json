@@ -4004,20 +4004,6 @@
   "citations": 96
  },
  {
-  "id": "pmid-34126241",
-  "title": "Withdrawn: Precision Neoantigen Discovery Using Large-scale Immunopeptidomes and Composite Modeling of MHC Peptide Presentation",
-  "journal": "Mol Cell Proteomics",
-  "year": 2021,
-  "doi": "10.1016/j.mcpro.2021.100111",
-  "pmid": "34126241",
-  "first_author": "Pyke",
-  "n_authors": 14,
-  "position": 12,
-  "type": "Article",
-  "abstract": "This article has been withdrawn by the authors. A publication of the manuscript with the correct figures and tables has been approved and the authors state the conclusions of the manuscript remain unaffected. Specifically, errors are in Figure 6A, Supplementary Figure 10B, Supplementary Figure 10C, and Supplementary Table 5. The details of the errors are as follows: the HLA types for one sample were incorrectly assigned because of a tumor/normal mislabeling from the biobank vendor. Due to the differing HLA types between the tumor and normal sample, the sequence analysis established that the HLA alleles for this patient had been deleted (HLA LOH). The authors conclude that this was an artifact caused by the normal sample mislabeling. The corrected version can be accessed (Pyke, R.M., Mellacheruvu, D., Dea, S., Abbott, C.W., Zhang, S.V., Philips, N.A., Harris, J., Bartha, G., Desai, S., McClory, R., West, J., Snyder, M,P., Chen, R., Boyle, S.M. (2022) Precision Neoantigen Discovery Using Large-Scale Immunopeptidomics and Composite Modeling of MHC Peptide Presentation. Mol. Cell. Proteomics 22, 100506",
-  "citations": 31
- },
- {
   "id": "pmid-32694391",
   "title": "Prevention of Severe Intestinal Barrier Dysfunction Through a Single-Species Probiotics is Associated With the Activation of Microbiome-Mediated Glutamate-Glutamine Biosynthesis",
   "journal": "Shock",

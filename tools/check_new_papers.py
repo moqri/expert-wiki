@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from fetch_papers import EUTILS, get, text  # noqa: E402
+from fetch_papers import EUTILS, get, is_notice_or_retracted, text  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -55,6 +55,8 @@ def check(slug):
         xml = get(EUTILS + "efetch.fcgi?db=pubmed&retmode=xml&id=" + ",".join(ids))
         for art in ET.fromstring(xml).findall(".//PubmedArticle"):
             if not matches(art, last, first):
+                continue
+            if is_notice_or_retracted(art):
                 continue
             pmid = art.findtext(".//PMID")
             doi = next((x.text for x in art.findall(".//ArticleIdList/ArticleId") if x.get("IdType") == "doi"), "")
