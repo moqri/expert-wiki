@@ -1386,20 +1386,6 @@
   "citations": 27
  },
  {
-  "id": "pmid-39803490",
-  "title": "VISTA-induced tumor suppression by a four amino acid intracellular motif",
-  "journal": "bioRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.01.05.631401",
-  "pmid": "39803490",
-  "first_author": "Zhao",
-  "n_authors": 27,
-  "position": 26,
-  "type": "Preprint",
-  "abstract": "VISTA is a key immune checkpoint receptor under investigation for cancer immunotherapy; however, its signaling mechanisms remain unclear. Here we identify a conserved four amino acid (NPGF) intracellular motif in VISTA that suppresses cell proliferation by constraining cell-intrinsic growth receptor signaling. The NPGF motif binds to the adapter protein NUMB and recruits Rab11 endosomal recycling machinery. We identify and characterize a class of triple-negative breast cancers with high VISTA expression and low proliferative index. In tumor cells with high VISTA levels, the NPGF motif sequesters NUMB at endosomes, which interferes with epidermal growth factor receptor (EGFR) trafficking and signaling to suppress tumor growth. These effects do not require canonical VISTA ligands, nor a functioning immune system. As a consequence of VISTA expression, EGFR receptor remains abnormally phosphorylated and cannot propagate ligand-induced signaling. Mutation of the VISTA NPGF domain reverts VISTA-induced growth suppression in multiple breast cancer mouse models. These results define a mechanism by which VISTA represses NUMB to control malignant epithelial cell growth and signaling. They also define distinct intracellular residues that are critical for VISTA-induced cell-intrinsic signaling that could be exploited to improve immunotherapy.",
-  "citations": 6
- },
- {
   "id": "pmid-39792402",
   "title": "Prevalence of Adverse Childhood Experience Exposure by Disability Status",
   "journal": "JAMA Health Forum",
@@ -1440,20 +1426,6 @@
   "type": "Article",
   "abstract": "",
   "citations": 1
- },
- {
-  "id": "pmid-39763870",
-  "title": "An Expanded Registry of Candidate cis-Regulatory Elements for Studying Transcriptional Regulation",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.12.26.629296",
-  "pmid": "39763870",
-  "first_author": "Moore",
-  "n_authors": 42,
-  "position": 33,
-  "type": "Preprint",
-  "abstract": "Mammalian genomes contain millions of regulatory elements that control the complex patterns of gene expression. Previously, The ENCODE consortium mapped biochemical signals across many cell types and tissues and integrated these data to develop a Registry of 0.9 million human and 300 thousand mouse candidate cis-Regulatory Elements (cCREs) annotated with potential functions1. We have expanded the Registry to include 2.35 million human and 927 thousand mouse cCREs, leveraging new ENCODE datasets and enhanced computational methods. This expanded Registry covers hundreds of unique cell and tissue types, providing a comprehensive understanding of gene regulation. Functional characterization data from assays like STARR-seq, MPRA, CRISPR perturbation, and transgenic mouse assays now cover over 90% of human cCREs, revealing complex regulatory functions. We identified thousands of novel silencer cCREs and demonstrated their dual enhancer/silencer roles in different cellular contexts. Integrating the Registry with other ENCODE annotations facilitates genetic variation interpretation and trait-associated gene identification, exemplified by discovering KLF1 as a novel causal gene for red blood cell traits. This expanded Registry is a valuable resource for studying the regulatory genome and its impact on health and disease.",
-  "citations": 14
  },
  {
   "id": "pmid-38877341",
@@ -1792,20 +1764,6 @@
   "citations": 2
  },
  {
-  "id": "pmid-38798507",
-  "title": "Deconvolution of polygenic risk score in single cells unravels cellular and molecular heterogeneity of complex human diseases",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.14.594252",
-  "pmid": "38798507",
-  "first_author": "Zhang",
-  "n_authors": 18,
-  "position": 18,
-  "type": "Preprint",
-  "abstract": "Polygenic risk scores (PRSs) are commonly used for predicting an individual's genetic risk of complex diseases. Yet, their implication for disease pathogenesis remains largely limited. Here, we introduce scPRS, a geometric deep learning model that constructs single-cell-resolved PRS leveraging reference single-cell chromatin accessibility profiling data to enhance biological discovery as well as disease prediction. Real-world applications across multiple complex diseases, including type 2 diabetes (T2D), hypertrophic cardiomyopathy (HCM), and Alzheimer's disease (AD), showcase the superior prediction power of scPRS compared to traditional PRS methods. Importantly, scPRS not only predicts disease risk but also uncovers disease-relevant cells, such as hormone-high alpha and beta cells for T2D, cardiomyocytes and pericytes for HCM, and astrocytes, microglia and oligodendrocyte progenitor cells for AD. Facilitated by a layered multi-omic analysis, scPRS further identifies cell-type-specific genetic underpinnings, linking disease-associated genetic variants to gene regulation within corresponding cell types. We substantiate the disease relevance of scPRS-prioritized HCM genes and demonstrate that the suppression of these genes in HCM cardiomyocytes is rescued by Mavacamten treatment. Additionally, we establish a novel microglia-specific regulatory relationship between the AD risk variant rs7922621 and its target genes ANXA11 and TSPAN14. We further illustrate the detrimental effects of suppressing these two genes on microglia phagocytosis. Our work provides a multi-tasking, interpretable framework for precise disease prediction and systematic investigation of the genetic, cellular, and molecular basis of complex diseases, laying the methodological foundation for single-cell genetics.",
-  "citations": 7
- },
- {
   "id": "pmid-38760586",
   "title": "Integrative multi-omics profiling in human decedents receiving pig heart xenografts",
   "journal": "Nat Med",
@@ -1902,20 +1860,6 @@
   "type": "Review",
   "abstract": "Proteomics data sharing has profound benefits at the individual level as well as at the community level. While data sharing has increased over the years, mostly due to journal and funding agency requirements, the reluctance of researchers with regard to data sharing is evident as many shares only the bare minimum dataset required to publish an article. In many cases, proper metadata is missing, essentially making the dataset useless. This behavior can be explained by a lack of incentives, insufficient awareness, or a lack of clarity surrounding ethical issues. Through adequate training at research institutes, researchers can realize the benefits associated with data sharing and can accelerate the norm of data sharing for the field of proteomics, as has been the standard in genomics for decades. In this article, we have put together various repository options available for proteomics data. We have also added pros and cons of those repositories to facilitate researchers in selecting the repository most suitable for their data submission. It is also important to note that a few types of proteomics data have the potential to re-identify an individual in certain scenarios. In such cases, extra caution should be taken to remove any personal identifiers before sharing on public repositories. Data sets that will be useless without personal identifiers need to be shared in a controlled access repository so that only authorized researchers can access the data and personal identifiers are kept safe.",
   "citations": 6
- },
- {
-  "id": "pmid-38410440",
-  "title": "Short-chain fatty acids propionate and butyrate control growth and differentiation linked to cellular metabolism",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-3935562/v1",
-  "pmid": "38410440",
-  "first_author": "Nshanian",
-  "n_authors": 8,
-  "position": 8,
-  "type": "Preprint",
-  "abstract": "The short-chain fatty acids (SCFA) propionate and butyrate are produced in large amounts by microbial metabolism and have been identified as unique acyl lysine histone marks. In order to better understand the function of these modifications we used ChIP-seq to map the genome-wide location of four short-chain acyl histone marks H3K18pr/bu and H4K12pr/bu in treated and untreated colorectal cancer (CRC) and normal cells, as well as in mouse intestines in vivo. We correlate these marks with open chromatin regions along with gene expression to access the function of the target regions. Our data demonstrate that propionate and butyrate act as promoters of growth, differentiation as well as ion transport. We propose a mechanism involving direct modification of specific genomic regions, resulting in increased chromatin accessibility, and in case of butyrate, opposing effects on the proliferation of normal versus CRC cells.",
-  "citations": 1
  },
  {
   "id": "pmid-38317984",
@@ -2504,20 +2448,6 @@
   "type": "Article",
   "abstract": "Major histocompatibility complex (MHC)-bound peptides that originate from tumor-specific genetic alterations, known as neoantigens, are an important class of anticancer therapeutic targets. Accurately predicting peptide presentation by MHC complexes is a key aspect of discovering therapeutically relevant neoantigens. Technological improvements in mass spectrometry-based immunopeptidomics and advanced modeling techniques have vastly improved MHC presentation prediction over the past 2 decades. However, improvement in the accuracy of prediction algorithms is needed for clinical applications like the development of personalized cancer vaccines, the discovery of biomarkers for response to immunotherapies, and the quantification of autoimmune risk in gene therapies. Toward this end, we generated allele-specific immunopeptidomics data using 25 monoallelic cell lines and created Systematic Human Leukocyte Antigen (HLA) Epitope Ranking Pan Algorithm (SHERPA), a pan-allelic MHC-peptide algorithm for predicting MHC-peptide binding and presentation. In contrast to previously published large-scale monoallelic data, we used an HLA-null K562 parental cell line and a stable transfection of HLA allele to better emulate native presentation. Our dataset includes five previously unprofiled alleles that expand MHC diversity in the training data and extend allelic coverage in underprofiled populations. To improve generalizability, SHERPA systematically integrates 128 monoallelic and 384 multiallelic samples with publicly available immunoproteomics data and binding assay data. Using this dataset, we developed two features that empirically estimate the propensities of genes and specific regions within gene bodies to engender immunopeptides to represent antigen processing. Using a composite model constructed with gradient boosting decision trees, multiallelic deconvolution, and 2.15 million peptides encompassing 167 alleles, we achieved a 1.44-fold improvement of positive predictive value compared with existing tools when evaluated on independent monoallelic datasets and a 1.17-fold improvement when evaluating on tumor samples. With a high degree of accuracy, SHERPA has the potential to enable precision neoantigen discovery for future clinical applications.",
   "citations": 19
- },
- {
-  "id": "pmid-36993325",
-  "title": "Leveraging electronic health records to identify risk factors for recurrent pregnancy loss across two medical centers: a case-control study",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-2631220/v2",
-  "pmid": "36993325",
-  "first_author": "Roger",
-  "n_authors": 20,
-  "position": 10,
-  "type": "Preprint",
-  "abstract": "Recurrent pregnancy loss (RPL), defined as 2 or more pregnancy losses, affects 5-6% of ever-pregnant individuals. Approximately half of these cases have no identifiable explanation. To generate hypotheses about RPL etiologies, we implemented a case-control study comparing the history of over 1,600 diagnoses between RPL and live-birth patients, leveraging the University of California San Francisco (UCSF) and Stanford University electronic health record databases. In total, our study included 8,496 RPL (UCSF: 3,840, Stanford: 4,656) and 53,278 Control (UCSF: 17,259, Stanford: 36,019) patients. Menstrual abnormalities and infertility-associated diagnoses were significantly positively associated with RPL in both medical centers. Age-stratified analysis revealed that the majority of RPL-associated diagnoses had higher odds ratios for patients <35 compared with 35+ patients. While Stanford results were sensitive to control for healthcare utilization, UCSF results were stable across analyses with and without utilization. Intersecting significant results between medical centers was an effective filter to identify associations that are robust across center-specific utilization patterns.",
-  "citations": 2
  },
  {
   "id": "pmid-37001506",
@@ -3722,20 +3652,6 @@
   "type": "Article",
   "abstract": "In this study, we applied two long-read sequencing (LRS) approaches, including single-molecule real-time and nanopore-based sequencing methods to investigate the time-lapse transcriptome patterns of host gene expression as a response to Vaccinia virus infection. Transcriptomes determined using short-read sequencing approaches are incomplete because these platforms are inefficient or fail to distinguish between polycistronic RNAs, transcript isoforms, transcriptional start sites, as well as transcriptional readthroughs and overlaps. Long-read sequencing is able to read full-length nucleic acids and can therefore be used to assemble complete transcriptome atlases. In this work, we identified a number of novel transcripts and transcript isoforms of Chlorocebus sabaeus. Additionally, analysis of the most abundant 768 host transcripts revealed a significant overrepresentation of the class of genes in the \"regulation of signaling receptor activity\" Gene Ontology annotation as a result of viral infection.",
   "citations": 7
- },
- {
-  "id": "pmid-34189532",
-  "title": "Real-time Alerting System for COVID-19 Using Wearable Data",
-  "journal": "medRxiv",
-  "year": 2021,
-  "doi": "10.1101/2021.06.13.21258795",
-  "pmid": "34189532",
-  "first_author": "Alavi",
-  "n_authors": 26,
-  "position": 26,
-  "type": "Preprint",
-  "abstract": "Early detection of infectious disease is crucial for reducing transmission and facilitating early intervention. We built a real-time smartwatch-based alerting system for the detection of aberrant physiological and activity signals (e.g. resting heart rate, steps) associated with early infection onset at the individual level. Upon applying this system to a cohort of 3,246 participants, we found that alerts were generated for pre-symptomatic and asymptomatic COVID-19 infections in 78% of cases, and pre-symptomatic signals were observed a median of three days prior to symptom onset. Furthermore, by examining over 100,000 survey annotations, we found that other respiratory infections as well as events not associated with COVID-19 (e.g. stress, alcohol consumption, travel) could trigger alerts, albeit at a lower mean period (1.9 days) than those observed in the COVID-19 cases (4.3 days). Thus this system has potential both for advanced warning of COVID-19 as well as a general system for measuring health via detection of physiological shifts from personal baselines. The system is open-source and scalable to millions of users, offering a personal health monitoring system that can operate in real time on a global scale.",
-  "citations": 5
  },
  {
   "id": "pmid-36170350",

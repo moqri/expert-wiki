@@ -8,7 +8,7 @@ const pairs = [
   P('hz-01', 'henrik-zetterberg', 'exercise',
     "Does physical exercise affect Alzheimer's biomarkers?",
     'Does working out help prevent dementia?',
-    ['41731699', '40567913', '40093252', '40042844', '30980923', '30958346', '29527551', '29067334', '28341646', '27643858', '26581795'],
+    ['41731699', '40567913', '40042844', '30980923', '30958346', '29527551', '29067334', '28341646', '27643858', '26581795'],
     'Title studies exercise, physical activity or cardiorespiratory fitness in relation to AD/neural biomarkers or cognition. Both questions are verbatim from issue #89.'),
   P('hz-02', 'henrik-zetterberg', 'contact sports',
     'Are repetitive head impacts in contact sports associated with brain injury biomarkers?',

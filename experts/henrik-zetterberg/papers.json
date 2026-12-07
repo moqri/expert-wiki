@@ -5348,20 +5348,6 @@
   "citations": 4
  },
  {
-  "id": "pmid-40766126",
-  "title": "Metabolic factors associated with plasma phosphorylated tau analytes used to detect Alzheimer's disease pathology",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.07.27.25332280",
-  "pmid": "40766126",
-  "first_author": "Yang",
-  "n_authors": 10,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "The interpretation of plasma phosphorylated tau (pTau) levels may be influenced by metabolic conditions, such as insulin resistance (IR), type 2 diabetes mellitus (T2DM), obesity, and kidney function. We examined the extent to which metabolic factors are associated with plasma pTau concentrations (pTau181, pTau217, pTau231) and the contribution of these factors on analytical outcomes. We analyzed data from 287 participants using partial Spearman's rho, Mann Whitney U, ROC analysis, and linear mixed models. Concordance between plasma pTau217 and amyloid PET was not influenced by IR or estimated-glomerular-filtration-rate (eGFR). Accounting for eGFR improved concordance of pTau181 and pTau231 with amyloid PET. Age, binarized waist-to-hip ratio, and amyloid status were associated with all longitudinal pTau concentrations, and eGFR associated with longitudinal pTau231. Metabolic health may influence the interpretation of some plasma pTau biomarkers, potentially necessitating adjustments for metabolic factors in research and clinical settings.",
-  "citations": 1
- },
- {
   "id": "pmid-40713707",
   "title": "Alcohol consumption and cerebrospinal fluid biomarkers for preclinical alzheimer's disease in a population-based sample of 70-year-olds",
   "journal": "Alzheimers Res Ther",
@@ -5444,20 +5430,6 @@
   "type": "Article",
   "abstract": "We explored the associations of comorbidities with cognitive deterioration, institutionalization, and mortality in biomarker-confirmed Alzheimer’s disease (AD) dementia. We conducted a Swedish Register-based cohort study consisting of 10,857 people (mean age 74 years) with diagnosed dementia and positive AD biomarkers (CSF Aβ42/P-tau181 ratio). Cognitive function was measured by mini-mental state examination (MMSE). Comorbidities by human body organ systems (e.g., diseases of the circulatory system) and six selected comorbidities: type-2 diabetes (T2DM), ischemic heart disease (IHD), stroke, chronic kidney disease (CKD), inflammatory bowel disease, and depression, were analyzed. Multistate Cox regressions assessed the associations of comorbidities with cognitive deterioration, institutionalization, and death. Only T2DM and IHD were associated with cognitive deterioration. Mental disorders, T2DM, and stroke were linked to higher hazards of institutionalization. Endocrine-metabolic disorders, circulatory system diseases, and CKD were associated with higher mortality rates. Comorbidities may help inform the prognosis of biomarker-confirmed AD dementia. The online version contains supplementary material available at 10.1186/s13195-025-01807-6.",
   "citations": 2
- },
- {
-  "id": "pmid-40672479",
-  "title": "Associations of 18 F-RO-948 Tau PET with Fluid AD Biomarkers, Centiloid, and Cognition in the Early AD Continuum",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.07.09.25331011",
-  "pmid": "40672479",
-  "first_author": "Shekari",
-  "n_authors": 33,
-  "position": 28,
-  "type": "Preprint",
-  "abstract": "We investigated the presence of neurofibrillary tangles (NFT) and their association with amyloid plaques and fluid biomarkers of Alzheimer's disease (AD) in cognitively unimpaired individuals (CU). Ninety-nine CU individuals from the ALFA+ cohort underwent tau PET using 18 F-RO-948, amyloid PET, MRI, cognitive assessments, and (CSF)/plasma biomarkers. Tau PET SUVRs calculated in Braak regions, and associations with AD biomarkers were assessed. Thresholds for positivity were derived, and ROC analysis evaluated biomarker accuracy in predicting tau PET positivity. Nine cases were Braak-I/II positive, five Braak-III/IV, and one Braak-V/VI. For CSF biomarkers, the strongest associations with Braak-I/II reached r=0.58 [95%CI:0.26-0.79, p<0.001, CSF ptau217] and, for plasma, r=0.25 [95%CI:0.03-0.45, p=0.01, plasma ptau181/Aβ42], but showed low PPVs [0.09-0.33] for Braak-I/II positivity. 18 F-RO-948 PET was capable of detecting positive cases in the earliest preclinical AD stages. The studied fluid biomarkers alone showed limited accuracy for screening CU individuals for tau PET positivity.",
-  "citations": 0
  },
  {
   "id": "pmid-40637865",
@@ -6244,20 +6216,6 @@
   "citations": 5
  },
  {
-  "id": "pmid-40470240",
-  "title": "GWAS meta-analysis of CSF Alzheimer's disease biomarkers 18,948 individuals reveal novel loci and genes regulating lipid metabolism, brain volume and autophagy",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-6597595/v1",
-  "pmid": "40470240",
-  "first_author": "Cruchaga",
-  "n_authors": 153,
-  "position": 110,
-  "type": "Preprint",
-  "abstract": "Cerebrospinal fluid (CSF) amyloid beta (Aβ42), total tau (t-tau), and phosphorylated tau (p-tau181) are well accepted markers of Alzheimer's disease. We performed a GWAS meta-analysis including 18,948 individuals of European and 416 non-European ancestry. We identified 12 genome-wide significant loci across all three biomarkers, eight of them novel. We replicated the association of CSF biomarkers with APOE , CR1 , GMNC/CCDC50 and C16orf95/MAP1LC3B . Novel loci included BIN1 for Aβ42 and GNA12, MS4A6A, SLCO1A2 with both t-tau and p-tau181, as well as additional loci on chr. 8, near ANGPT1 and chr. 9 near SMARCA2 . We also demonstrated that these variants were not only associated with CSF level of the three biomarkers but also showed significant association with AD risk, disease progression and/or brain amyloidosis. The associated genes are implicated in lipid metabolism independent APOE , as well as autophagy and brain volume regulation driven by t-tau and p-tau181 dysregulation.",
-  "citations": 0
- },
- {
   "id": "pmid-40389949",
   "title": "Idiopathic normal pressure hydrocephalus: associations between CSF biomarkers, clinical symptoms, and outcome after shunt surgery",
   "journal": "Fluids Barriers CNS",
@@ -7000,20 +6958,6 @@
   "citations": 7
  },
  {
-  "id": "pmid-40093252",
-  "title": "The impact of cardiorespiratory fitness on Alzheimer's disease biomarkers and their relationships with cognitive decline",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.03.03.25323245",
-  "pmid": "40093252",
-  "first_author": "Paulsen",
-  "n_authors": 18,
-  "position": 12,
-  "type": "Preprint",
-  "abstract": "Relationships between core Alzheimer's disease (AD) biomarker accumulation and cognitive decline are well-established and the literature generally suggests a favorable relationship of cardiorespiratory fitness (CRF) on AD biomarker accumulation and cognition. Differences in risk of biomarker status conversion or accumulation rates by CRF, or their potential interactive relationships with cognitive decline remain largely unknown. Participants (N=533; MeanAGE=65, 70% female) from the Wisconsin Alzheimer's Disease Research Center and the Wisconsin Registry for Alzheimer's Prevention underwent serial blood draws, and cognitive and imaging assessments (MeanFollow-up=6.0 years). PET imaging of amyloid-β (Aβ) and tau (T) and plasma phosphorylated tau-217 (pTau-217) were used to determine biomarker status (+/-). Sex-specific estimated CRF (eCRF) tertiles were created using a validated equation. Kaplan-Meier survival curves and Cox-proportional hazards models characterized the risk of becoming biomarker-positive. Linear mixed effects models estimated associations between baseline eCRF and core AD biomarker accumulation and whether eCRF modified relationships between biomarker accumulation and cognitive decline. Analyses were stratified by biomarker +/- status. No significant relationships were observed between eCRF and biomarker trajectories. However, those in the high eCRF group who were also Aβ- (HR[95%CI]=0.42[0.20, 0.88]) and pTau-217-(HR[95%CI]=0.45[0.21, 0.97]) at baseline had a significantly lower risk of becoming biomarker-positive. There was a significant attenuation of the detrimental relationship between Aβ accumulation and cognitive decline for those with high eCRF and Aβ+/T+. While CRF did not influence core AD biomarker accumulation trajectories, high CRF did seem to protect against becoming biomarker-positive and attenuate the known deleterious relationship between biomarker accumulation and cognitive decline in Aβ+/T+.",
-  "citations": 0
- },
- {
   "id": "pmid-40047995",
   "title": "Tau levels in platelets isolated from Huntington's disease patients serve as a biomarker of disease severity",
   "journal": "J Neurol",
@@ -7040,20 +6984,6 @@
   "type": "Article",
   "abstract": "Pathophysiology and outcomes after traumatic brain injury (TBI) are complex and heterogeneous. Current classifications are uninformative about pathophysiology. Proteomic approaches with fluid-based biomarkers are ideal for exploring complex disease mechanisms, because they enable sensitive assessment of an expansive range of processes potentially relevant to TBI pathophysiology. We used novel high-dimensional, multiplex proteomic assays to assess altered plasma protein expression in acute TBI. We analysed samples from 88 participants from the BIO-AX-TBI cohort [n = 38 moderate-severe TBI (Mayo Criteria), n = 22 non-TBI trauma and n = 28 non-injured controls] on two platforms: Alamar NULISA™ CNS Diseases and OLINK® Target 96 Inflammation. Patient participants were enrolled after hospital admission, and samples were taken at a single time point ≤10 days post-injury. Participants also had neurofilament light, GFAP, total tau, UCH-L1 (all Simoa®) and S100B (Millipore) data. The Alamar panel assesses 120 proteins, most of which were previously unexplored in TBI, plus proteins with known TBI specificity, such as GFAP. A subset (n = 29 TBI and n = 24 non-injured controls) also had subacute (10 days to 6 weeks post-injury) 3 T MRI measures of lesion volume and white matter injury (fractional anisotropy). Differential expression analysis identified 16 proteins with TBI-specific significantly different plasma expression. These were neuronal markers (calbindin 2, UCH-L1 and visinin-like protein 1), astroglial markers (S100B and GFAP), neurodegenerative disease proteins (total tau, pTau231, PSEN1, amyloid-beta-42 and 14-3-3γ), inflammatory cytokines (IL16, CCL2 and ficolin 2) and cell signalling- (SFRP1), cell metabolism- (MDH1) and autophagy-related (sequestome 1) proteins. Acute plasma levels of UCH-L1, PSEN1, total tau and pTau231 were correlated with subacute lesion volume. Sequestome 1 was positively correlated with white matter fractional anisotropy, whereas CCL2 was inversely correlated. Neuronal, astroglial, tau and neurodegenerative proteins were correlated with each other, IL16, MDH1 and sequestome 1. Exploratory clustering (k means) by acute protein expression identified three TBI subgroups that differed in injury patterns, but not in age or outcome. One TBI cluster had significantly lower white matter fractional anisotropy than control-predominant clusters but had significantly lower lesion subacute lesion volumes than another TBI cluster. Proteins that overlapped on two platforms had excellent (r > 0.8) correlations between values. We identified TBI-specific changes in acute plasma levels of proteins involved in neurodegenerative disease, inflammatory and cellular processes. These changes were related to patterns of injury, thus demonstrating that processes previously studied only in animal models are also relevant in human TBI pathophysiology. Our study highlights how proteomic approaches might improve classification and understanding of TBI pathophysiology, with implications for prognostication and treatment development.",
   "citations": 28
- },
- {
-  "id": "pmid-40093256",
-  "title": "Older more fit KL-VS heterozygotes have more favorable AD-relevant biomarker profiles",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.02.27.25323056",
-  "pmid": "40093256",
-  "first_author": "Jarchow",
-  "n_authors": 17,
-  "position": 11,
-  "type": "Preprint",
-  "abstract": "While hallmarked by the accumulation of β-amyloid plaques (Aβ) and neurofibrillary tangles (tau) in the brain, Alzheimer's disease (AD) is a multifactorial disorder that involves additional pathological events, including neuroinflammation, neurodegeneration and synaptic dysfunction. AD-associated biomolecular changes seem to be attenuated in carriers of the functionally advantageous variant of the KLOTHO gene (KL-VSHET). Independently, better cardiorespiratory fitness (CRF) is associated with better health outcomes, both in general and specifically with regard to AD pathology. Here we investigate whether the relationships between CRF (peak oxygen consumption (VO2peak)) and cerebrospinal fluid (CSF) core AD biomarkers and those of neuroinflammation, neurodegeneration, and synaptic dysfunction differ for KL-VSHET compared to non-carriers (KL-VSNC). The cohort, enriched for AD risk, consisted of cognitively unimpaired adults (N=136; MeanAGE(SD)=62.5(6.7)) from the Wisconsin Registry for Alzheimer's Prevention and the Wisconsin Alzheimer's Disease Research Center. Covariate-adjusted (age, sex, parental AD history, APOE4+ status, and age difference between CSF sampling and exercise test) linear models examined the interaction between VO2peak and KLOTHO genotype on core AD biomarker levels in CSF [phosphorylated tau 181 (pTau181), Aβ42/Aβ40, pTau181/Aβ42]. Analyses were repeated for CSF biomarkers of neurodegeneration [total tau (tTau), α-synuclein (α-syn), neurofilament light polypeptide (NfL)], synaptic dysfunction [neurogranin (Ng)], and neuroinflammation [glial fibrillary acidic protein (GFAP), soluble triggering receptor expressed in myeloid cells (sTREM2), chitinase-3-like protein 1 (YKL-40), interleukin 6 (IL-6), S100 calcium-binding protein B (S100B)]. The interaction between VO2peak and KL-VSHET was significant for tTau (P=0.05), pTau181 (P=0.03), Ng (P=0.02), sTREM2 (P=0.03), and YKL-40 (P=0.03), such that lower levels of each biomarker were observed for KL-VSHET who were more fit. No significant KL-VSxVO2peak interactions were observed for Aβ42/Aβ40, pTau181/Aβ42, α-syn, NfL, GFAP, IL-6 or S100B (all Ps>0.09). We report a synergistic relationship between KL-VSHET and CRF with regard to pTau181, tTau, Ng, sTREM2 and YKL-40, suggesting a protective role for both KL-VSHET and better cardiovascular fitness against unfavorable AD-related changes. Their potentially shared biological mechanisms will require future investigations.",
-  "citations": 1
  },
  {
   "id": "pmid-40067298",
@@ -7882,20 +7812,6 @@
   "citations": 3
  },
  {
-  "id": "pmid-39974031",
-  "title": "Progression of biological markers in spinocerebellar ataxia type 3: analysis of longitudinal data from the ESMI cohort",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.01.30.25321426",
-  "pmid": "39974031",
-  "first_author": "Berger",
-  "n_authors": 52,
-  "position": 21,
-  "type": "Preprint",
-  "abstract": "Spinocerebellar ataxia type 3 (SCA3) is an autosomal dominantly inherited adult-onset disease. We aimed to describe longitudinal changes in clinical and biological findings and to identify predictors for clinical progression. We used data from participants enrolled in the ESMI cohort collected between Nov 09, 2016 and July 18, 2023. The data freeze included data from 14 sites in five European countries and the United States. We assessed ataxia with the Scale for the Assessment and Rating of Ataxia (SARA). We measured disease-specific mutant ataxin-3 protein (ATXN3) and neurofilament light chain (NfL) in plasma and performed MRIs. Data were analysed by regression modelling on a timescale defined by onset. The onset of abnormality of a marker was defined as the time at which its value, as determined by modelling, exceeded the mean ±2 SD of healthy controls. To study responsiveness of markers, we determined the sensitivity to change ratios (SCSs). Data from 291 SCA3 mutation carriers before and after clinical onset and 121 healthy controls were included. NfL levels became abnormal more than 20 years (-21.5 years [95% CI n.d. -9.5]) before onset. The earliest MRI abnormality was volume loss of medulla oblongata (-4.7 years [95% CI n.d. - 3.3]). The responsiveness of markers depended on the disease stage. Across all stages, pons volume had the highest responsiveness with an SCS of 1.35 [95% CI 1.11 - 1.78] exceeding that of SARA (0.99 [95% CI 0.88 - 1.11]). Lower age (p=0.0459) and lower medulla oblongata volume (p<0.0001) were predictors of SARA progression. Our study provides quantitative information on the progression of biological markers in SCA3 mutation carriers before and after onset of ataxia, and allowed the identification of predictors for clinical progression. Our data could prove useful for the design of future clinical trials.",
-  "citations": 1
- },
- {
   "id": "pmid-39886321",
   "title": "Inflammation biomarkers and Alzheimer's disease: A pilot study using NULISAseq",
   "journal": "Alzheimers Dement (Amst)",
@@ -7922,20 +7838,6 @@
   "type": "Article",
   "abstract": "To compare the diagnostic performance of an immunoassay for plasma concentrations of phosphorylated tau (p-tau) 217 with visual assessments of fluorine-18 fluorodeoxyglucose [18F]FDG-PET in individuals who meet appropriate use criteria for Alzheimer dementia (AD) biomarker assessments. We performed a retrospective analysis of individuals with early-onset (age <65 years at onset) and/or atypical dementia (features other than memory at onset), who were evaluated at a tertiary care memory clinic. All participants underwent measurements of CSF biomarkers (Aβ42, p-tau181, and total tau levels), as well as [18F]FDG-PET scans, amyloid-PET scans, and plasma p-tau217 quantifications. To determine whether the [18F]FDG-PET images were compatible with AD, images were visually rated by 2 nuclear medicine experts. Using a contingency analysis, we evaluated the accuracy of [18F]FDG-PET scan interpretation and plasma p-tau217 for an AD biomarker profile in CSF and for amyloid-PET positivity. A total of 81 individuals with early onset and/or atypical dementia were included in this study (mean age = 65 years; 48/81 female (59%). Both [18F]FDG-PET and plasma p-tau217 showed high levels of agreement with reference standard AD biomarkers ([18F]FDG-PET area under the curve [AUC]: 71%; plasma p-tau217 AUC: 81%). Although both biomarkers had similar specificity for AD [18F]FDG-PET: 70%, CI: 0.56-0.81; plasma p-tau217: 70%, CI: 0.56-0.81), plasma p-tau217 had higher sensitivity for AD (plasma p-tau217: 97%, CI: 0.85-0.99 vs [18F]FDG-PET: 73%, CI: 0.57-0.85) (p = 0.01). Overall accuracy was also higher for plasma p-tau217 (AUC = 84%, CI: 0.75-0.93 vs 72%, CI: 0.60-0.83 of [18F]FDG-PET) (p = 0.02). The same pattern of results was observed when using amyloid-PET as the reference standard. Our study provides evidence that plasma p-tau217 has strong discriminative accuracy for AD among patients with early-onset and/or atypical dementia assessed in specialized settings. Future work should replicate these findings in secondary care settings.",
   "citations": 12
- },
- {
-  "id": "pmid-39975899",
-  "title": "Isotope Encoded Spatial Biology Identifies Amyloid Plaque-Age-Dependent Structural Maturation, Synaptic Loss, and Increased Toxicity",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-5829037/v1",
-  "pmid": "39975899",
-  "first_author": "Wood",
-  "n_authors": 15,
-  "position": 11,
-  "type": "Preprint",
-  "abstract": "Understanding how amyloid beta (Aβ) plaques form and progress to neurotoxicity in Alzheimer's disease remains a significant challenge. This study aims to elucidate the processes involved in Aβ plaque formation and maturation using a knock-in Aβ mouse model (App NL-F/NL-F ). By employing mass spectrometry imaging and stable isotope labeling, we timestamped Aβ plaques from their initial deposition, enabling the spatial tracking of plaque aging. Correlating single-plaque spatial transcriptomics with time since seeding, allowed us to track gene-expression changes specifically associated with plaque age, independent of chronological age of the mouse or disease severity. We found that plaque age, within sections from individual mice aged from 10 to 18 months, negatively correlates with synaptic gene expression. Further, correlation with hyperspectral confocal microscopy using structure-specific dyes revealed a positive link between plaque age and structural maturity, with older plaques identified as more compact and associated with significantly greater synapse loss and toxicity.",
-  "citations": 0
  },
  {
   "id": "pmid-39838483",
@@ -8904,20 +8806,6 @@
   "citations": 13
  },
  {
-  "id": "pmid-39417113",
-  "title": "Misfolded alpha synuclein co-occurrence with Alzheimer's disease proteinopathy",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.10.11.24315349",
-  "pmid": "39417113",
-  "first_author": "Jonaitis",
-  "n_authors": 21,
-  "position": 17,
-  "type": "Preprint",
-  "abstract": "Multi-etiology dementia necessitates in-vivo markers of copathologies including misfolded α -synuclein (syn). We measured misfolded syn aggregates (syn-seeds) via qualitative seed amplifcation assays (synSAA) and examined relationships with markers of Alzheimer's disease (AD). Cerebrospinal fluid (CSF) was obtained from 420 participants in two Wisconsin AD risk cohorts (35% male; 91% cognitively unimpaired; mean (SD) age, 65.42 (7.78) years; education, 16.17 (2.23) years). synSAA results were compared to phosphorylated tau (T), beta amyloid (A), and clinical outcomes. Longitudinal cognition was modeled with mixed effects. Syn positivity (synSAA+) co-occurred with T (in synSAA+ vs synSAA-, 36% vs 20% T+; p=0.011) and with cognitive impairment (10% vs 7% MCI; 10% vs 0% dementia; p=0.00050). synSAA+ participants' cognitive performance declined ∼40% faster than synSAA-for Digit Symbol, but not other tests. Findings support prevalent syn copathology in a mostly-unimpaired AD risk cohort. Future work will explore relationships with disease progression.",
-  "citations": 3
- },
- {
   "id": "pmid-39416086",
   "title": "Isotope Encoded chemical Imaging Identifies Amyloid Plaque Age Dependent Structural Maturation, Synaptic Loss, and Increased Toxicity",
   "journal": "bioRxiv",
@@ -9098,20 +8986,6 @@
   "type": "Article",
   "abstract": "Using the Olink Explore 1536 platform, we measured 1,463 unique proteins in 303 cerebrospinal fluid (CSF) specimens from four clinical centers contributed by uninfected controls and 12 groups of people living with HIV-1 infection representing the spectrum of progressive untreated and treated chronic infection. We present three initial analyses of these measurements: an overview of the CSF protein features of the sample; correlations of the CSF proteins with CSF HIV-1 RNA and neurofilament light chain protein (NfL) concentrations; and comparison of CSF proteins in HIV-associated dementia (HAD) and neurosymptomatic CSF escape (NSE). These reveal a complex but coherent picture of CSF protein changes with highest concentrations of many proteins during CNS injury in the HAD and NSE groups and variable protein changes across the course of systemic HIV-1 progression that included two common patterns, designated as lymphoid and myeloid patterns, related to principal involvement of their underlying inflammatory cell lineages. Antiretroviral therapy reduced CSF protein perturbations, though not always to control levels. The dataset of these CSF protein measurements, along with background clinical information, is posted online. Extended studies of this unique dataset will supplement this report to provide more detailed characterization of the dynamic impact of HIV-1 infection on the CSF proteome across the spectrum of HIV-1 infection, advancing the mechanistic understanding of HIV-1-related CNS pathobiology.",
   "citations": 10
- },
- {
-  "id": "pmid-38853877",
-  "title": "A machine learning-based prediction of tau load and distribution in Alzheimer's disease using plasma, MRI and clinical variables",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.31.24308264",
-  "pmid": "38853877",
-  "first_author": "Karlsson",
-  "n_authors": 20,
-  "position": 11,
-  "type": "Preprint",
-  "abstract": "Tau positron emission tomography (PET) is a reliable neuroimaging technique for assessing regional load of tau pathology in the brain, commonly used in Alzheimer's disease (AD) research and clinical trials. However, its routine clinical use is limited by cost and accessibility barriers. Here we explore using machine learning (ML) models to predict clinically useful tau-PET composites from low-cost and non-invasive features, e.g., basic clinical variables, plasma biomarkers, and structural magnetic resonance imaging (MRI). Results demonstrated that models including plasma biomarkers yielded the most accurate predictions of tau-PET burden (best model: R-squared=0.66-0.68), with especially high contribution from plasma P-tau217. In contrast, MRI variables stood out as best predictors (best model: R-squared=0.28-0.42) of asymmetric tau load between the two hemispheres (an example of clinically relevant spatial information). The models showed high generalizability to external test cohorts with data collected at multiple sites. Based on these results, we also propose a proof-of-concept two-step classification workflow, demonstrating how the ML models can be translated to a clinical setting. This study uncovers current potential in predicting tau-PET information from scalable cost-effective variables, which could improve diagnosis and prognosis of AD.",
-  "citations": 2
  },
  {
   "id": "pmid-39355007",
@@ -9406,20 +9280,6 @@
   "type": "Article",
   "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurological disease without effective treatment. No pathognomonic test can diagnose ALS in sporadic cases. Routine investigation in suspected cases includes neurological examination, imaging of the brain and spine and electromyography supported by blood and cerebrospinal fluid (CSF) analyses. The ALS diagnosis is made by clinical judgement and results from examinations. We aimed to study if the CSF biomarkers neurofilament light protein (NFL), glial fibrillary acidic protein (GFAP), YKL-40, soluble amyloid precursor protein (sAPP) α and β, and soluble triggering receptor expressed on myeloid cells 2 (sTREM2) were associated with ALS diagnosis and could predict disease progression. Eighty-one patients with suspected ALS were included after referral to the neurological clinic at Sahlgrenska University Hospital. Fifty-nine patients were diagnosed having ALS, while 22 patients were given alternative diagnoses and labeled ALS mimics. Finally, 25 age-matched neurologically intact individuals were used as controls. ALS patients had significantly higher CSF levels of NFL than controls and mimics. Levels of YKL-40 and GFAP were significantly higher in ALS patients compared with controls. No difference was found between study groups when comparing levels of sAPPα, sAPPβ and sTREM2. Further, elevated levels of NFL and YKL-40 were associated with an increased hazard of death and the annual decline in ALSFRS-R. We also found that patients with elevated levels of both NFL and YKL-40 had a particularly poor prognosis. The results demonstrate the usefulness of CSF biomarkers in the diagnosis and prognostication of ALS.",
   "citations": 13
- },
- {
-  "id": "pmid-39184102",
-  "title": "Glial reactivity is linked to synaptic dysfunction across the aging and Alzheimer's disease spectrum",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-4782732/v1",
-  "pmid": "39184102",
-  "first_author": "Pascoal",
-  "n_authors": 27,
-  "position": 23,
-  "type": "Preprint",
-  "abstract": "Previous studies have shown that glial and neuronal changes may trigger synaptic dysfunction in Alzheimer's disease(AD). However, the link between glial and neuronal markers and synaptic abnormalities in the living brain is poorly understood. Here, we investigated the association between biomarkers of astrocyte and microglial reactivity and synaptic dysfunction in 478 individuals across the aging and AD spectrum from two cohorts with available CSF measures of amyloid-β(Aβ), phosphorylated tau(pTau181), astrocyte reactivity(GFAP), microglial activation(sTREM2), and synaptic biomarkers(GAP43 and neurogranin). Elevated CSF GFAP levels were linked to presynaptic and postsynaptic dysfunction, regardless of cognitive status or Aβ presence. CSF sTREM2 levels were associated with presynaptic biomarkers in cognitively unimpaired and impaired Aβ + individuals and postsynaptic biomarkers in cognitively impaired Aβ + individuals. Notably, CSF pTau181 levels mediated all associations between GFAP or sTREM2 levels and synaptic dysfunction biomarkers. These results suggest that neuronal-related synaptic biomarkers could be used in clinical trials targeting glial reactivity in AD.",
-  "citations": 0
  },
  {
   "id": "pmid-39099324",
@@ -11228,20 +11088,6 @@
   "citations": 21
  },
  {
-  "id": "pmid-38343809",
-  "title": "Longitudinal progression of blood biomarkers reveals a key role of astrocyte reactivity in preclinical Alzheimer's disease",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.01.25.24301779",
-  "pmid": "38343809",
-  "first_author": "Varma",
-  "n_authors": 13,
-  "position": 10,
-  "type": "Preprint",
-  "abstract": "Defining the progression of blood biomarkers of Alzheimer's disease (AD) is essential for targeting treatments in patients most likely to benefit from early intervention. We delineated the temporal ordering of blood biomarkers a decade prior to the onset of AD symptoms in participants in the Baltimore Longitudinal Study of Aging. We show that increased astrocyte reactivity, assessed by elevated glial fibrillary acidic protein (GFAP) levels is an early event in the progression of blood biomarker changes in preclinical AD. In AD-converters who are initially cognitively unimpaired (N=158, 377 serial plasma samples), higher plasma GFAP levels are observed as early as 10-years prior to the onset of cognitive impairment due to incident AD compared to individuals who remain cognitively unimpaired (CU, N=160, 379 serial plasma samples). Plasma GFAP levels in AD-converters remain elevated 5-years prior to and coincident with the onset of cognitive impairment due to AD. In participants with neuropathologically confirmed AD, plasma GFAP levels are elevated relative to cognitively normal individuals and intermediate in those who remain cognitively unimpaired despite significant AD pathology (asymptomatic AD). Higher plasma GFAP levels at death are associated with greater severity of both neuritic plaques and neurofibrillary tangles. In the 5XFAD transgenic model of AD, we observed greater GFAP levels in the cortex and hippocampus of transgenic mice relative to wild-type prior to the development of cognitive impairment. Reactive astrocytosis, an established biological response to neuronal injury, may be an early initiator of AD pathogenesis and a promising therapeutic target.",
-  "citations": 16
- },
- {
   "id": "pmid-38266095",
   "title": "CYP46A1-mediated cholesterol turnover induces sex-specific changes in cognition and counteracts memory loss in ovariectomized mice",
   "journal": "Sci Adv",
@@ -11870,20 +11716,6 @@
   "type": "Article",
   "abstract": "Fluid biomarkers capable of specifically tracking tau tangle pathology in vivo are greatly needed. We measured cerebrospinal fluid (CSF) and plasma concentrations of N-terminal tau fragments (NTA-tau), using a novel immunoassay (NTA) in the TRIAD cohort, consisting of 272 individuals assessed with amyloid beta (Aβ) positron emission tomography (PET), tau PET, magnetic resonance imaging (MRI) and cognitive assessments. CSF and plasma NTA-tau concentrations were specifically increased in cognitively impaired Aβ-positive groups. CSF and plasma NTA-tau concentrations displayed stronger correlations with tau PET than with Aβ PET and MRI, both in global uptake and at the voxel level. Regression models demonstrated that both CSF and plasma NTA-tau are preferentially associated with tau pathology. Moreover, plasma NTA-tau was associated with longitudinal tau PET accumulation across the aging and Alzheimer's disease (AD) spectrum. NTA-tau is a biomarker closely associated with in vivo tau deposition in the AD continuum and has potential as a tau tangle biomarker in clinical settings and trials. An assay for detecting N-terminal tau fragments (NTA-tau) in plasma and CSF was evaluated. NTA-tau is more closely associated with tau PET than amyloid PET or neurodegeneration. NTA-tau can successfully track in vivo tau deposition across the AD continuum. Plasma NTA-tau increased over time only in cognitively impaired amyloid-β positive individuals.",
   "citations": 27
- },
- {
-  "id": "pmid-38076824",
-  "title": "A Modified Mediterranean Ketogenic Diet mitigates modifiable risk factors of Alzheimer's Disease: a serum and CSF-based metabolic analysis",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.11.27.23298990",
-  "pmid": "38076824",
-  "first_author": "Schweickart",
-  "n_authors": 21,
-  "position": 14,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is influenced by a variety of modifiable risk factors, including a person's dietary habits. While the ketogenic diet (KD) holds promise in reducing metabolic risks and potentially affecting AD progression, only a few studies have explored KD's metabolic impact, especially on blood and cerebrospinal fluid (CSF). Our study involved participants at risk for AD, either cognitively normal or with mild cognitive impairment. The participants consumed both a modified Mediterranean-ketogenic diet (MMKD) and the American Heart Association diet (AHAD) for 6 weeks each, separated by a 6-week washout period. We employed nuclear magnetic resonance (NMR)-based metabolomics to profile serum and CSF and metagenomics profiling on fecal samples. While the AHAD induced no notable metabolic changes, MMKD led to significant alterations in both serum and CSF. These changes included improved modifiable risk factors, like increased HDL-C and reduced BMI, reversed serum metabolic disturbances linked to AD such as a microbiome-mediated increase in valine levels, and a reduction in systemic inflammation. Additionally, the MMKD was linked to increased amino acid levels in the CSF, a breakdown of branched-chain amino acids (BCAAs), and decreased valine levels. Importantly, we observed a strong correlation between metabolic changes in the CSF and serum, suggesting a systemic regulation of metabolism. Our findings highlight that MMKD can improve AD-related risk factors, reverse some metabolic disturbances associated with AD, and align metabolic changes across the blood-CSF barrier.",
-  "citations": 4
  },
  {
   "id": "pmid-37476993",
@@ -13258,20 +13090,6 @@
   "citations": 6
  },
  {
-  "id": "pmid-37333117",
-  "title": "Age-related differences in the functional topography of the locus coeruleus: implications for cognitive and affective functions",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.02.25.23286442",
-  "pmid": "37333117",
-  "first_author": "Veréb",
-  "n_authors": 13,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "The locus coeruleus (LC) is an important noradrenergic nucleus that has recently attracted a lot of attention because of its emerging role in cognitive and psychiatric disorders. Although previous histological studies have shown that the LC has heterogeneous connections and cellular features, no studies have yet assessed its functional topography in vivo, how this heterogeneity changes over aging and whether it is associated with cognition and mood. Here we employ a gradient-based approach to characterize the functional heterogeneity in the organization of the LC over aging using 3T resting-state fMRI in a population-based cohort aged from 18 to 88 years old (Cambridge Centre for Ageing and Neuroscience cohort, n=618). We show that the LC exhibits a rostro-caudal functional gradient along its longitudinal axis, which was replicated in an independent dataset (Human Connectome Project 7T dataset, n=184). Although the main rostro-caudal direction of this gradient was consistent across age groups, its spatial features varied with increasing age, emotional memory and emotion regulation. More specifically, a loss of rostral-like connectivity, more clustered functional topography and greater asymmetry between right and left LC gradients was associated with higher age and worse behavioral performance. Furthermore, participants with higher-than-normal Hospital Anxiety and Depression Scale ratings exhibited alterations in the gradient as well, which manifested in greater asymmetry. These results provide an in vivo account of how the functional topography of the LC changes over aging, and imply that spatial features of this organization are relevant markers of LC-related behavioral measures and psychopathology.",
-  "citations": 4
- },
- {
   "id": "pmid-37280232",
   "title": "Biomarkers of central and peripheral inflammation mediate the association between HIV and depressive symptoms",
   "journal": "Transl Psychiatry",
@@ -14446,20 +14264,6 @@
   "type": "Article",
   "abstract": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is the most common monogenic form of familial small vessel disease; no preventive or curative therapy is available. CADASIL is caused by mutations in the NOTCH3 gene, resulting in a mutated NOTCH3 receptor, with aggregation of the NOTCH3 extracellular domain (ECD) around vascular smooth muscle cells. In this study, we have developed a novel active immunization therapy specifically targeting CADASIL-like aggregated NOTCH3 ECD. Immunizing CADASIL TgN3R182C150 mice with aggregates composed of CADASIL-R133C mutated and wild-type EGF1-5 repeats for a total of 4 months resulted in a marked reduction (38-48%) in NOTCH3 deposition around brain capillaries, increased microglia activation and lowered serum levels of NOTCH3 ECD. Active immunization did not impact body weight, general behavior, the number and integrity of vascular smooth muscle cells in the retina, neuronal survival, or inflammation or the renal system, suggesting that the therapy is tolerable. This is the first therapeutic study reporting a successful reduction of NOTCH3 accumulation in a CADASIL mouse model supporting further development towards clinical application for the benefit of CADASIL patients.",
   "citations": 24
- },
- {
-  "id": "pmid-36778243",
-  "title": "Astrocyte reactivity influences the association of amyloid-β and tau biomarkers in preclinical Alzheimer's disease",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-2507179/v1",
-  "pmid": "36778243",
-  "first_author": "Pascoal",
-  "n_authors": 33,
-  "position": 23,
-  "type": "Preprint",
-  "abstract": "An unresolved question for the understanding of Alzheimer's disease (AD) pathophysiology is why a significant percentage of amyloid β (Aβ)-positive cognitively unimpaired (CU) individuals do not develop detectable downstream tau pathology and, consequently, clinical deterioration. In vitro evidence suggests that reactive astrocytes are key to unleashing Aβ effects in pathological tau phosphorylation. In a large study ( n =1,016) across three cohorts, we tested whether astrocyte reactivity modulates the association of Aβ with plasma tau phosphorylation in CU people. We found that Aβ pathology was associated with increased plasma phosphorylated tau levels only in individuals positive for astrocyte reactivity (Ast+). Cross-sectional and longitudinal tau-PET analysis revealed that tau tangles accumulated as a function of Aβ burden only in CU Ast+ individuals with a topographic distribution compatible with early AD. Our findings suggest that increased astrocyte reactivity is an important upstream event linking Aβ burden with initial tau pathology which might have implications for the biological definition of preclinical AD and for selecting individuals for early preventive clinical trials.",
-  "citations": 2
  },
  {
   "id": "pmid-36769057",
@@ -22090,20 +21894,6 @@
   "type": "Article",
   "abstract": "Traumatic brain injury (TBI) often results in persistent disability, due particularly to cognitive impairments. Outcomes remain difficult to predict but appear to relate to axonal injury. Several new approaches involving fluid and neuroimaging biomarkers show promise to sensitively quantify axonal injury. By assessing these longitudinally in a large cohort, we aim both to improve our understanding of the pathophysiology of TBI, and provide better tools to predict clinical outcome. BIOmarkers of AXonal injury after TBI is a prospective longitudinal study of fluid and neuroimaging biomarkers of axonal injury after moderate-to-severe TBI, currently being conducted across multiple European centres. We will provide a detailed characterisation of axonal injury after TBI, using fluid (such as plasma/microdialysate neurofilament light) and neuroimaging biomarkers (including diffusion tensor MRI), which will then be related to detailed clinical, cognitive and functional outcome measures. We aim to recruit at least 250 patients, including 40 with cerebral microdialysis performed, with serial assessments performed twice in the first 10 days after injury, subacutely at 10 days to 6 weeks, at 6 and 12 months after injury. The relevant ethical approvals have been granted by the following ethics committees: in London, by the Camberwell St Giles Research Ethics Committee; in Policlinico (Milan), by the Comitato Etico Milano Area 2; in Niguarda (Milan), by the Comitato Etico Milano Area 3; in Careggi (Florence), by the Comitato Etico Regionale per la Sperimentazione Clinica della Regione Toscana, Sezione area vasta centro; in Trento, by the Trento Comitato Etico per le Sperimentazioni Cliniche, Azienda Provinciale per i Servizi Sanitari della Provincia autonoma di Trento; in Lausanne, by the Commission cantonale d'éthique de la recherche sur l'être humain; in Ljubljana, by the National Medical Ethics Committee at the Ministry of Health of the Republic of Slovenia. The study findings will be disseminated to patients, healthcare professionals, academics and policy-makers including through presentation at conferences and peer-reviewed publications. Data will be shared with approved researchers to provide further insights for patient benefit. NCT03534154.",
   "citations": 20
- },
- {
-  "id": "pmid-33173883",
-  "title": "Cerebrospinal fluid total tau levels indicate aberrant neuronal plasticity in Alzheimer's disease",
-  "journal": "medRxiv",
-  "year": 2020,
-  "doi": "10.1101/2020.10.29.20211920",
-  "pmid": "33173883",
-  "first_author": "Visser",
-  "n_authors": 29,
-  "position": 28,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is characterised by abnormal amyloid beta and tau processing. Previous studies reported that cerebrospinal fluid (CSF) total tau (t-tau) levels vary between patients. Here we show that CSF t-tau variability is associated with distinct impairments in neuronal plasticity mediated by gene repression factors SUZ12 and REST. AD individuals with abnormal t-tau levels have increased CSF concentrations of plasticity proteins regulated by SUZ12 and REST. AD individuals with normal t-tau, on the contrary, have decreased concentrations of these plasticity proteins and increased concentrations in proteins associated with blood-brain and blood CSF-barrier dysfunction. Genomic analyses suggested that t-tau levels in part depend on genes involved in gene expression. The distinct plasticity abnormalities in AD as signaled by t-tau urge the need for personalised treatment.",
-  "citations": 2
  },
  {
   "id": "pmid-33098804",

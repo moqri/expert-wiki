@@ -434,20 +434,6 @@
   "citations": 4
  },
  {
-  "id": "pmid-41728293",
-  "title": "The prognostic value of blood-based p-tau217 levels on progression to clinical impairment",
-  "journal": "medRxiv",
-  "year": 2026,
-  "doi": "10.64898/2026.02.06.26345770",
-  "pmid": "41728293",
-  "first_author": "Buckley",
-  "n_authors": 37,
-  "position": 37,
-  "type": "Preprint",
-  "abstract": "Plasma p-tau217 closely tracks amyloid-β (Aβ) pathology, yet its ability to predict long-term clinical progression in cognitively unimpaired (CU) adults remains uncertain. We analyzed harmonized data from 2,705 CU participants (Agemean=69.8±7years; Female=63%) across six longitudinal cohorts with up to 13.5 years of follow-up. Cox models evaluated associations between p-tau217 and progression to a clinical diagnosis of cognitive impairment, while natural cubic spline models assessed associations with longitudinal decline on a cognitive composite. Higher p-tau217 was associated with increased risk of progression (hazard-ratio[HR]=1.38; 95%CI:1.31-1.44), independent of demographics and APOEε4, and in models with Aβ-PET (HR=1.30; 95%CI:1.23-1.38). Very high p-tau217 levels (>2.5SD) were associated with 61%[95%CI:53-68%] absolute risk of progression over 10 years. Elevated p-tau217 associated with accelerated cognitive decline, both independent of, and synergistic with, greater Aβ-PET. These findings establish plasma p-tau217 as a robust prognostic marker in preclinical AD and support its value in future individualized risk prediction.",
-  "citations": 2
- },
- {
   "id": "pmid-41724695",
   "title": "Whole blood gene expression moderates associations between AD biomarkers and cognitive decline in cognitively unimpaired older adults",
   "journal": "Alzheimers Dement",
@@ -1258,20 +1244,6 @@
   "type": "Article",
   "abstract": "Anxiety disorders and subsyndromal anxiety symptoms are highly prevalent in late life. Recent studies support that anxiety may be a neuropsychiatric symptom during preclinical Alzheimer's disease (AD) and that higher anxiety is associated with more rapid cognitive decline and progression to cognitive impairment. However, the associations of specific anxiety symptoms with AD pathologies and with co-occurring subjective and objective cognitive changes have not yet been established. Baseline data from the A4 and Longitudinal Evaluation of Amyloid Risk and Neurodegeneration studies were analyzed. Older adult participants (n = 4,486) underwent assessments of anxiety (State-Trait Anxiety Inventory-6 item version [STAI]), and cerebral amyloid-beta (Aβ; 18F-florbetapir) PET and a subset underwent tau (18F-flortaucipir) PET. Linear regressions estimated associations of Aβ in a cortical composite and tau in the amygdala, entorhinal, and inferior temporal regions with STAI-Total and individual STAI item scores. Models adjusted for age, sex, education, marital status, depression, Apolipoprotein ε4 genotype, and subjective and objective cognition (Cognitive Function Index-participant; Preclinical Alzheimer Cognitive Composite). Greater Aβ deposition was significantly associated with higher STAI-Worry, adjusting for all covariates, but not with other STAI items or STAI-Total scores. In mediation analyses, the association of Aβ with STAI-Worry was partially mediated by subjective cognition with a stronger direct effect. No associations were found for regional tau deposition with STAI-Total or STAI-Worry score. Greater worry was associated with Aβ but not tau deposition, independent of subjective and objective cognition in cognitively unimpaired (CU) older adults. These findings implicate worry as an early, specific behavioral marker and a possible therapeutic target in preclinical AD.",
   "citations": 4
- },
- {
-  "id": "pmid-39228697",
-  "title": "Rethinking the residual approach: Leveraging machine learning to operationalize cognitive resilience in Alzheimer's disease",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.08.19.24312256",
-  "pmid": "39228697",
-  "first_author": "Birkenbihl",
-  "n_authors": 35,
-  "position": 32,
-  "type": "Preprint",
-  "abstract": "Cognitive resilience describes the phenomenon of individuals evading cognitive decline despite prominent Alzheimer's disease neuropathology. Operationalization and measurement of this latent construct is non-trivial as it cannot be directly observed. The residual approach has been widely applied to estimate CR, where the degree of resilience is estimated through a linear model's residuals. We demonstrate that this approach makes specific, uncontrollable assumptions and likely leads to biased and erroneous resilience estimates. We propose an alternative strategy which overcomes the standard approach's limitations using machine learning principles. Our proposed approach makes fewer assumptions about the data and construct to be measured and achieves better estimation accuracy on simulated ground-truth data.",
-  "citations": 0
  },
  {
   "id": "pmid-39074479",

@@ -714,20 +714,6 @@
   "citations": 11
  },
  {
-  "id": "pmid-40791724",
-  "title": "An unbiased comparison of 14 epigenetic clocks in relation to 10-year onset of 174 disease outcomes in 18,859 individuals",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.07.14.25331494",
-  "pmid": "40791724",
-  "first_author": "Mavrommatis",
-  "n_authors": 10,
-  "position": 7,
-  "type": "Preprint",
-  "abstract": "Epigenetic Clocks have been trained to predict chronological age, healthspan and lifespan. Such clocks are often analysed in relation to disease outcomes - typically using small datasets and a limited number of clocks. Here, we present the first large-scale (n=18,849), unbiased comparison of 14 widely used clocks as predictors of 174 incident disease outcomes and all-cause mortality. Second-generation clocks significantly outperformed first-generation clocks, which have limited applications in disease settings. Of the 176 Bonferroni significant (P<0.05/174) associations, there were 27 diseases (including primary lung cancer and diabetes) where the hazard ratio for the clock exceeded the clock's association with all-cause mortality. Furthermore, there were 35 instances where adding a clock to a null classification model with traditional risk factors increased the classification accuracy by >1% with an AUCfull > 0.80. Second-generation epigenetic clocks show promise for disease risk prediction, particularly in relation to respiratory and liver-based conditions.",
-  "citations": 6
- },
- {
   "id": "pmid-40527938",
   "title": "Skin health and biological aging",
   "journal": "Nat Aging",
@@ -1174,20 +1160,6 @@
   "type": "Article",
   "abstract": "Age-related changes in DNA methylation (DNAm) form the basis of the most robust predictors of age-epigenetic clocks-but a clear mechanistic understanding of exactly which aspects of aging are quantified by these clocks is lacking. Here, to clarify the nature of epigenetic aging, we juxtapose the dynamics of tissue and single-cell DNAm in mice. We compare these changes during early development with those observed during adult aging in mice, and corroborate our analyses with a single-cell RNA sequencing analysis within the same multiomics dataset. We show that epigenetic aging involves co-regulated changes as well as a major stochastic component, and this is consistent with transcriptional patterns. We further support the finding of stochastic epigenetic aging by direct tissue and single-cell DNAm analyses and modeling of aging DNAm trajectories with a stochastic process akin to radiocarbon decay. Finally, we describe a single-cell algorithm for the identification of co-regulated and stochastic CpG clusters showing consistent transcriptomic coordination patterns. Together, our analyses increase our understanding of the basis of epigenetic clocks and highlight potential opportunities for targeting aging and evaluating longevity interventions.",
   "citations": 67
- },
- {
-  "id": "pmid-38712089",
-  "title": "A disease similarity approach identifies short-lived Niemann-Pick type C disease mice with accelerated brain aging as a novel mouse model for Alzheimer's disease and aging research",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.04.19.590328",
-  "pmid": "38712089",
-  "first_author": "Gujjala",
-  "n_authors": 9,
-  "position": 7,
-  "type": "Preprint",
-  "abstract": "Since its first description in 1906 by Dr. Alois Alzheimer, Alzheimer's disease (AD) has been the most common type of dementia. Initially thought to be caused by age-associated accumulation of plaques, in recent years, research has increasingly associated AD with lysosomal storage and metabolic disorders, and the explanation of its pathogenesis has shifted from amyloid and tau accumulation to oxidative stress and impaired lipid and glucose metabolism aggravated by hypoxic conditions. However, the underlying mechanisms linking those cellular processes and conditions to disease progression have yet to be defined. Here, we applied a disease similarity approach to identify unknown molecular targets of AD by using transcriptomic data from congenital diseases known to increase AD risk, namely Down Syndrome, Niemann Pick Disease Type C (NPC), and Mucopolysaccharidoses I. We uncovered common pathways, hub genes, and miRNAs across in vitro and in vivo models of these diseases as potential molecular targets for neuroprotection and amelioration of AD pathology, many of which have never been associated with AD. We then investigated common molecular alterations in brain samples from an NPC disease mouse model by juxtaposing them with brain samples of both human and mouse models of AD. Detailed phenotypic and molecular analyses revealed that the NPC mut mouse model can serve as a potential short-lived in vivo model for AD research and for understanding molecular factors affecting brain aging. This research represents the first comprehensive approach to congenital disease association with neurodegeneration and a new perspective on AD research while highlighting shortcomings and lack of correlation in diverse in vitro models. Considering the lack of an AD mouse model that recapitulates the physiological hallmarks of brain aging, the characterization of a short-lived NPC mouse model will further accelerate the research in these fields and offer a unique model for understanding the molecular mechanisms of AD from a perspective of accelerated brain aging.",
-  "citations": 2
  },
  {
   "id": "pmid-38713165",

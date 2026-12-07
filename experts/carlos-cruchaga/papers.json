@@ -1498,20 +1498,6 @@
   "citations": 39
  },
  {
-  "id": "pmid-40585127",
-  "title": "A Comprehensive Study of Circulating Blood Linear RNA nominates CD55 and DLD as novel causal genes and early-stage biomarkers for Parkinson's Disease",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.06.20.25329948",
-  "pmid": "40585127",
-  "first_author": "Beric",
-  "n_authors": 16,
-  "position": 15,
-  "type": "Preprint",
-  "abstract": "We leveraged transcriptomic data from 4,343 participants from four independent datasets to robustly identify and annotate circulating PD-associated transcripts. We identified 296 differentially expressed transcripts, 28 of which were transcribed from known PD-associated loci. Further, we found a significant overlap between our findings and transcripts dysregulated in brain, as well as proteins differentially accumulated in CSF. Expression of the identified transcripts was affected by genetic background including ancestry and PD-related mutations, and nearly half of the identified transcripts were dysregulated before symptom onset. The differentially expressed transcripts were utilized to develop three predictive models that distinguished between PD and healthy controls with a ROC AUC of 0.727-0.733. The predictive models were capable of detecting PD transcriptomic signatures even before symptom onset. One transcript, DLD, showed particular promise as an early stage, minimally invasive PD biomarker that was differentially expressed in whole blood, brain and CSF. This transcript significantly related to PD in the eQTL analyses and in two of the three predictive models.",
-  "citations": 3
- },
- {
   "id": "pmid-40556318",
   "title": "Novel early-onset Alzheimer-associated genes influence risk through dysregulation of glutamate, immune activation, and intracellular signaling pathways",
   "journal": "Alzheimers Dement",
@@ -1566,20 +1552,6 @@
   "type": "Article",
   "abstract": "Advances in proteomics research have enhanced our understanding of disease biology. In a recent issue of Cell, Malmström et al. constructed a comprehensive proteome atlas linking proteins to specific tissues and blood cells to enable tracking of pathological changes and paving the way for broader applications in plasma proteomics across diverse diseases.",
   "citations": 2
- },
- {
-  "id": "pmid-40470240",
-  "title": "GWAS meta-analysis of CSF Alzheimer's disease biomarkers 18,948 individuals reveal novel loci and genes regulating lipid metabolism, brain volume and autophagy",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-6597595/v1",
-  "pmid": "40470240",
-  "first_author": "Cruchaga",
-  "n_authors": 153,
-  "position": 1,
-  "type": "Preprint",
-  "abstract": "Cerebrospinal fluid (CSF) amyloid beta (Aβ42), total tau (t-tau), and phosphorylated tau (p-tau181) are well accepted markers of Alzheimer's disease. We performed a GWAS meta-analysis including 18,948 individuals of European and 416 non-European ancestry. We identified 12 genome-wide significant loci across all three biomarkers, eight of them novel. We replicated the association of CSF biomarkers with APOE , CR1 , GMNC/CCDC50 and C16orf95/MAP1LC3B . Novel loci included BIN1 for Aβ42 and GNA12, MS4A6A, SLCO1A2 with both t-tau and p-tau181, as well as additional loci on chr. 8, near ANGPT1 and chr. 9 near SMARCA2 . We also demonstrated that these variants were not only associated with CSF level of the three biomarkers but also showed significant association with AD risk, disease progression and/or brain amyloidosis. The associated genes are implicated in lipid metabolism independent APOE , as well as autophagy and brain volume regulation driven by t-tau and p-tau181 dysregulation.",
-  "citations": 0
  },
  {
   "id": "pmid-40088886",
@@ -1960,20 +1932,6 @@
   "citations": 64
  },
  {
-  "id": "pmid-39483923",
-  "title": "Polygenic proxies of age-related plasma protein levels reveal TIMP2 role in cognitive performance",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-5267673/v1",
-  "pmid": "39483923",
-  "first_author": "Anastasi",
-  "n_authors": 15,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "While numerous studies have identified blood proteins that modulate brain aging in mice, the direct translation of these findings to human health remains a substantial challenge. Bridging this gap is critical for developing interventions that can effectively target human brain aging and associated diseases. We first identified 12 proteins with aging or rejuvenating properties in murine brains through a systematic review. Using protein quantitative trait loci data for these proteins, we developed polygenic scores to predict plasma protein levels, which we then validated in two independent human cohorts. We employed association models to explore the association between these genetically predicted protein levels and cognitive performance, focusing specifically on their interaction with key genetic markers such as sex, APOE-ε4 and Aβ42 status. Predicted plasma levels of Tissue Inhibitor of Metalloproteinases 2 (TIMP2) were significantly associated with improved global cognition and memory performance in humans, also when the models were stratified by sex, APOE-ε4, and Aβ42 status. This finding aligns with TIMP2's brain-rejuvenating role in murine models, suggesting it as a promising therapeutic target for brain aging and age-related brain diseases in humans.",
-  "citations": 1
- },
- {
   "id": "pmid-39440304",
   "title": "Axonal damage and inflammation response are biological correlates of decline in small-world values: a cohort study in autosomal dominant Alzheimer's disease",
   "journal": "Brain Commun",
@@ -2100,20 +2058,6 @@
   "citations": 12
  },
  {
-  "id": "pmid-39211866",
-  "title": "Polygenic proxies of age-related plasma protein levels reveal TIMP2 role in cognitive performance",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.07.23.24310854",
-  "pmid": "39211866",
-  "first_author": "Anastasi",
-  "n_authors": 15,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "Several studies have identified blood proteins that influence brain aging performance in mice, yet translating these findings to humans remains challenging. Here we found that higher predicted plasma levels of Tissue Inhibitor of Metalloproteinases 2 (TIMP2) were significantly associated with improved global cognition and memory performance in humans. We first identified 12 proteins with aging or rejuvenating effects on murine brains through a systematic review. Using protein quantitative trait loci data for these proteins, we computed polygenic scores as proxies for plasma protein levels and validated their prediction accuracy in two independent cohorts. Association models between genetic proxies and cognitive performance highlighted the significance of TIMP2, also when the models were stratified by sex, APOE -ε4, and Aβ42 status. This finding aligns with TIMP2's brain-rejuvenating role in murine models, suggesting it as a promising therapeutic target for brain aging and age-related brain diseases in humans.",
-  "citations": 0
- },
- {
   "id": "pmid-38997326",
   "title": "Genetic and multi-omic resources for Alzheimer disease and related dementia from the Knight Alzheimer Disease Research Center",
   "journal": "Sci Data",
@@ -2210,20 +2154,6 @@
   "type": "Article",
   "abstract": "Alzheimer's disease (AD) is currently defined by the aggregation of amyloid-β (Aβ) and tau proteins in the brain. Although biofluid biomarkers are available to measure Aβ and tau pathology, few markers are available to measure the complex pathophysiology that is associated with these two cardinal neuropathologies. Here, we characterized the proteomic landscape of cerebrospinal fluid (CSF) changes associated with Aβ and tau pathology in 300 individuals using two different proteomic technologies-tandem mass tag mass spectrometry and SomaScan. Integration of both data types allowed for generation of a robust protein coexpression network consisting of 34 modules derived from 5242 protein measurements, including disease-relevant modules associated with autophagy, ubiquitination, endocytosis, and glycolysis. Three modules strongly associated with the apolipoprotein E ε4 (APOE ε4) AD risk genotype mapped to oxidant detoxification, mitogen-associated protein kinase signaling, neddylation, and mitochondrial biology and overlapped with a previously described lipoprotein module in serum. Alterations of all three modules in blood were associated with dementia more than 20 years before diagnosis. Analysis of CSF samples from an AD phase 2 clinical trial of atomoxetine (ATX) demonstrated that abnormal elevations in the glycolysis CSF module-the network module most strongly correlated to cognitive function-were reduced by ATX treatment. Clustering of individuals based on their CSF proteomic profiles revealed heterogeneity of pathological changes not fully reflected by Aβ and tau.",
   "citations": 60
- },
- {
-  "id": "pmid-38947020",
-  "title": "Sex and aging signatures of proteomics in human cerebrospinal fluid identify distinct clusters linked to neurodegeneration",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.06.18.24309102",
-  "pmid": "38947020",
-  "first_author": "Seo",
-  "n_authors": 15,
-  "position": 14,
-  "type": "Preprint",
-  "abstract": "Sex and age are major risk factors for chronic diseases. Recent studies examining age-related molecular changes in plasma provided insights into age-related disease biology. Cerebrospinal fluid (CSF) proteomics can provide additional insights into brain aging and neurodegeneration. By comprehensively examining 7,006 aptamers targeting 6,139 proteins in CSF obtained from 660 healthy individuals aged from 43 to 91 years old, we subsequently identified significant sex and aging effects on 5,097 aptamers in CSF. Many of these effects on CSF proteins had different magnitude or even opposite direction as those on plasma proteins, indicating distinctive CSF-specific signatures. Network analysis of these CSF proteins revealed not only modules associated with healthy aging but also modules showing sex differences. Through subsequent analyses, several modules were highlighted for their proteins implicated in specific diseases. Module 2 and 6 were enriched for many aging diseases including those in the circulatory systems, immune mechanisms, and neurodegeneration. Together, our findings fill a gap of current aging research and provide mechanistic understanding of proteomic changes in CSF during a healthy lifespan and insights for brain aging and diseases.",
-  "citations": 4
  },
  {
   "id": "pmid-38683602",
@@ -2422,20 +2352,6 @@
   "citations": 9
  },
  {
-  "id": "pmid-38410465",
-  "title": "Multi-cohort cerebrospinal fluid proteomics identifies robust molecular signatures for asymptomatic and symptomatic Alzheimer's disease",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-3631708/v1",
-  "pmid": "38410465",
-  "first_author": "Cruchaga",
-  "n_authors": 28,
-  "position": 1,
-  "type": "Preprint",
-  "abstract": "Changes in Amyloid-β (A), hyperphosphorylated Tau (T) in brain and cerebrospinal fluid (CSF) precedes AD symptoms, making CSF proteome a potential avenue to understand the pathophysiology and facilitate reliable diagnostics and therapies. Using the AT framework and a three-stage study design (discovery, replication, and meta-analysis), we identified 2,173 proteins dysregulated in AD, that were further validated in a third totally independent cohort. Machine learning was implemented to create and validate highly accurate and replicable (AUC>0.90) models that predict AD biomarker positivity and clinical status. These models can also identify people that will convert to AD and those AD cases with faster progression. The associated proteins cluster in four different protein pseudo-trajectories groups spanning the AD continuum and were enrichment in specific pathways including neuronal death, apoptosis and tau phosphorylation (early stages), microglia dysregulation and endolysosomal dysfuncton(mid-stages), brain plasticity and longevity (mid-stages) and late microglia-neuron crosstalk (late stages).",
-  "citations": 9
- },
- {
   "id": "pmid-39911968",
   "title": "A 3'UTR Insertion Is a Candidate Causal Variant at the TMEM106B Locus Associated With Increased Risk for FTLD-TDP",
   "journal": "Neurol Genet",
@@ -2490,20 +2406,6 @@
   "type": "Article",
   "abstract": "This study aimed to investigate the influence of the overall Alzheimer's disease (AD) genetic architecture on Down syndrome (DS) status, cognitive measures, and cerebrospinal fluid (CSF) biomarkers. AD polygenic risk scores (PRS) were tested for association with DS-related traits. The AD risk PRS was associated with disease status in several cohorts of sporadic late- and early-onset and familial late-onset AD, but not in familial early-onset AD or DS. On the other hand, lower DS Mental Status Examination memory scores were associated with higher PRS, independent of intellectual disability and APOE (PRS including APOE, PRSAPOE , p = 2.84 × 10-4 ; PRS excluding APOE, PRSnonAPOE , p = 1.60 × 10-2 ). PRSAPOE exhibited significant associations with Aβ42, tTau, pTau, and Aβ42/40 ratio in DS. These data indicate that the AD genetic architecture influences cognitive and CSF phenotypes in DS adults, supporting common pathways that influence memory decline in both traits. Examination of the polygenic risk of AD in DS presented here is the first of its kind. AD PRS influences memory aspects in DS individuals, independently of APOE genotype. These results point to an overlap between the genes and pathways that leads to AD and those that influence dementia and memory decline in the DS population. APOE ε4 is linked to DS cognitive decline, expanding cognitive insights in adults.",
   "citations": 16
- },
- {
-  "id": "pmid-38343838",
-  "title": "Circulating blood circular RNA in Parkinson's Disease; a systematic study",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.01.22.24301623",
-  "pmid": "38343838",
-  "first_author": "Beric",
-  "n_authors": 10,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "We aimed to identify circRNAs associated with Parkinson's disease (PD) by leveraging 1,848 participants and 1,789 circRNA from two of the largest publicly available studies with longitudinal clinical and blood transcriptomic data. To comprehensively understand changes in circRNAs we performed a cross-sectional study utilizing the last visit of each participant, and a longitudinal (mix model) analysis that included 1,166 participants with at least two time points. We identified 192 circRNAs differentially expressed in PD participants compared to healthy controls, with effects that were consistent in the mixed models, mutation carriers, and diverse ancestry. Finally, we included the 149 circRNA in a model with a ROC AUC of 0.825, showing that have the potential to aid the diagnosis of PD. Overall, we demonstrated that circRNAs play an important role in PD and can be leveraged as biomarkers.",
-  "citations": 3
  },
  {
   "id": "pmid-38263370",
@@ -2772,20 +2674,6 @@
   "citations": 26
  },
  {
-  "id": "pmid-37790435",
-  "title": "Complexities of cerebral small vessel disease, blood pressure, and dementia relationship: new insights from genetics",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.08.08.23293761",
-  "pmid": "37790435",
-  "first_author": "Sargurupremraj",
-  "n_authors": 34,
-  "position": 16,
-  "type": "Preprint",
-  "abstract": "There is increasing recognition that vascular disease, which can be treated, is a key contributor to dementia risk. However, the contribution of specific markers of vascular disease is unclear and, as a consequence, optimal prevention strategies remain unclear. To disentangle the causal relation of several key vascular traits to dementia risk: (i) white matter hyperintensity (WMH) burden, a highly prevalent imaging marker of covert cerebral small vessel disease (cSVD); (ii) clinical stroke; and (iii) blood pressure (BP), the leading risk factor for cSVD and stroke, for which efficient therapies exist. To account for potential epidemiological biases inherent to late-onset conditions like dementia. This study first explored the association of genetically determined WMH, BP levels and stroke risk with AD using summary-level data from large genome-wide association studies (GWASs) in a two-sample Mendelian randomization (MR) framework. Second, leveraging individual-level data from large longitudinal population-based cohorts and biobanks with prospective dementia surveillance, the association of weighted genetic risk scores (wGRSs) for WMH, BP, and stroke with incident all-cause-dementia was explored using Cox-proportional hazard and multi-state models. The data analysis was performed from July 26, 2020, through July 24, 2022. Genetically determined levels of WMH volume and BP (systolic, diastolic and pulse blood pressures) and genetic liability to stroke. The summary-level MR analyses focused on the outcomes from GWAS of clinically diagnosed AD (n-cases=21,982) and GWAS additionally including self-reported parental history of dementia as a proxy for AD diagnosis (ADmeta, n-cases=53,042). For the longitudinal analyses, individual-level data of 157,698 participants with 10,699 incident all-cause-dementia were studied, exploring AD, vascular or mixed dementia in secondary analyses. In the two-sample MR analyses, WMH showed strong evidence for a causal association with increased risk of ADmeta (OR, 1.16; 95%CI:1.05-1.28; P=.003) and AD (OR, 1.28; 95%CI:1.07-1.53; P=.008), after accounting for genetically determined pulse pressure for the latter. Genetically predicted BP traits showed evidence for a protective association with both clinically defined AD and ADmeta, with evidence for confounding by shared genetic instruments. In longitudinal analyses the wGRSs for WMH, but not BP or stroke, showed suggestive association with incident all-cause-dementia (HR, 1.02; 95%CI:1.00-1.04; P=.06). BP and stroke wGRSs were strongly associated with mortality but there was no evidence for selective survival bias during follow-up. In secondary analyses, polygenic scores with more liberal instrument definition showed association of both WMH and stroke with all-cause-dementia, AD, and vascular or mixed dementia; associations of stroke, but not WMH, with dementia outcomes were markedly attenuated after adjusting for interim stroke. These findings provide converging evidence that WMH is a leading vascular contributor to dementia risk, which may better capture the brain damage caused by BP (and other etiologies) than BP itself and should be targeted in priority for dementia prevention in the population.",
-  "citations": 2
- },
- {
   "id": "pmid-37637960",
   "title": "Editorial: Molecular and cellular mechanisms of synaptopathies: emerging synaptic aging-related molecular pathways in neurological disorders",
   "journal": "Front Aging Neurosci",
@@ -3008,20 +2896,6 @@
   "type": "Article",
   "abstract": "Alzheimer's disease (AD) pathology is thought to progress from normal cognition through preclinical disease and ultimately to symptomatic AD with cognitive impairment. Recent work suggests that the gut microbiome of symptomatic patients with AD has an altered taxonomic composition compared with that of healthy, cognitively normal control individuals. However, knowledge about changes in the gut microbiome before the onset of symptomatic AD is limited. In this cross-sectional study that accounted for clinical covariates and dietary intake, we compared the taxonomic composition and gut microbial function in a cohort of 164 cognitively normal individuals, 49 of whom showed biomarker evidence of early preclinical AD. Gut microbial taxonomic profiles of individuals with preclinical AD were distinct from those of individuals without evidence of preclinical AD. The change in gut microbiome composition correlated with β-amyloid (Aβ) and tau pathological biomarkers but not with biomarkers of neurodegeneration, suggesting that the gut microbiome may change early in the disease process. We identified specific gut bacterial taxa associated with preclinical AD. Inclusion of these microbiome features improved the accuracy, sensitivity, and specificity of machine learning classifiers for predicting preclinical AD status when tested on a subset of the cohort (65 of the 164 participants). Gut microbiome correlates of preclinical AD neuropathology may improve our understanding of AD etiology and may help to identify gut-derived markers of AD risk.",
   "citations": 321
- },
- {
-  "id": "pmid-37333177",
-  "title": "Unique genetic architecture of CSF and brain metabolites pinpoints the novel targets for the traits of human wellness",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-2923409/v1",
-  "pmid": "37333177",
-  "first_author": "Wang",
-  "n_authors": 24,
-  "position": 24,
-  "type": "Preprint",
-  "abstract": "Brain metabolism perturbation can contribute to traits and diseases. We conducted the first large-scale CSF and brain genome-wide association studies, which identified 219 independent associations (59.8% novel) for 144 CSF metabolites and 36 independent associations (55.6% novel) for 34 brain metabolites. Most of the novel signals (97.7% and 70.0% in CSF and brain) were tissue specific. We also integrated MWAS-FUSION approaches with Mendelian Randomization and colocalization to identify causal metabolites for 27 brain and human wellness phenotypes and identified eight metabolites to be causal for eight traits (11 relationships). Low mannose level was causal to bipolar disorder and as dietary supplement it may provide therapeutic benefits. Low galactosylglycerol level was found causal to Parkinson's Disease (PD). Our study expanded the knowledge of MQTL in central nervous system, provided insights into human wellness, and successfully demonstrates the utility of combined statistical approaches to inform interventions.",
-  "citations": 7
  },
  {
   "id": "pmid-37200393",
@@ -4184,20 +4058,6 @@
   "type": "Article",
   "abstract": "Alpha-synuclein is the main protein component of Lewy bodies, the pathological hallmark of Parkinson's disease. However, genetic modifiers of cerebrospinal fluid (CSF) alpha-synuclein levels remain unknown. The use of CSF levels of amyloid beta1-42, total tau, and phosphorylated tau181 as quantitative traits in genetic studies have provided novel insights into Alzheimer's disease pathophysiology. A systematic study of the genomic architecture of CSF biomarkers in Parkinson's disease has not yet been conducted. Here, genome-wide association studies of CSF biomarker levels in a cohort of individuals with Parkinson's disease and controls (N = 1960) were performed. PD cases exhibited significantly lower CSF biomarker levels compared to controls. A SNP, proxy for APOE ε4, was associated with CSF amyloid beta1-42 levels (effect = - 0.5, p = 9.2 × 10-19). No genome-wide loci associated with CSF alpha-synuclein, total tau, or phosphorylated tau181 levels were identified in PD cohorts. Polygenic risk score constructed using the latest Parkinson's disease risk meta-analysis were associated with Parkinson's disease status (p = 0.035) and the genomic architecture of CSF amyloid beta1-42 (R2 = 2.29%; p = 2.5 × 10-11). Individuals with higher polygenic risk scores for PD risk presented with lower CSF amyloid beta1-42 levels (p = 7.3 × 10-04). Two-sample Mendelian Randomization revealed that CSF amyloid beta1-42 plays a role in Parkinson's disease (p = 1.4 × 10-05) and age at onset (p = 7.6 × 10-06), an effect mainly mediated by variants in the APOE locus. In a subset of PD samples, the APOE ε4 allele was associated with significantly lower levels of CSF amyloid beta1-42 (p = 3.8 × 10-06), higher mean cortical binding potentials (p = 5.8 × 10-08), and higher Braak amyloid beta score (p = 4.4 × 10-04). Together these results from high-throughput and hypothesis-free approaches converge on a genetic link between Parkinson's disease, CSF amyloid beta1-42, and APOE.",
   "citations": 22
- },
- {
-  "id": "pmid-33173895",
-  "title": "Multi-ancestry genetic study in 5,876 patients identifies an association between excitotoxic genes and early outcomes after acute ischemic stroke",
-  "journal": "medRxiv",
-  "year": 2020,
-  "doi": "10.1101/2020.10.29.20222257",
-  "pmid": "33173895",
-  "first_author": "Ibanez",
-  "n_authors": 73,
-  "position": 73,
-  "type": "Preprint",
-  "abstract": "During the first hours after stroke onset neurological deficits can be highly unstable: some patients rapidly improve, while others deteriorate. This early neurological instability has a major impact on long-term outcome. Here, we aimed to determine the genetic architecture of early neurological instability measured by the difference between NIH stroke scale (NIHSS) within six hours of stroke onset and NIHSS at 24h (ΔNIHSS). A total of 5,876 individuals from seven countries (Spain, Finland, Poland, United States, Costa Rica, Mexico and Korea) were studied using a multi-ancestry meta-analyses. We found that 8.7% of ΔNIHSS variance was explained by common genetic variations, and also that early neurological instability has a different genetic architecture than that of stroke risk. Seven loci (2p25.1, 2q31.2, 2q33.3, 4q34.3, 5q33.2, 6q26 and 7p21.1) were genome-wide significant and explained 2.1% of the variability suggesting that additional variants influence early change in neurological deficits. We used functional genomics and bioinformatic annotation to identify the genes driving the association from each loci. eQTL mapping and SMR indicate that ADAM23 (log Bayes Factor (LBF)=6.34) was driving the association for 2q33.3. Gene based analyses suggested that GRIA1 (LBF=5.26), which is predominantly expressed in brain, is the gene driving the association for the 5q33.2 locus. These analyses also nominated PARK2 (LBF=5.30) and ABCB5 (LBF=5.70) for the 6q26 and 7p21.1 loci. Human brain single nuclei RNA-seq indicates that the gene expression of ADAM23 and GRIA1 is enriched in neurons. ADAM23 , a pre-synaptic protein, and GRIA1 , a protein subunit of the AMPA receptor, are part of a synaptic protein complex that modulates neuronal excitability. These data provides the first evidence in humans that excitotoxicity may contribute to early neurological instability after acute ischemic stroke. Evidence before this study: No previous genome-wide association studies have investigated the genetic architecture of early outcomes after ischemic stroke.Added Value of this study: This is the first study that investigated genetic influences on early outcomes after ischemic stroke using a genome-wide approach, revealing seven genome-wide significant loci. A unique aspect of this genetic study is the inclusion of all of the major ethnicities by recruiting from participants throughout the world. Most genetic studies to date have been limited to populations of European ancestry.Implications of all available evidence: The findings provide the first evidence that genes implicating excitotoxicity contribute to human acute ischemic stroke, and demonstrates proof of principle that GWAS of acute ischemic stroke patients can reveal mechanisms involved in ischemic brain injury.",
-  "citations": 8
  },
  {
   "id": "pmid-32772264",

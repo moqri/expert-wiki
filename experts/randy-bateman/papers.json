@@ -392,20 +392,6 @@
   "citations": 1
  },
  {
-  "id": "pmid-41891004",
-  "title": "OpenScientist: evaluating an open agentic AI co-scientist to accelerate biomedical discovery",
-  "journal": "medRxiv",
-  "year": 2026,
-  "doi": "10.64898/2026.03.15.26348338",
-  "pmid": "41891004",
-  "first_author": "Roberts",
-  "n_authors": 30,
-  "position": 29,
-  "type": "Preprint",
-  "abstract": "Advances in medicine depend on analyzing large and complex data sources, but discovery is partly constrained by the limited time and domain expertise of human researchers. Agentic artificial intelligence (agentic AI) can accelerate discovery by automating components of the scientific workflow, including information retrieval, data analysis, and knowledge synthesis. OpenScientist, an open-source agentic AI co-scientist, aims to accelerate biomedical discovery by semi-autonomously investigating scientist-defined queries and generating clinically relevant, verifiable scientific insights. Domain experts evaluated OpenScientist for novel discoveries in four clinical case studies: (1) a prespecified analysis in a community-based Alzheimer's disease biomarker cohort, (2) unsupervised modeling for plasma proteomic survival prediction, (3) hypothesis investigation in single-cell transcriptomic data from neurons with neurofibrillary tangles, and (4) hypothesis generation with validation in a multiple myeloma dataset with a randomized negative control. OpenScientist completed analyses in minutes that otherwise would take weeks to months of human time and expertise. It identified %ptau217 as the best predictor of amyloid PET status, generated a plasma proteomic survival model with performance comparable to published models, proposed a mechanism linking tau pathology to altered lysosomal acidification, and generated multiple myeloma hypotheses that were validated in an external cohort while distinguishing true signal from randomized controls. OpenScientist demonstrates that open, auditable, agentic AI can support real-world clinical research by generating hypotheses, executing analyses, and discovering insights from complex datasets.",
-  "citations": 3
- },
- {
   "id": "pmid-41714746",
   "title": "Predicting onset of symptomatic Alzheimer's disease with plasma p-tau217 clocks",
   "journal": "Nat Med",
@@ -1456,20 +1442,6 @@
   "citations": 28
  },
  {
-  "id": "pmid-38496619",
-  "title": "Evaluation of Exploratory Fluid Biomarker Results from a Phase 1 Senolytic Trial in Mild Alzheimer's Disease",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-3994894/v1",
-  "pmid": "38496619",
-  "first_author": "Garbarino",
-  "n_authors": 25,
-  "position": 23,
-  "type": "Preprint",
-  "abstract": "Senescent cell accumulation contributes to the progression of age-related disorders including Alzheimer's disease (AD). Clinical trials evaluating senolytics, drugs that clear senescent cells, are underway, but lack standardized outcome measures. Our team recently published data from the first open-label trial to evaluate senolytics (dasatinib plus quercetin) in AD. After 12-weeks of intermittent treatment, we reported brain exposure to dasatinib, favorable safety and tolerability, and modest post-treatment changes in cerebrospinal fluid (CSF) inflammatory and AD biomarkers using commercially available assays. Herein, we present more comprehensive exploratory analyses of senolytic associated changes in AD relevant proteins, metabolites, lipids, and transcripts measured across blood, CSF, and urine. These analyses included mass spectrometry for precise quantification of amyloid beta (Aß) and tau in CSF; immunoassays to assess senescence associated secretory factors in plasma, CSF, and urine; mass spectrometry analysis of urinary metabolites and lipids in blood and CSF; and transcriptomic analyses relevant to chronic stress measured in peripheral blood cells. Levels of Aß and tau species remained stable. Targeted cytokine and chemokine analyses revealed treatment-associated increases in inflammatory plasma fractalkine and MMP-7 and CSF IL-6. Urinary metabolites remained unchanged. Modest treatment-associated lipid profile changes suggestive of decreased inflammation were observed both peripherally and centrally. Blood transcriptomic analysis indicated downregulation of inflammatory genes including FOS, FOSB, IL1β, IL8, JUN, JUNB, PTGS2. These data provide a foundation for developing standardized outcome measures across senolytic studies and indicate distinct biofluid-specific signatures that will require validation in future studies. ClinicalTrials.gov: NCT04063124.",
-  "citations": 4
- },
- {
   "id": "pmid-38416440",
   "title": "Gantenerumab in Early Alzheimer's Disease. Reply",
   "journal": "N Engl J Med",
@@ -1888,20 +1860,6 @@
   "type": "Article",
   "abstract": "Smartphones have the potential for capturing subtle changes in cognition that characterize preclinical Alzheimer's disease (AD) in older adults. The Ambulatory Research in Cognition (ARC) smartphone application is based on principles from ecological momentary assessment (EMA) and administers brief tests of associative memory, processing speed, and working memory up to 4 times per day over 7 consecutive days. ARC was designed to be administered unsupervised using participants' personal devices in their everyday environments. We evaluated the reliability and validity of ARC in a sample of 268 cognitively normal older adults (ages 65-97 years) and 22 individuals with very mild dementia (ages 61-88 years). Participants completed at least one 7-day cycle of ARC testing and conventional cognitive assessments; most also completed cerebrospinal fluid, amyloid and tau positron emission tomography, and structural magnetic resonance imaging studies. First, ARC tasks were reliable as between-person reliability across the 7-day cycle and test-retest reliabilities at 6-month and 1-year follow-ups all exceeded 0.85. Second, ARC demonstrated construct validity as evidenced by correlations with conventional cognitive measures (r = 0.53 between composite scores). Third, ARC measures correlated with AD biomarker burden at baseline to a similar degree as conventional cognitive measures. Finally, the intensive 7-day cycle indicated that ARC was feasible (86.50% approached chose to enroll), well tolerated (80.42% adherence, 4.83% dropout), and was rated favorably by older adult participants. Overall, the results suggest that ARC is reliable and valid and represents a feasible tool for assessing cognitive changes associated with the earliest stages of AD.",
   "citations": 112
- },
- {
-  "id": "pmid-37292658",
-  "title": "Endogenous recapitulation of Alzheimer's disease neuropathology through human 3D direct neuronal reprogramming",
-  "journal": "bioRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.05.24.542155",
-  "pmid": "37292658",
-  "first_author": "Sun",
-  "n_authors": 21,
-  "position": 14,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is a neurodegenerative disorder that primarily affects elderly individuals, and is characterized by hallmark neuronal pathologies including extracellular amyloid-β (Aβ) plaque deposition, intracellular tau tangles, and neuronal death. However, recapitulating these age-associated neuronal pathologies in patient-derived neurons has remained a significant challenge, especially for late-onset AD (LOAD), the most common form of the disorder. Here, we applied the high efficiency microRNA-mediated direct neuronal reprogramming of fibroblasts from AD patients to generate cortical neurons in three-dimensional (3D) Matrigel and self-assembled neuronal spheroids. Our findings indicate that neurons and spheroids reprogrammed from both autosomal dominant AD (ADAD) and LOAD patients exhibited AD-like phenotypes linked to neurons, including extracellular Aβ deposition, dystrophic neurites with hyperphosphorylated, K63-ubiquitin-positive, seed-competent tau, and spontaneous neuronal death in culture. Moreover, treatment with β- or γ-secretase inhibitors in LOAD patient-derived neurons and spheroids before Aβ deposit formation significantly lowered Aβ deposition, as well as tauopathy and neurodegeneration. However, the same treatment after the cells already formed Aβ deposits only had a mild effect. Additionally, inhibiting the synthesis of age-associated retrotransposable elements (RTEs) by treating LOAD neurons and spheroids with the reverse transcriptase inhibitor, lamivudine, alleviated AD neuropathology. Overall, our results demonstrate that direct neuronal reprogramming of AD patient fibroblasts in a 3D environment can capture age-related neuropathology and reflect the interplay between Aβ accumulation, tau dysregulation, and neuronal death. Moreover, miRNA-based 3D neuronal conversion provides a human-relevant AD model that can be used to identify compounds that can potentially ameliorate AD-associated pathologies and neurodegeneration.",
-  "citations": 7
  },
  {
   "id": "pmid-37231491",

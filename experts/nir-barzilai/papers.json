@@ -434,20 +434,6 @@
   "citations": 15
  },
  {
-  "id": "pmid-38826255",
-  "title": "Rare genetic coding variants associated with age-related episodic memory decline implicate distinct memory pathologies in the hippocampus",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.21.24307692",
-  "pmid": "38826255",
-  "first_author": "Ali",
-  "n_authors": 8,
-  "position": 6,
-  "type": "Preprint",
-  "abstract": "Approximately 40% of people aged 65 or older experience memory loss, particularly in episodic memory. Identifying the genetic basis of episodic memory decline is crucial for uncovering its underlying causes. We investigated common and rare genetic variants associated with episodic memory decline in 742 (632 for rare variants) Ashkenazi Jewish individuals (mean age 75) from the LonGenity study. All-atom MD simulations were performed to uncover mechanistic insights underlying rare variants associated with episodic memory decline. In addition to the common polygenic risk of Alzheimer's Disease (AD), we identified and replicated rare variant association in ITSN1 and CRHR2 . Structural analyses revealed distinct memory pathologies mediated by interfacial rare coding variants such as impaired receptor activation of corticotropin releasing hormone and dysregulated L-serine synthesis. Our study uncovers novel risk loci for episodic memory decline. The identified underlying mechanisms point toward heterogeneous memory pathologies mediated by rare coding variants.",
-  "citations": 1
- },
- {
   "id": "pmid-38439214",
   "title": "Plasma proteomic profile of abdominal obesity in older adults",
   "journal": "Obesity (Silver Spring)",

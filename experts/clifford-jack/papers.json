@@ -3332,20 +3332,6 @@
   "citations": 1
  },
  {
-  "id": "pmid-38045300",
-  "title": "A limbic-predominant amnestic neurodegenerative syndrome associated with TDP-43 pathology",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.11.19.23298314",
-  "pmid": "38045300",
-  "first_author": "Corriveau-Lecavalier",
-  "n_authors": 23,
-  "position": 22,
-  "type": "Preprint",
-  "abstract": "Limbic-predominant age-related TDP-43 encephalopathy (LATE) is a neuropathologically-defined disease that affects 40% of persons in advanced age, but its associated neurological syndrome is not defined. LATE neuropathological changes (LATE-NC) are frequently comorbid with Alzheimer's disease neuropathologic changes (ADNC). When seen in isolation, LATE-NC have been associated with a predominantly amnestic profile and slow clinical progression. We propose a set of clinical criteria for a limbic-predominant amnestic neurodegenerative syndrome (LANS) that is highly associated with LATE-NC but also other pathologic entities. The LANS criteria incorporate core, standard and advanced features that are measurable in vivo, including older age at evaluation, mild clinical syndrome, disproportionate hippocampal atrophy, impaired semantic memory, limbic hypometabolism, absence of neocortical degenerative patterns and low likelihood of neocortical tau, with degrees of certainty (highest, high, moderate, low). We operationalized this set of criteria using clinical, imaging and biomarker data to validate its associations with clinical and pathologic outcomes. We screened autopsied patients from Mayo Clinic (n = 922) and ADNI (n = 93) cohorts and applied the LANS criteria to those with an antemortem predominant amnestic syndrome (Mayo, n = 165; ADNI, n = 53). ADNC, ADNC/LATE-NC and LATE-NC accounted for 35%, 37% and 4% of cases in the Mayo cohort, respectively, and 30%, 22%, and 9% of cases in the ADNI cohort, respectively. The LANS criteria effectively categorized these cases, with ADNC having the lowest LANS likelihoods, LATE-NC patients having the highest likelihoods, and ADNC/LATE-NC patients having intermediate likelihoods. A logistic regression model using the LANS features as predictors of LATE-NC achieved a balanced accuracy of 74.6% in the Mayo cohort, and out-of-sample predictions in the ADNI cohort achieved a balanced accuracy of 73.3%. Patients with high LANS likelihoods had a milder and slower clinical course and more severe temporo-limbic degeneration compared to those with low likelihoods. Stratifying ADNC/LATE-NC patients from the Mayo cohort according to their LANS likelihood revealed that those with higher likelihoods had more temporo-limbic degeneration and a slower rate of cognitive decline, and those with lower likelihoods had more lateral temporo-parietal degeneration and a faster rate of cognitive decline. The implementation of LANS criteria has implications to disambiguate the different driving etiologies of progressive amnestic presentations in older age and guide prognosis, treatment, and clinical trials. The development of in vivo biomarkers specific to TDP-43 pathology are needed to refine molecular associations between LANS and LATE-NC and precise antemortem diagnoses of LATE.",
-  "citations": 3
- },
- {
   "id": "pmid-37586881",
   "title": "Eligibility for Anti-Amyloid Treatment in a Population-Based Study of Cognitive Aging",
   "journal": "Neurology",
@@ -3484,20 +3470,6 @@
   "type": "Article",
   "abstract": "The Longitudinal Early-Onset Alzheimer's Disease Study (LEADS) seeks to provide comprehensive understanding of early-onset Alzheimer's disease (EOAD; onset <65 years), with the current study profiling baseline clinical, cognitive, biomarker, and genetic characteristics of the cohort nearing the data-collection mid-point. Data from 371 LEADS participants were compared based on diagnostic group classification (cognitively normal [n = 89], amyloid-positive EOAD [n = 212], and amyloid-negative early-onset non-Alzheimer's disease [EOnonAD; n = 70]). Cognitive performance was worse for EOAD than other groups, and EOAD participants were apolipoprotein E (APOE) ε4 homozygotes at higher rates. An amnestic presentation was common among impaired participants (81%), with several clinical phenotypes present. LEADS participants generally consented at high rates to optional trial procedures. We present the most comprehensive baseline characterization of sporadic EOAD in the United States to date. EOAD presents with widespread cognitive impairment within and across clinical phenotypes, with differences in APOE ε4 allele carrier status appearing to be relevant. Findings represent the most comprehensive baseline characterization of sporadic early-onset Alzheimer's disease (EOAD) to date. Cognitive impairment was widespread for EOAD participants and more severe than other groups. EOAD participants were homozygous apolipoprotein E (APOE) ε4 carriers at higher rates than the EOnonAD group. Amnestic presentation predominated in EOAD and EOnonAD participants, but other clinical phenotypes were present.",
   "citations": 26
- },
- {
-  "id": "pmid-37886506",
-  "title": "Advancing Tau-PET quantification in Alzheimer's disease with machine learning: introducing THETA, a novel tau summary measure",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-3290598/v1",
-  "pmid": "37886506",
-  "first_author": "Gebre",
-  "n_authors": 17,
-  "position": 15,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) exhibits spatially heterogeneous 3R/4R tau pathology distributions across participants, making it a challenge to quantify extent of tau deposition. Utilizing Tau-PET from three independent cohorts, we trained and validated a machine learning model to identify visually positive Tau-PET scans from regional SUVR values and developed a novel summary measure, THETA, that accounts for heterogeneity in tau deposition. The model for identification of tau positivity achieved a balanced test accuracy of 95% and accuracy of ≥87% on the validation datasets. THETA captured heterogeneity of tau deposition, had better association with clinical measures, and corresponded better with visual assessments in comparison with the temporal meta-region-of-interest Tau-PET quantification methods. Our novel approach aids in identification of positive Tau-PET scans and provides a quantitative summary measure, THETA, that effectively captures the heterogeneous tau deposition seen in AD. The application of THETA for quantifying Tau-PET in AD exhibits great potential.",
-  "citations": 1
  },
  {
   "id": "pmid-37661080",

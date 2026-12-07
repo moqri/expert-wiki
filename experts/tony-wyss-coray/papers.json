@@ -1078,20 +1078,6 @@
   "citations": 14
  },
  {
-  "id": "pmid-38853828",
-  "title": "Human tNeurons reveal aging-linked proteostasis deficits driving Alzheimer's phenotypes",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-4407236/v1",
-  "pmid": "38853828",
-  "first_author": "Chou",
-  "n_authors": 15,
-  "position": 14,
-  "type": "Preprint",
-  "abstract": "Aging is a prominent risk factor for Alzheimer's disease (AD), but the cellular mechanisms underlying neuronal phenotypes remain elusive. Both accumulation of amyloid plaques and neurofibrillary tangles in the brain1 and age-linked organelle deficits2-7 are proposed as causes of AD phenotypes but the relationship between these events is unclear. Here, we address this question using a transdifferentiated neuron (tNeuron) model directly from human dermal fibroblasts. Patient-derived tNeurons retain aging hallmarks and exhibit AD-linked deficits. Quantitative tNeuron proteomic analyses identify aging and AD-linked deficits in proteostasis and organelle homeostasis, particularly affecting endosome-lysosomal components. The proteostasis and lysosomal homeostasis deficits in aged tNeurons are exacerbated in sporadic and familial AD tNeurons, promoting constitutive lysosomal damage and defects in ESCRT-mediated repair. We find deficits in neuronal lysosomal homeostasis lead to inflammatory cytokine secretion, cell death and spontaneous development of Aß and phospho-Tau deposits. These proteotoxic inclusions co-localize with lysosomes and damage markers and resemble inclusions in brain tissue from AD patients and APP-transgenic mice. Supporting the centrality of lysosomal deficits driving AD phenotypes, lysosome-function enhancing compounds reduce AD-associated cytokine secretion and Aβ deposits. We conclude that proteostasis and organelle deficits are upstream initiating factors leading to neuronal aging and AD phenotypes.",
-  "citations": 1
- },
- {
   "id": "pmid-38514857",
   "title": "Myeloid cell replacement is neuroprotective in chronic experimental autoimmune encephalomyelitis",
   "journal": "Nat Neurosci",
@@ -1314,20 +1300,6 @@
   "type": "Article",
   "abstract": "Proteomic studies for Alzheimer's disease (AD) are instrumental in identifying AD pathways but often focus on single tissues and sporadic AD cases. Here, we present a proteomic study analyzing 1305 proteins in brain tissue, cerebrospinal fluid (CSF), and plasma from patients with sporadic AD, TREM2 risk variant carriers, patients with autosomal dominant AD (ADAD), and healthy individuals. We identified 8 brain, 40 CSF, and 9 plasma proteins that were altered in individuals with sporadic AD, and we replicated these findings in several external datasets. We identified a proteomic signature that differentiated TREM2 variant carriers from both individuals with sporadic AD and healthy individuals. The proteins associated with sporadic AD were also altered in patients with ADAD, but with a greater effect size. Brain-derived proteins associated with ADAD were also replicated in additional CSF samples. Enrichment analyses highlighted several pathways, including those implicated in AD (calcineurin and Apo E), Parkinson's disease (α-synuclein and LRRK2), and innate immune responses (SHC1, ERK-1, and SPP1). Our findings suggest that combined proteomics across brain tissue, CSF, and plasma can be used to identify markers for sporadic and genetically defined AD.",
   "citations": 105
- },
- {
-  "id": "pmid-36945385",
-  "title": "Augmentation of a neuroprotective myeloid state by hematopoietic cell transplantation",
-  "journal": "bioRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.03.10.532123",
-  "pmid": "36945385",
-  "first_author": "Mader",
-  "n_authors": 14,
-  "position": 12,
-  "type": "Preprint",
-  "abstract": "Multiple sclerosis (MS) is an autoimmune disease associated with inflammatory demyelination in the central nervous system (CNS). Autologous hematopoietic cell transplantation (HCT) is under investigation as a promising therapy for treatment-refractory MS. Here we identify a reactive myeloid state in chronic experimental autoimmune encephalitis (EAE) mice and MS patients that is surprisingly associated with neuroprotection and immune suppression. HCT in EAE mice leads to an enhancement of this myeloid state, as well as clinical improvement, reduction of demyelinated lesions, suppression of cytotoxic T cells, and amelioration of reactive astrogliosis reflected in reduced expression of EAE-associated gene signatures in oligodendrocytes and astrocytes. Further enhancement of myeloid cell incorporation into the CNS following a modified HCT protocol results in an even more consistent therapeutic effect corroborated by additional amplification of HCT-induced transcriptional changes, underlining myeloid-derived beneficial effects in the chronic phase of EAE. Replacement or manipulation of CNS myeloid cells thus represents an intriguing therapeutic direction for inflammatory demyelinating disease.",
-  "citations": 1
  },
  {
   "id": "pmid-36890310",

@@ -3276,20 +3276,6 @@
   "citations": 4
  },
  {
-  "id": "pmid-40470240",
-  "title": "GWAS meta-analysis of CSF Alzheimer's disease biomarkers 18,948 individuals reveal novel loci and genes regulating lipid metabolism, brain volume and autophagy",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-6597595/v1",
-  "pmid": "40470240",
-  "first_author": "Cruchaga",
-  "n_authors": 153,
-  "position": 109,
-  "type": "Preprint",
-  "abstract": "Cerebrospinal fluid (CSF) amyloid beta (Aβ42), total tau (t-tau), and phosphorylated tau (p-tau181) are well accepted markers of Alzheimer's disease. We performed a GWAS meta-analysis including 18,948 individuals of European and 416 non-European ancestry. We identified 12 genome-wide significant loci across all three biomarkers, eight of them novel. We replicated the association of CSF biomarkers with APOE , CR1 , GMNC/CCDC50 and C16orf95/MAP1LC3B . Novel loci included BIN1 for Aβ42 and GNA12, MS4A6A, SLCO1A2 with both t-tau and p-tau181, as well as additional loci on chr. 8, near ANGPT1 and chr. 9 near SMARCA2 . We also demonstrated that these variants were not only associated with CSF level of the three biomarkers but also showed significant association with AD risk, disease progression and/or brain amyloidosis. The associated genes are implicated in lipid metabolism independent APOE , as well as autophagy and brain volume regulation driven by t-tau and p-tau181 dysregulation.",
-  "citations": 0
- },
- {
   "id": "pmid-40389949",
   "title": "Idiopathic normal pressure hydrocephalus: associations between CSF biomarkers, clinical symptoms, and outcome after shunt surgery",
   "journal": "Fluids Barriers CNS",
@@ -4536,20 +4522,6 @@
   "citations": 12
  },
  {
-  "id": "pmid-39975899",
-  "title": "Isotope Encoded Spatial Biology Identifies Amyloid Plaque-Age-Dependent Structural Maturation, Synaptic Loss, and Increased Toxicity",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-5829037/v1",
-  "pmid": "39975899",
-  "first_author": "Wood",
-  "n_authors": 15,
-  "position": 10,
-  "type": "Preprint",
-  "abstract": "Understanding how amyloid beta (Aβ) plaques form and progress to neurotoxicity in Alzheimer's disease remains a significant challenge. This study aims to elucidate the processes involved in Aβ plaque formation and maturation using a knock-in Aβ mouse model (App NL-F/NL-F ). By employing mass spectrometry imaging and stable isotope labeling, we timestamped Aβ plaques from their initial deposition, enabling the spatial tracking of plaque aging. Correlating single-plaque spatial transcriptomics with time since seeding, allowed us to track gene-expression changes specifically associated with plaque age, independent of chronological age of the mouse or disease severity. We found that plaque age, within sections from individual mice aged from 10 to 18 months, negatively correlates with synaptic gene expression. Further, correlation with hyperspectral confocal microscopy using structure-specific dyes revealed a positive link between plaque age and structural maturity, with older plaques identified as more compact and associated with significantly greater synapse loss and toxicity.",
-  "citations": 0
- },
- {
   "id": "pmid-39838483",
   "title": "Short-term variability of Alzheimer's disease plasma biomarkers in a mixed memory clinic cohort",
   "journal": "Alzheimers Res Ther",
@@ -5376,20 +5348,6 @@
   "citations": 10
  },
  {
-  "id": "pmid-38853877",
-  "title": "A machine learning-based prediction of tau load and distribution in Alzheimer's disease using plasma, MRI and clinical variables",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.31.24308264",
-  "pmid": "38853877",
-  "first_author": "Karlsson",
-  "n_authors": 20,
-  "position": 12,
-  "type": "Preprint",
-  "abstract": "Tau positron emission tomography (PET) is a reliable neuroimaging technique for assessing regional load of tau pathology in the brain, commonly used in Alzheimer's disease (AD) research and clinical trials. However, its routine clinical use is limited by cost and accessibility barriers. Here we explore using machine learning (ML) models to predict clinically useful tau-PET composites from low-cost and non-invasive features, e.g., basic clinical variables, plasma biomarkers, and structural magnetic resonance imaging (MRI). Results demonstrated that models including plasma biomarkers yielded the most accurate predictions of tau-PET burden (best model: R-squared=0.66-0.68), with especially high contribution from plasma P-tau217. In contrast, MRI variables stood out as best predictors (best model: R-squared=0.28-0.42) of asymmetric tau load between the two hemispheres (an example of clinically relevant spatial information). The models showed high generalizability to external test cohorts with data collected at multiple sites. Based on these results, we also propose a proof-of-concept two-step classification workflow, demonstrating how the ML models can be translated to a clinical setting. This study uncovers current potential in predicting tau-PET information from scalable cost-effective variables, which could improve diagnosis and prognosis of AD.",
-  "citations": 2
- },
- {
   "id": "pmid-39167736",
   "title": "Influence of Different Diagnostic Criteria on Alzheimer Disease Clinical Research",
   "journal": "Neurology",
@@ -5626,20 +5584,6 @@
   "type": "Article",
   "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurological disease without effective treatment. No pathognomonic test can diagnose ALS in sporadic cases. Routine investigation in suspected cases includes neurological examination, imaging of the brain and spine and electromyography supported by blood and cerebrospinal fluid (CSF) analyses. The ALS diagnosis is made by clinical judgement and results from examinations. We aimed to study if the CSF biomarkers neurofilament light protein (NFL), glial fibrillary acidic protein (GFAP), YKL-40, soluble amyloid precursor protein (sAPP) α and β, and soluble triggering receptor expressed on myeloid cells 2 (sTREM2) were associated with ALS diagnosis and could predict disease progression. Eighty-one patients with suspected ALS were included after referral to the neurological clinic at Sahlgrenska University Hospital. Fifty-nine patients were diagnosed having ALS, while 22 patients were given alternative diagnoses and labeled ALS mimics. Finally, 25 age-matched neurologically intact individuals were used as controls. ALS patients had significantly higher CSF levels of NFL than controls and mimics. Levels of YKL-40 and GFAP were significantly higher in ALS patients compared with controls. No difference was found between study groups when comparing levels of sAPPα, sAPPβ and sTREM2. Further, elevated levels of NFL and YKL-40 were associated with an increased hazard of death and the annual decline in ALSFRS-R. We also found that patients with elevated levels of both NFL and YKL-40 had a particularly poor prognosis. The results demonstrate the usefulness of CSF biomarkers in the diagnosis and prognostication of ALS.",
   "citations": 13
- },
- {
-  "id": "pmid-39184102",
-  "title": "Glial reactivity is linked to synaptic dysfunction across the aging and Alzheimer's disease spectrum",
-  "journal": "Res Sq",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-4782732/v1",
-  "pmid": "39184102",
-  "first_author": "Pascoal",
-  "n_authors": 27,
-  "position": 24,
-  "type": "Preprint",
-  "abstract": "Previous studies have shown that glial and neuronal changes may trigger synaptic dysfunction in Alzheimer's disease(AD). However, the link between glial and neuronal markers and synaptic abnormalities in the living brain is poorly understood. Here, we investigated the association between biomarkers of astrocyte and microglial reactivity and synaptic dysfunction in 478 individuals across the aging and AD spectrum from two cohorts with available CSF measures of amyloid-β(Aβ), phosphorylated tau(pTau181), astrocyte reactivity(GFAP), microglial activation(sTREM2), and synaptic biomarkers(GAP43 and neurogranin). Elevated CSF GFAP levels were linked to presynaptic and postsynaptic dysfunction, regardless of cognitive status or Aβ presence. CSF sTREM2 levels were associated with presynaptic biomarkers in cognitively unimpaired and impaired Aβ + individuals and postsynaptic biomarkers in cognitively impaired Aβ + individuals. Notably, CSF pTau181 levels mediated all associations between GFAP or sTREM2 levels and synaptic dysfunction biomarkers. These results suggest that neuronal-related synaptic biomarkers could be used in clinical trials targeting glial reactivity in AD.",
-  "citations": 0
  },
  {
   "id": "pmid-39156689",
@@ -7530,20 +7474,6 @@
   "type": "Article",
   "abstract": "Fluid biomarkers capable of specifically tracking tau tangle pathology in vivo are greatly needed. We measured cerebrospinal fluid (CSF) and plasma concentrations of N-terminal tau fragments (NTA-tau), using a novel immunoassay (NTA) in the TRIAD cohort, consisting of 272 individuals assessed with amyloid beta (Aβ) positron emission tomography (PET), tau PET, magnetic resonance imaging (MRI) and cognitive assessments. CSF and plasma NTA-tau concentrations were specifically increased in cognitively impaired Aβ-positive groups. CSF and plasma NTA-tau concentrations displayed stronger correlations with tau PET than with Aβ PET and MRI, both in global uptake and at the voxel level. Regression models demonstrated that both CSF and plasma NTA-tau are preferentially associated with tau pathology. Moreover, plasma NTA-tau was associated with longitudinal tau PET accumulation across the aging and Alzheimer's disease (AD) spectrum. NTA-tau is a biomarker closely associated with in vivo tau deposition in the AD continuum and has potential as a tau tangle biomarker in clinical settings and trials. An assay for detecting N-terminal tau fragments (NTA-tau) in plasma and CSF was evaluated. NTA-tau is more closely associated with tau PET than amyloid PET or neurodegeneration. NTA-tau can successfully track in vivo tau deposition across the AD continuum. Plasma NTA-tau increased over time only in cognitively impaired amyloid-β positive individuals.",
   "citations": 27
- },
- {
-  "id": "pmid-38076824",
-  "title": "A Modified Mediterranean Ketogenic Diet mitigates modifiable risk factors of Alzheimer's Disease: a serum and CSF-based metabolic analysis",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.11.27.23298990",
-  "pmid": "38076824",
-  "first_author": "Schweickart",
-  "n_authors": 21,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is influenced by a variety of modifiable risk factors, including a person's dietary habits. While the ketogenic diet (KD) holds promise in reducing metabolic risks and potentially affecting AD progression, only a few studies have explored KD's metabolic impact, especially on blood and cerebrospinal fluid (CSF). Our study involved participants at risk for AD, either cognitively normal or with mild cognitive impairment. The participants consumed both a modified Mediterranean-ketogenic diet (MMKD) and the American Heart Association diet (AHAD) for 6 weeks each, separated by a 6-week washout period. We employed nuclear magnetic resonance (NMR)-based metabolomics to profile serum and CSF and metagenomics profiling on fecal samples. While the AHAD induced no notable metabolic changes, MMKD led to significant alterations in both serum and CSF. These changes included improved modifiable risk factors, like increased HDL-C and reduced BMI, reversed serum metabolic disturbances linked to AD such as a microbiome-mediated increase in valine levels, and a reduction in systemic inflammation. Additionally, the MMKD was linked to increased amino acid levels in the CSF, a breakdown of branched-chain amino acids (BCAAs), and decreased valine levels. Importantly, we observed a strong correlation between metabolic changes in the CSF and serum, suggesting a systemic regulation of metabolism. Our findings highlight that MMKD can improve AD-related risk factors, reverse some metabolic disturbances associated with AD, and align metabolic changes across the blood-CSF barrier.",
-  "citations": 4
  },
  {
   "id": "pmid-37476993",
@@ -9462,20 +9392,6 @@
   "type": "Review",
   "abstract": "The advancing validation and exploitation of CSF and blood neurofilament light chain protein as a biomarker of neuroaxonal damage has deeply changed the current diagnostic and prognostic approach to neurological diseases. Further, recent studies have provided evidence of potential new applications of this biomarker also in non-primary neurological diseases. In the present review we summarize the state of the art, future perspectives, but also limitations, of neurofilament light chain protein as a CSF and blood biomarker in several medical fields, including intensive care medicine, surgery, internal medicine and psychiatry. In particular, neurofilament light chain protein is associated with the degree of neurological impairment and outcome in patients admitted to intensive care units or in the perioperative phase and it seems to be highly interconnected with cardiovascular risk factors. Beyond that, interesting diagnostic and prognostic insights have been provided by the investigation of neurofilament light chain protein in psychiatric disorders as well as in the current coronavirus disease-19 pandemic and in normal ageing. Altogether, current data outline a multifaceted applicability of CSF and blood neurofilament light chain protein ranging from the critical clinical setting to the development of precision medicine models suggesting a strict interplay between the nervous system pathophysiology and the health-illness continuum.",
   "citations": 108
- },
- {
-  "id": "pmid-36778243",
-  "title": "Astrocyte reactivity influences the association of amyloid-β and tau biomarkers in preclinical Alzheimer's disease",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-2507179/v1",
-  "pmid": "36778243",
-  "first_author": "Pascoal",
-  "n_authors": 33,
-  "position": 24,
-  "type": "Preprint",
-  "abstract": "An unresolved question for the understanding of Alzheimer's disease (AD) pathophysiology is why a significant percentage of amyloid β (Aβ)-positive cognitively unimpaired (CU) individuals do not develop detectable downstream tau pathology and, consequently, clinical deterioration. In vitro evidence suggests that reactive astrocytes are key to unleashing Aβ effects in pathological tau phosphorylation. In a large study ( n =1,016) across three cohorts, we tested whether astrocyte reactivity modulates the association of Aβ with plasma tau phosphorylation in CU people. We found that Aβ pathology was associated with increased plasma phosphorylated tau levels only in individuals positive for astrocyte reactivity (Ast+). Cross-sectional and longitudinal tau-PET analysis revealed that tau tangles accumulated as a function of Aβ burden only in CU Ast+ individuals with a topographic distribution compatible with early AD. Our findings suggest that increased astrocyte reactivity is an important upstream event linking Aβ burden with initial tau pathology which might have implications for the biological definition of preclinical AD and for selecting individuals for early preventive clinical trials.",
-  "citations": 2
  },
  {
   "id": "pmid-36769057",
@@ -15286,20 +15202,6 @@
   "type": "Article",
   "abstract": "Plasma neurofilament light (NFL) and total Tau (t-Tau) proteins are candidate biomarkers for early stages of Alzheimer's disease (AD). The impact of biological factors on their plasma concentrations in individuals with subjective memory complaints (SMC) has been poorly explored. We longitudinally investigate the effect of sex, age, APOE ε4 allele, comorbidities, brain amyloid-β (Aβ) burden, and cognitive scores on plasma NFL and t-Tau concentrations in cognitively healthy individuals with SMC, a condition associated with AD development. Three hundred sixteen and 79 individuals, respectively, have baseline and three-time point assessments (at baseline, 1-year, and 3-year follow-up) of the two biomarkers. Plasma biomarkers were measured with an ultrasensitive assay in a mono-center cohort (INSIGHT-preAD study). We show an effect of age on plasma NFL, with women having a higher increase of plasma t-Tau concentrations compared to men, over time. The APOE ε4 allele does not affect the biomarker concentrations while plasma vitamin B12 deficiency is associated with higher plasma t-Tau concentrations. Both biomarkers are correlated and increase over time. Baseline NFL is related to the rate of Aβ deposition at 2-year follow-up in the left-posterior cingulate and the inferior parietal gyri. Baseline plasma NFL and the rate of change of plasma t-Tau are inversely associated with cognitive score. We find that plasma NFL and t-Tau longitudinal trajectories are affected by age and female sex, respectively, in SMC individuals. Exploring the influence of biological variables on AD biomarkers is crucial for their clinical validation in blood.",
   "citations": 48
- },
- {
-  "id": "pmid-33173883",
-  "title": "Cerebrospinal fluid total tau levels indicate aberrant neuronal plasticity in Alzheimer's disease",
-  "journal": "medRxiv",
-  "year": 2020,
-  "doi": "10.1101/2020.10.29.20211920",
-  "pmid": "33173883",
-  "first_author": "Visser",
-  "n_authors": 29,
-  "position": 24,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is characterised by abnormal amyloid beta and tau processing. Previous studies reported that cerebrospinal fluid (CSF) total tau (t-tau) levels vary between patients. Here we show that CSF t-tau variability is associated with distinct impairments in neuronal plasticity mediated by gene repression factors SUZ12 and REST. AD individuals with abnormal t-tau levels have increased CSF concentrations of plasticity proteins regulated by SUZ12 and REST. AD individuals with normal t-tau, on the contrary, have decreased concentrations of these plasticity proteins and increased concentrations in proteins associated with blood-brain and blood CSF-barrier dysfunction. Genomic analyses suggested that t-tau levels in part depend on genes involved in gene expression. The distinct plasticity abnormalities in AD as signaled by t-tau urge the need for personalised treatment.",
-  "citations": 2
  },
  {
   "id": "pmid-32862040",

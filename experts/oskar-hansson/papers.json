@@ -574,20 +574,6 @@
   "citations": 0
  },
  {
-  "id": "pmid-42079294",
-  "title": "Stable episodic memory and high education do not influence the rate of Alzheimer's disease pathology as measured by plasma p-tau217",
-  "journal": "bioRxiv",
-  "year": 2026,
-  "doi": "10.64898/2026.04.16.718397",
-  "pmid": "42079294",
-  "first_author": "Avelar-Pereira",
-  "n_authors": 10,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) neuropathological changes can be detected with blood-based biomarkers during the long preclinical phase that precedes clinical diagnosis. Tau phosphorylated at threonine 217 (p-tau217) has been found to closely correlate with brain Aβ burden. A recent large-scale cross-sectional study showed elevated p-tau217 concentrations in older individuals (Aarsland et al., 2025). This increase was higher in those with AD dementia and mild cognitive impairment (MCI), and lower in those with intact cognition and higher educational attainment. Thus, intact cognition and higher education may be associated with lower levels of AD neuropathological changes. Here we tested this hypothesis using longitudinal data from the population-based Betula study (n=1005; 1531 samples). The results revealed increases with increasing age over 10 years in p-tau217, where individuals with accelerated episodic-memory decline had the strongest increase. There were no differences in p-tau217 trajectories between individuals with lower or higher education or with well-maintained or age-typical decline in episodic memory. The lack of association with education was further replicated in the independent BioFINDER-2 cohort. These findings underscore the value of plasma p-tau217 for detecting early pathological changes in population-based settings but provide no support that individuals with well-maintained episodic memory or high educational attainment are spared from neuropathological changes.",
-  "citations": 0
- },
- {
   "id": "pmid-42010343",
   "title": "Neuropathological correlates of age and sex differences in 18F-flortaucipir PET",
   "journal": "Brain",
@@ -1694,20 +1680,6 @@
   "citations": 127
  },
  {
-  "id": "pmid-40661536",
-  "title": "Age and Alzheimer's disease affect functional connectivity along separate axes of functional brain organization",
-  "journal": "bioRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.05.22.655469",
-  "pmid": "40661536",
-  "first_author": "Rittmo",
-  "n_authors": 18,
-  "position": 17,
-  "type": "Preprint",
-  "abstract": "Aging and Alzheimer's disease (AD) are associated with alterations in functional connectivity (FC), yet their spatial and temporal characteristics remain debated. Whole-cortex functional gradients, which organize regions along axes of functional similarity, are positioned here as a framework for understanding such alterations. Across two independent cohorts (BioFINDER-2, N=973; ADNI, N=129), we demonstrate that hyper- and hypoconnectivity in both healthy aging and biomarker-confirmed AD progression coexist systematically, forming consistent spatial patterns that align with two distinct axes of brain organization. Using a combination of longitudinal and non-linear analyses, we show that the early (but not late) stages of AD pathology accumulation is associated with functional alteration along the sensory-association axis, a pattern that vanishes in later stages of AD. However, functional alteration along the sensory-association axis is associated with worse cognition throughout the AD spectrum, and even in older adults without AD pathology, suggesting that these FC patterns may reflect a general neural response to cognitive strain. Independently of AD, older age was associated with alterations instead along the executive-nonexecutive axis, a finding that was consistent throughout the adult lifespan. These findings highlight the fundamental role of intrinsic functional organization in shaping how the brain responds to aging and to AD, helping to resolve previously reported discrepancies.",
-  "citations": 2
- },
- {
   "id": "pmid-40437880",
   "title": "Insights into pathophysiology, biomarkers, and therapeutics in tauopathies: Proceedings of the Tau2024 Global Conference",
   "journal": "Alzheimers Dement",
@@ -2240,20 +2212,6 @@
   "citations": 27
  },
  {
-  "id": "pmid-38853877",
-  "title": "A machine learning-based prediction of tau load and distribution in Alzheimer's disease using plasma, MRI and clinical variables",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.31.24308264",
-  "pmid": "38853877",
-  "first_author": "Karlsson",
-  "n_authors": 20,
-  "position": 20,
-  "type": "Preprint",
-  "abstract": "Tau positron emission tomography (PET) is a reliable neuroimaging technique for assessing regional load of tau pathology in the brain, commonly used in Alzheimer's disease (AD) research and clinical trials. However, its routine clinical use is limited by cost and accessibility barriers. Here we explore using machine learning (ML) models to predict clinically useful tau-PET composites from low-cost and non-invasive features, e.g., basic clinical variables, plasma biomarkers, and structural magnetic resonance imaging (MRI). Results demonstrated that models including plasma biomarkers yielded the most accurate predictions of tau-PET burden (best model: R-squared=0.66-0.68), with especially high contribution from plasma P-tau217. In contrast, MRI variables stood out as best predictors (best model: R-squared=0.28-0.42) of asymmetric tau load between the two hemispheres (an example of clinically relevant spatial information). The models showed high generalizability to external test cohorts with data collected at multiple sites. Based on these results, we also propose a proof-of-concept two-step classification workflow, demonstrating how the ML models can be translated to a clinical setting. This study uncovers current potential in predicting tau-PET information from scalable cost-effective variables, which could improve diagnosis and prognosis of AD.",
-  "citations": 2
- },
- {
   "id": "pmid-39297933",
   "title": "Association of in vivo retention of [18f] flortaucipir pet with tau neuropathology in corresponding brain regions",
   "journal": "Acta Neuropathol",
@@ -2758,20 +2716,6 @@
   "citations": 93
  },
  {
-  "id": "pmid-38585830",
-  "title": "Altered empathy processing in frontotemporal dementia A task-based fMRI study",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.03.21.586051",
-  "pmid": "38585830",
-  "first_author": "Lindberg",
-  "n_authors": 21,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "A lack of empathy, and particularly its affective components, is a core symptom of behavioural variant frontotemporal dementia (bvFTD). Visual exposure to images of a needle pricking a hand (pain condition) and Q-tips touching a hand (control condition) is an established functional magnetic resonance imaging (fMRI) paradigm used to investigate empathy for pain (EFP; pain condition minus control condition). EFP has been associated with increased blood oxygen level dependent (BOLD) signal in regions known to become atrophic in the early stages in bvFTD, including the anterior insula and the anterior cingulate. We therefore hypothesized that patients with bvFTD would display altered empathy processing in the EFP paradigm. Here we examined empathy processing using the EFP paradigm in 28 patients with bvFTD and 28 sex and age matched controls. Participants underwent structural MRI, task-based and resting-state fMRI. The Interpersonal Reactivity Index (IRI) was used as a measure of different facets of empathic function outside the scanner. The EFP paradigm was analysed at a whole brain level and using two regions-of-interest approaches, one based on a metanalysis of affective perceptual empathy versus cognitive evaluative empathy and one based on the controĺs activation pattern. In controls, EFP was linked to an expected increase of BOLD signal that displayed an overlap with the pattern of atrophy in the bvFTD patients (insula and anterior cingulate). Additional regions with increased signal were the supramarginal gyrus and the occipital cortex. These latter regions were the only ones that displayed increased BOLD signal in bvFTD patients. BOLD signal increase under the affective perceptual empathy but not the cognitive evaluative empathy region of interest was significantly greater in controls than in bvFTD patients. The controĺs rating on their empathic concern subscale of the IRI was significantly correlated with the BOLD signal in the EFP paradigm, as were an informantś ratings of the patientś empathic concern subscale. This correlation was not observed on other subscales of the IRI or when using the patient's self-ratings. Finally, controls and patients showed different connectivity patterns in empathy related networks during resting-state fMRI, mainly in nodes overlapping the ventral attention network. Our results indicate that reduced neural activity in regions typically affected by pathology in bvFTD is associated with reduced empathy processing, and a predictor of patientś capacity to experience affective empathy.",
-  "citations": 1
- },
- {
   "id": "pmid-38504336",
   "title": "Comparing a pre-defined versus deep learning approach for extracting brain atrophy patterns to predict cognitive decline due to Alzheimer's disease in patients with mild cognitive symptoms",
   "journal": "Alzheimers Res Ther",
@@ -2784,20 +2728,6 @@
   "type": "Article",
   "abstract": "Predicting future Alzheimer's disease (AD)-related cognitive decline among individuals with subjective cognitive decline (SCD) or mild cognitive impairment (MCI) is an important task for healthcare. Structural brain imaging as measured by magnetic resonance imaging (MRI) could potentially contribute when making such predictions. It is unclear if the predictive performance of MRI can be improved using entire brain images in deep learning (DL) models compared to using pre-defined brain regions. A cohort of 332 individuals with SCD/MCI were included from the Swedish BioFINDER-1 study. The goal was to predict longitudinal SCD/MCI-to-AD dementia progression and change in Mini-Mental State Examination (MMSE) over four years. Four models were evaluated using different predictors: (1) clinical data only, including demographics, cognitive tests and APOE ε4 status, (2) clinical data plus hippocampal volume, (3) clinical data plus all regional MRI gray matter volumes (N = 68) extracted using FreeSurfer software, (4) a DL model trained using multi-task learning with MRI images, Jacobian determinant images and baseline cognition as input. A double cross-validation scheme, with five test folds and for each of those ten validation folds, was used. External evaluation was performed on part of the ADNI dataset, including 108 patients. Mann-Whitney U-test was used to determine statistically significant differences in performance, with p-values less than 0.05 considered significant. In the BioFINDER cohort, 109 patients (33%) progressed to AD dementia. The performance of the clinical data model for prediction of progression to AD dementia was area under the curve (AUC) = 0.85 and four-year cognitive decline was R2 = 0.14. The performance was improved for both outcomes when adding hippocampal volume (AUC = 0.86, R2 = 0.16). Adding FreeSurfer brain regions improved prediction of four-year cognitive decline but not progression to AD (AUC = 0.83, R2 = 0.17), while the DL model worsened the performance for both outcomes (AUC = 0.84, R2 = 0.08). A sensitivity analysis showed that the Jacobian determinant image was more informative than the MRI image, but that performance was maximized when both were included. In the external evaluation cohort from ADNI, 23 patients (21%) progressed to AD dementia. The results for predicted progression to AD dementia were similar to the results for the BioFINDER test data, while the performance for the cognitive decline was deteriorated. The DL model did not significantly improve the prediction of clinical disease progression in AD, compared to regression models with a single pre-defined brain region.",
   "citations": 2
- },
- {
-  "id": "pmid-38559109",
-  "title": "Is GBA1 T369M not a risk factor for Parkinson's disease in the Swedish population?",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.03.15.24304347",
-  "pmid": "38559109",
-  "first_author": "Brolin",
-  "n_authors": 7,
-  "position": 6,
-  "type": "Preprint",
-  "abstract": "Variants in GBA1 are important genetic risk factors in Parkinson's disease (PD). GBA1 T369M has been linked to an ~80% increased PD risk but the reports are conflicting and the relevance of GBA1 variants in different populations varies. A lack of association between T369M and PD in the Swedish population was recently reported but needs further validation. We therefore investigated T369M in 1,808 PD patients and 2,183 controls and our results support that T369M is not a risk factor for PD in the Swedish population.",
-  "citations": 1
  },
  {
   "id": "pmid-38486040",
@@ -3078,20 +3008,6 @@
   "type": "Article",
   "abstract": "Cognitive decline in Alzheimer's disease and other dementias typically begins long before clinical impairment. Identifying people experiencing subclinical decline may facilitate earlier intervention. This study developed cognitive trajectory clusters using longitudinally based random slope and change point parameter estimates from a Preclinical Alzheimer's disease Cognitive Composite and examined how baseline and most recently available clinical/health-related characteristics, cognitive statuses and biomarkers for Alzheimer's disease and vascular disease varied across these cognitive clusters. Data were drawn from the Wisconsin Registry for Alzheimer's Prevention, a longitudinal cohort study of adults from late midlife, enriched for a parental history of Alzheimer's disease and without dementia at baseline. Participants who were cognitively unimpaired at the baseline visit with ≥3 cognitive visits were included in trajectory modelling (n = 1068). The following biomarker data were available for subsets: positron emission tomography amyloid (amyloid: n = 367; [11C]Pittsburgh compound B (PiB): global PiB distribution volume ratio); positron emission tomography tau (tau: n = 321; [18F]MK-6240: primary regions of interest meta-temporal composite); MRI neurodegeneration (neurodegeneration: n = 581; hippocampal volume and global brain atrophy); T2 fluid-attenuated inversion recovery MRI white matter ischaemic lesion volumes (vascular: white matter hyperintensities; n = 419); and plasma pTau217 (n = 165). Posterior median estimate person-level change points, slopes' pre- and post-change point and estimated outcome (intercepts) at change point for cognitive composite were extracted from Bayesian Bent-Line Regression modelling and used to characterize cognitive trajectory groups (K-means clustering). A common method was used to identify amyloid/tau/neurodegeneration/vascular biomarker thresholds. We compared demographics, last visit cognitive status, health-related factors and amyloid/tau/neurodegeneration/vascular biomarkers across the cognitive groups using ANOVA, Kruskal-Wallis, χ2, and Fisher's exact tests. Mean (standard deviation) baseline and last cognitive assessment ages were 58.4 (6.4) and 66.6 (6.6) years, respectively. Cluster analysis identified three cognitive trajectory groups representing steep, n = 77 (7.2%); intermediate, n = 446 (41.8%); and minimal, n = 545 (51.0%) cognitive decline. The steep decline group was older, had more females, APOE e4 carriers and mild cognitive impairment/dementia at last visit; it also showed worse self-reported general health-related and vascular risk factors and higher amyloid, tau, neurodegeneration and white matter hyperintensity positive proportions at last visit. Subtle cognitive decline was consistently evident in the steep decline group and was associated with generally worse health. In addition, cognitive trajectory groups differed on aetiology-informative biomarkers and risk factors, suggesting an intimate link between preclinical cognitive patterns and amyloid/tau/neurodegeneration/vascular biomarker differences in late middle-aged adults. The result explains some of the heterogeneity in cognitive performance within cognitively unimpaired late middle-aged adults.",
   "citations": 12
- },
- {
-  "id": "pmid-38076904",
-  "title": "Cerebrovascular disease drives Alzheimer plasma biomarker concentrations in adults with Down syndrome",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.11.28.23298693",
-  "pmid": "38076904",
-  "first_author": "Edwards",
-  "n_authors": 25,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "By age 40 years over 90% of adults with Down syndrome (DS) have Alzheimer's disease (AD) pathology and most progress to dementia. Despite having few systemic vascular risk factors, individuals with DS have elevated cerebrovascular disease (CVD) markers that track with the clinical progression of AD, suggesting a role for CVD that is hypothesized to be mediated by inflammatory factors. To examine the pathways through which small vessel CVD contributes to AD-related pathophysiology and neurodegeneration in adults with DS. Cross sectional analysis of neuroimaging, plasma, and clinical data. Participants were enrolled in Alzheimer's Biomarker Consortium - Down Syndrome (ABC-DS), a multisite study of AD in adults with DS. One hundred eighty-five participants (mean [SD] age=45.2 [9.3] years) with available MRI and plasma biomarker data were included. White matter hyperintensity (WMH) volumes were derived from T2-weighted FLAIR MRI scans and plasma biomarker concentrations of amyloid beta (Aβ42/Aβ40), phosphorylated tau (p-tau217), astrocytosis (glial fibrillary acidic protein, GFAP), and neurodegeneration (neurofilament light chain, NfL) were measured with ultrasensitive immunoassays. We examined the bivariate relationships of WMH, Aβ42/Aβ40, p-tau217, and GFAP with age-residualized NfL across AD diagnostic groups. A series of mediation and path analyses examined causal pathways linking WMH and AD pathophysiology to promote neurodegeneration in the total sample and groups stratified by clinical diagnosis. There was a direct and indirect bidirectional effect through GFAP of WMH on p-tau217 concentration, which was associated with NfL concentration in the entire sample. Among cognitively stable participants, WMH was directly and indirectly, through GFAP, associated with p-tau217 concentration, and in those with MCI, there was a direct effect of WMH on p-tau217 and NfL concentrations. There were no associations of WMH with biomarker concentrations among those diagnosed with dementia. The findings suggest that among individuals with DS, CVD promotes neurodegeneration by increasing astrocytosis and tau pathophysiology in the presymptomatic phases of AD. This work joins an emerging literature that implicates CVD and its interface with neuroinflammation as a core pathological feature of AD in adults with DS.",
-  "citations": 9
  },
  {
   "id": "pmid-37963017",

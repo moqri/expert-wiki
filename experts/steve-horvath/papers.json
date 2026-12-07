@@ -546,20 +546,6 @@
   "citations": 7
  },
  {
-  "id": "pmid-40777509",
-  "title": "Dental aging offers new insights to the first epigenetic clock for common dolphins (Delphinus delphis)",
-  "journal": "bioRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.07.20.665818",
-  "pmid": "40777509",
-  "first_author": "Hanninger",
-  "n_authors": 8,
-  "position": 7,
-  "type": "Preprint",
-  "abstract": "Determining exact age in wild odontocetes is essential for understanding population dynamics, survival, and reproduction, yet remains logistically challenging. While epigenetic aging is emerging as a valuable approach, only nine species-specific clocks currently exist. Most have been calibrated using captive known-age animals or well-studied wild populations. Only two previous studies have used dental ages from stranded or bycaught individuals. This is due to concerns that dental age inaccuracies, especially in older animals, may affect epigenetic clock performance. To explore this, we developed the first species-specific epigenetic clock for common dolphins (Delphinus delphis), analysing DNA methylation at 37,492 cytosine-phosphate-guanine sites in skin samples from stranded and bycaught dolphins with estimated dental ages. Elastic net models with Leave-One-Out Cross-Validation were applied to three subsets: the 'relaxed' subset (all individuals; n = 75, median absolute error (MAE) = 2.02, r = 0.81, R2 = 0.66), the 'strict' subset (excluding individuals with minimum dental age estimates only; n = 73, MAE = 2.29, r = 0.81, R2 = 0.66), and the 'restricted' subset (excluding outliers with prediction errors > 6 years; n = 63, MAE = 1.80, r = 0.91, R2 = 0.82) to compare performance. Our models consistently underestimated the age of dolphins >16 years, even when minimum dental ages were applied, suggesting absolute errors between dental and epigenetic estimates unlikely reflect dental aging error. Additionally, post-mortem decomposition condition code (DCC 1 to 3) did not affect age prediction, signalling promise for future epigenetic clocks calibrated with strandings and bycaught individuals.",
-  "citations": 1
- },
- {
   "id": "pmid-40726009",
   "title": "Epigenetic Age Monitoring in Professional Soccer Players for Tracking Recovery and the Effects of Strenuous Exercise",
   "journal": "Aging Cell",
@@ -1078,20 +1064,6 @@
   "citations": 8
  },
  {
-  "id": "pmid-39026894",
-  "title": "Msh3 and Pms1 Set Neuronal CAG-repeat Migration Rate to Drive Selective Striatal and Cortical Pathogenesis in HD Mice",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.07.09.602815",
-  "pmid": "39026894",
-  "first_author": "Wang",
-  "n_authors": 16,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "Modifiers of Huntington's disease (HD) include mismatch repair (MMR) genes; however, their underlying disease-altering mechanisms remain unresolved. Knockout (KO) alleles for 9 HD GWAS modifiers/MMR genes were crossed to the Q140 Huntingtin (mHtt) knock-in mice to probe such mechanisms. Four KO mice strongly ( Msh3 and Pms1 ) or moderately ( Msh2 and Mlh1 ) rescue a triad of adult-onset, striatal medium-spiny-neuron (MSN)-selective phenotypes: somatic Htt DNA CAG-repeat expansion, transcriptionopathy, and mHtt protein aggregation. Comparatively, Q140 cortex also exhibits an analogous, but later-onset, pathogenic triad that is Msh3 -dependent. Remarkably, Q140/homozygous Msh3-KO lacks visible mHtt aggregates in the brain, even at advanced ages (20-months). Moreover, Msh3 -deficiency prevents striatal synaptic marker loss, astrogliosis, and locomotor impairment in HD mice. Purified Q140 MSN nuclei exhibit highly linear age-dependent mHtt DNA repeat expansion (i.e. repeat migration), with modal-CAG increasing at +8.8 repeats/month (R 2 =0.98). This linear rate is reduced to 2.3 and 0.3 repeats/month in Q140 with Msh3 heterozygous and homozygous alleles, respectively. Our study defines somatic Htt CAG-repeat thresholds below which there are no detectable mHtt nuclear or neuropil aggregates. Mild transcriptionopathy can still occur in Q140 mice with stabilized Htt 140-CAG repeats, but the majority of transcriptomic changes are due to somatic repeat expansion. Our analysis reveals 479 genes with expression levels highly correlated with modal-CAG length in MSNs. Thus, our study mechanistically connects HD GWAS genes to selective neuronal vulnerability in HD, in which Msh3 and Pms1 set the linear rate of neuronal mHtt CAG-repeat migration to drive repeat-length dependent pathogenesis; and provides a preclinical platform for targeting these genes for HD suppression across brain regions. Msh3 and Pms1 are genetic drivers of sequential striatal and cortical pathogenesis in Q140 mice by mediating selective CAG-repeat migration in HD vulnerable neurons.",
-  "citations": 12
- },
- {
   "id": "pmid-39009581",
   "title": "PRC2-AgeIndex as a universal biomarker of aging and rejuvenation",
   "journal": "Nat Commun",
@@ -1288,20 +1260,6 @@
   "citations": 18
  },
  {
-  "id": "pmid-38585858",
-  "title": "A torpor-like state (TLS) in mice slows blood epigenetic aging and prolongs healthspan",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.03.20.585828",
-  "pmid": "38585858",
-  "first_author": "Jayne",
-  "n_authors": 15,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "Torpor and hibernation are extreme physiological adaptations of homeotherms associated with pro-longevity effects. Yet the underlying mechanisms of how torpor affects aging, and whether hypothermic and hypometabolic states can be induced to slow aging and increase health span, remain unknown. We demonstrate that the activity of a spatially defined neuronal population in the avMLPA, which has previously been identified as a torpor-regulating brain region, is sufficient to induce a torpor like state (TLS) in mice. Prolonged induction of TLS slows epigenetic aging across multiple tissues and improves health span. We isolate the effects of decreased metabolic rate, long-term caloric restriction, and decreased core body temperature (Tb) on blood epigenetic aging and find that the pro-longevity effect of torpor-like states is mediated by decreased Tb. Taken together, our findings provide novel mechanistic insight into the pro-longevity effects of torpor and hibernation and support the growing body of evidence that Tb is an important mediator of aging processes.",
-  "citations": 1
- },
- {
   "id": "pmid-38508141",
   "title": "Intervention with metabolites emulating endogenous cell transitions accelerates muscle regeneration in young and aged mice",
   "journal": "Cell Rep Med",
@@ -1496,20 +1454,6 @@
   "type": "Article",
   "abstract": "Unlike aged somatic cells, which exhibit a decline in molecular fidelity and eventually reach a state of replicative senescence, pluripotent stem cells can indefinitely replenish themselves while retaining full homeostatic capacity. The conferment of beneficial-pluripotency related traits via in vivo partial cellular reprogramming in vivo partial reprogramming significantly extends lifespan and restores aging phenotypes in mouse models. Although the phases of cellular reprogramming are well characterized, details of the rejuvenation processes are poorly defined. To understand whether cellular reprogramming can ameliorate DNA damage, we created a reprogrammable accelerated aging mouse model with an ERCC1 mutation. Importantly, using enhanced partial reprogramming by combining small molecules with the Yamanaka factors, we observed potent reversion of DNA damage, significant upregulation of multiple DNA damage repair processes, and restoration of the epigenetic clock. In addition, we present evidence that pharmacological inhibition of ALK5 and ALK2 receptors in the TGFb pathway are able to phenocopy some benefits including epigenetic clock restoration suggesting a role in the mechanism of rejuvenation by partial reprogramming.",
   "citations": 10
- },
- {
-  "id": "pmid-38076978",
-  "title": "Cross-species and tissue imputation of species-level DNA methylation samples across mammalian species",
-  "journal": "bioRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.11.26.568769",
-  "pmid": "38076978",
-  "first_author": "Maciejewski",
-  "n_authors": 3,
-  "position": 2,
-  "type": "Preprint",
-  "abstract": "DNA methylation data offers valuable insights into various aspects of mammalian biology. The recent introduction and large-scale application of the mammalian methylation array has significantly expanded the availability of such data across conserved sites in many mammalian species. In our study, we consider 13,245 samples profiled on this array encompassing 348 species and 59 tissues from 746 species-tissue combinations. While having some coverage of many different species and tissue types, this data captures only 3.6% of potential species-tissue combinations. To address this gap, we developed CMImpute (Cross-species Methylation Imputation), a method based on a Conditional Variational Autoencoder, to impute DNA methylation for non-profiled species-tissue combinations. In cross-validation, we demonstrate that CMImpute achieves a strong correlation with actual observed values, surpassing several baseline methods. Using CMImpute we imputed methylation data for 19,786 new species-tissue combinations. We believe that both CMImpute and our imputed data resource will be useful for DNA methylation analyses across a wide range of mammalian species.",
-  "citations": 2
  },
  {
   "id": "pmid-38012287",

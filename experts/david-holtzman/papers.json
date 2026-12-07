@@ -812,20 +812,6 @@
   "citations": 127
  },
  {
-  "id": "pmid-40470240",
-  "title": "GWAS meta-analysis of CSF Alzheimer's disease biomarkers 18,948 individuals reveal novel loci and genes regulating lipid metabolism, brain volume and autophagy",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-6597595/v1",
-  "pmid": "40470240",
-  "first_author": "Cruchaga",
-  "n_authors": 153,
-  "position": 127,
-  "type": "Preprint",
-  "abstract": "Cerebrospinal fluid (CSF) amyloid beta (Aβ42), total tau (t-tau), and phosphorylated tau (p-tau181) are well accepted markers of Alzheimer's disease. We performed a GWAS meta-analysis including 18,948 individuals of European and 416 non-European ancestry. We identified 12 genome-wide significant loci across all three biomarkers, eight of them novel. We replicated the association of CSF biomarkers with APOE , CR1 , GMNC/CCDC50 and C16orf95/MAP1LC3B . Novel loci included BIN1 for Aβ42 and GNA12, MS4A6A, SLCO1A2 with both t-tau and p-tau181, as well as additional loci on chr. 8, near ANGPT1 and chr. 9 near SMARCA2 . We also demonstrated that these variants were not only associated with CSF level of the three biomarkers but also showed significant association with AD risk, disease progression and/or brain amyloidosis. The associated genes are implicated in lipid metabolism independent APOE , as well as autophagy and brain volume regulation driven by t-tau and p-tau181 dysregulation.",
-  "citations": 0
- },
- {
   "id": "pmid-40088886",
   "title": "Multi-cohort cerebrospinal fluid proteomics identifies robust molecular signatures across the Alzheimer disease continuum",
   "journal": "Neuron",
@@ -880,20 +866,6 @@
   "type": "Review",
   "abstract": "Sleep loss is often regarded as an early manifestation of neurodegenerative diseases given its common occurrence and link to cognitive dysfunction. However, the precise mechanisms by which sleep disturbances contribute to neurodegeneration are not fully understood, nor is it clear why some individuals are more susceptible to these effects than others. This review addresses critical unanswered questions in the field, including whether sleep disturbances precede or result from neurodegenerative diseases, the functional significance of sleep changes during the preclinical disease phase, and the potential role of sleep homeostasis as an adaptive mechanism enhancing resilience against cognitive decline and neurodegeneration.",
   "citations": 26
- },
- {
-  "id": "pmid-40166037",
-  "title": "Large-scale Plasma Proteomic Profiling Unveils Novel Diagnostic Biomarkers and Pathways for Alzheimer's Disease",
-  "journal": "Res Sq",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-5167552/v1",
-  "pmid": "40166037",
-  "first_author": "Cruchaga",
-  "n_authors": 37,
-  "position": 17,
-  "type": "Preprint",
-  "abstract": "Alzheimer disease (AD) is a complex neurodegenerative disorder. Proteomic studies have been instrumental in identifying AD-related proteins present in the brain, cerebrospinal fluid, and plasma. This study comprehensively examined 6,905 plasma proteins in more than 3,300 well-characterized individuals to identify new proteins, pathways, and predictive model for AD. With three-stage analysis (discovery, replication, and meta-analysis) we identified 416 proteins (294 novel) associated with clinical AD status and the findings were further validated in two external datasets including more than 7,000 samples and seven previous studies. Pathway analysis revealed that these proteins were involved in endothelial and blood hemostatic (ACHE, SMOC1, SMOC2, VEGFA, VEGFB, SPARC), capturing blood brain barrier (BBB) disruption due to disease. Other pathways were capturing known processes implicated in AD, such as lipid dysregulation (APOE, BIN1, CLU, SMPD1, PLA2G12A, CTSF) or immune response (C5, CFB, DEFA5, FBXL4), which includes proteins known to be part of the causal pathway indicating that some of the identified proteins and pathways are involved in disease pathogenesis. An enrichment of brain and neural pathways (axonal guidance signaling or myelination signaling) indicates that, in fact, blood proteomics capture brain- and disease-related changes, which can lead to the identification of novel biomarkers and predictive models. Machine learning model was employed to identify a set of seven proteins that were highly predictive of both clinical AD (AUC > 0.72) and biomarker-defined AD status (AUC > 0.88), that were replicated in multiple external cohorts as well as with orthogonal platforms. These extensive findings underscore the potential of using plasma proteins as biomarkers for early detection and monitoring of AD, as well as potentially guiding treatment decisions.",
-  "citations": 1
  },
  {
   "id": "pmid-39575871",
@@ -1554,20 +1526,6 @@
   "citations": 69
  },
  {
-  "id": "pmid-37732218",
-  "title": "Chronotype is Associated with Sleep Quality in Older Adults",
-  "journal": "medRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.09.04.23294997",
-  "pmid": "37732218",
-  "first_author": "Sauers",
-  "n_authors": 7,
-  "position": 6,
-  "type": "Preprint",
-  "abstract": "Disrupted sleep is common in individuals with Alzheimer's disease (AD) and may be a marker for AD risk. The timing of sleep or chronotype affects sleep-wake activity and is also associated with AD, but little is known about links between sleep and chronotype in older adults. In this study, we tested if different measures of sleep and chronotype are associated among older adults even after adjusting for multiple potentially confounding variables. Participants (N=243) with a mean age of 74 underwent standardized cognitive assessments, measurement of CSF AD biomarkers, and sleep monitoring via single-channel EEG, actigraphy, and self-reported sleep logs. Chronotype was defined as the midpoint of sleep measured by actigraphy. Later mid-point of sleep (i.e., late chronotype) was associated with African American race and greater night-to-night variability in the sleep mid-point. After controlling for age, race, sex, cognitive status, AD biomarkers, and sleep disorders, a later mid-point of sleep was associated with longer rapid eye movement (REM) onset latency, decreased REM sleep time, lower sleep efficiency, increased sleep onset latency, and more awakenings at night. Late chronotype was also associated with increased <2 Hz non-REM slow-wave activity. To identify individuals at risk for cognitive impairment before symptoms onset, non-invasive in vivo markers of brain function, such as sleep, are needed to track both future risk of cognitive impairment and response to interventions. Chronotype is a potential modifiable AD risk factor and should also be taken into account when using sleep as a marker for AD risk.",
-  "citations": 5
- },
- {
   "id": "pmid-37732214",
   "title": "Tauopathy severely disrupts homeostatic set-points in emergent neural dynamics but not in the activity of individual neurons",
   "journal": "bioRxiv",
@@ -1594,20 +1552,6 @@
   "type": "Review",
   "abstract": "Alzheimer disease (AD) is the most common contributor to dementia in the world, but strategies that slow or prevent its clinical progression have largely remained elusive, until recently. This Review highlights the latest advances in biomarker technologies and therapeutic development to improve AD diagnosis and treatment. We review recent results that enable pathological staging of AD with neuroimaging and fluid-based biomarkers, with a particular emphasis on the role of amyloid, tau and neuroinflammation in disease pathogenesis. We discuss the lessons learned from randomized controlled trials, including some supporting the proposal that certain anti-amyloid antibodies slow cognitive decline during the mildly symptomatic phase of AD. In addition, we highlight evidence for newly identified therapeutic targets that may be able to modify AD pathogenesis and progression. Collectively, these recent discoveries-and the research directions that they open-have the potential to move AD clinical care toward disease-modifying treatment strategies with maximal benefits for patients.",
   "citations": 322
- },
- {
-  "id": "pmid-37577565",
-  "title": "Cell autonomous role of border associated macrophages in ApoE4 neurovascular dysfunction and susceptibility to white matter injury",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-3222611/v1",
-  "pmid": "37577565",
-  "first_author": "Iadecola",
-  "n_authors": 12,
-  "position": 10,
-  "type": "Preprint",
-  "abstract": "Apolipoprotein-E4 (ApoE4), the strongest genetic risk factor for sporadic Alzheimer's disease, is also a risk factor for microvascular pathologies leading to cognitive impairment, particularly subcortical white matter injury. These effects have been attributed to alterations in the regulation of the brain blood supply, but the cellular source of ApoE4 and the underlying mechanisms remain unclear. In mice expressing human ApoE3 or ApoE4 we report that border associated macrophages (BAM), myeloid cells closely apposed to neocortical microvessels, are both the source and the target of the ApoE4 mediating the neurovascular dysfunction through reactive oxygen species. ApoE4 in BAM is solely responsible for the increased susceptibility to oligemic white matter damage in ApoE4 mice and is sufficient to enhance damage in ApoE3 mice. The data unveil a new aspect of BAM pathobiology and highlight a previously unrecognized cell autonomous role of BAM in the neurovascular dysfunction of ApoE4 with potential therapeutic implications.",
-  "citations": 3
  },
  {
   "id": "pmid-37443334",
@@ -1706,20 +1650,6 @@
   "type": "Article",
   "abstract": "Alzheimer's disease (AD) pathology is thought to progress from normal cognition through preclinical disease and ultimately to symptomatic AD with cognitive impairment. Recent work suggests that the gut microbiome of symptomatic patients with AD has an altered taxonomic composition compared with that of healthy, cognitively normal control individuals. However, knowledge about changes in the gut microbiome before the onset of symptomatic AD is limited. In this cross-sectional study that accounted for clinical covariates and dietary intake, we compared the taxonomic composition and gut microbial function in a cohort of 164 cognitively normal individuals, 49 of whom showed biomarker evidence of early preclinical AD. Gut microbial taxonomic profiles of individuals with preclinical AD were distinct from those of individuals without evidence of preclinical AD. The change in gut microbiome composition correlated with β-amyloid (Aβ) and tau pathological biomarkers but not with biomarkers of neurodegeneration, suggesting that the gut microbiome may change early in the disease process. We identified specific gut bacterial taxa associated with preclinical AD. Inclusion of these microbiome features improved the accuracy, sensitivity, and specificity of machine learning classifiers for predicting preclinical AD status when tested on a subset of the cohort (65 of the 164 participants). Gut microbiome correlates of preclinical AD neuropathology may improve our understanding of AD etiology and may help to identify gut-derived markers of AD risk.",
   "citations": 321
- },
- {
-  "id": "pmid-37292658",
-  "title": "Endogenous recapitulation of Alzheimer's disease neuropathology through human 3D direct neuronal reprogramming",
-  "journal": "bioRxiv",
-  "year": 2023,
-  "doi": "10.1101/2023.05.24.542155",
-  "pmid": "37292658",
-  "first_author": "Sun",
-  "n_authors": 21,
-  "position": 20,
-  "type": "Preprint",
-  "abstract": "Alzheimer's disease (AD) is a neurodegenerative disorder that primarily affects elderly individuals, and is characterized by hallmark neuronal pathologies including extracellular amyloid-β (Aβ) plaque deposition, intracellular tau tangles, and neuronal death. However, recapitulating these age-associated neuronal pathologies in patient-derived neurons has remained a significant challenge, especially for late-onset AD (LOAD), the most common form of the disorder. Here, we applied the high efficiency microRNA-mediated direct neuronal reprogramming of fibroblasts from AD patients to generate cortical neurons in three-dimensional (3D) Matrigel and self-assembled neuronal spheroids. Our findings indicate that neurons and spheroids reprogrammed from both autosomal dominant AD (ADAD) and LOAD patients exhibited AD-like phenotypes linked to neurons, including extracellular Aβ deposition, dystrophic neurites with hyperphosphorylated, K63-ubiquitin-positive, seed-competent tau, and spontaneous neuronal death in culture. Moreover, treatment with β- or γ-secretase inhibitors in LOAD patient-derived neurons and spheroids before Aβ deposit formation significantly lowered Aβ deposition, as well as tauopathy and neurodegeneration. However, the same treatment after the cells already formed Aβ deposits only had a mild effect. Additionally, inhibiting the synthesis of age-associated retrotransposable elements (RTEs) by treating LOAD neurons and spheroids with the reverse transcriptase inhibitor, lamivudine, alleviated AD neuropathology. Overall, our results demonstrate that direct neuronal reprogramming of AD patient fibroblasts in a 3D environment can capture age-related neuropathology and reflect the interplay between Aβ accumulation, tau dysregulation, and neuronal death. Moreover, miRNA-based 3D neuronal conversion provides a human-relevant AD model that can be used to identify compounds that can potentially ameliorate AD-associated pathologies and neurodegeneration.",
-  "citations": 7
  },
  {
   "id": "pmid-37172094",

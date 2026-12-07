@@ -1162,20 +1162,6 @@
   "citations": 0
  },
  {
-  "id": "pmid-41728302",
-  "title": "Circulating Cell Type Senescence Signatures Reveal High-Resolution Health Status and Trajectories in Human Longitudinal Studies",
-  "journal": "medRxiv",
-  "year": 2026,
-  "doi": "10.64898/2026.02.06.26345739",
-  "pmid": "41728302",
-  "first_author": "Olinger",
-  "n_authors": 15,
-  "position": 13,
-  "type": "Preprint",
-  "abstract": "Cellular senescence increases in frequency with age and is implicated in age-related pathologies, and identifying circulating biomarkers of senescence holds great diagnostic potential. Circulating senescence signatures are predictive of many age-related traits and diseases, though cell type-specific senescence signatures have not been comprehensively explored. In this study, senescence signatures from the Senescence Catalog (SenCat), including 14 human cell types such as peripheral blood mononuclear cells, renal epithelial cells, vascular smooth muscle cells, among others, are examined for their clinical relevance in circulation in two longitudinal studies: 1,275 participants of the Baltimore Longitudinal Study of Aging (BLSA) and 997 participants of the Invecchiare in Chianti (InCHIANTI) study. Notably, pooled senescence proteins outperformed non-senescence proteins in predicting many clinical parameters such as age and hypertension, and in many instances cell type senescence signatures mapped most strongly to their corresponding health domain. Importantly, the immune cell senescence signature is associated with future onset of several diseases such as diabetes. This study demonstrates that circulating cell type-specific biomarkers of senescence can reveal higher resolution health status than previously attained.",
-  "citations": 0
- },
- {
   "id": "pmid-42051578",
   "title": "Trans-eQTLs reveal the architecture of human gene regulatory networks",
   "journal": "medRxiv",
@@ -1932,20 +1918,6 @@
   "citations": 3
  },
  {
-  "id": "pmid-40832429",
-  "title": "Sleep chart of biological aging clocks across organs and omics",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.08.08.25333313",
-  "pmid": "40832429",
-  "first_author": "MULTI study",
-  "n_authors": 27,
-  "position": 25,
-  "type": "Preprint",
-  "abstract": "Optimal sleep plays a vital role in promoting healthy aging and enhancing longevity. This study proposes a Sleep Chart to assess the relationship between sleep duration and 23 biological aging clocks across 17 organ systems or tissues and 3 omics data types (imaging, proteomics, and metabolomics). First, a systemic, U-shaped pattern shows that both short (<6 hours) and long (>8 hours) sleep duration are linked to elevated biological age gaps (BAGs) across 9 brain and body systems and 3 omics types, with optimal sleep time varying by organ and sex ([6.4-7.8] hours). Furthermore, short and long sleep duration, compared to a normal sleep duration ([6-8] hours), are consistently linked to increased risk of systemic diseases beyond the brain and all-cause mortality, with evidence from genetic correlations and time to incident disease predictions, such as migraine, depression, and diabetes. Finally, short and long sleep duration are associated with late-life depression via distinct pathways: long sleep may contribute indirectly through biological aging processes, while short sleep shows a more direct link. Although our Mendelian randomization does not show strong causal effects from disease to sleep disturbances, it does not fully rule out the possibility that sleep disturbances may, in part, reflect underlying disease burden. Our findings suggest that the U-shaped relationship is likely driven by modifiable sleep disturbances rather than genetic predisposition, highlighting the potential of sleep optimization to support healthy aging, lower disease risk, and extend longevity. An interactive web portal is available to explore the Sleep Chart at: https://labs-laboratory.com/sleepchart.",
-  "citations": 0
- },
- {
   "id": "pmid-40752406",
   "title": "Plasma proteomic signatures of dual cognitive and mobility decline in older adults",
   "journal": "EBioMedicine",
@@ -2056,20 +2028,6 @@
   "type": "Article",
   "abstract": "Limited population-based data exist on the association between medication use and changes in phenotypic aging. This study investigated these associations using data from the Baltimore Longitudinal Study of Aging. Phenotypic aging (PA) markers were constructed using the Klemera-Doubal method across four domains: body composition (structural and metabolic changes), energetics (energy generation and utilization capacity), homeostatic mechanisms (internal stability maintenance), and neuroplasticity/neurodegeneration (nervous system function and decline). Associations between 27 common drug categories and changes in these PA markers were analyzed using conditional generalized estimating equations (cGEE), focusing on within-individual variation to control for genetics and early-life factors, with additional adjustments for time-varying covariates. Five drug categories were associated with significant reductions in PA markers. Vitamin D, bisphosphonates, and proton pump inhibitors were linked to decreases in body composition (Beta = -0.73 years, 95% CI: -1.35 to -0.10), energetics (Beta = -2.05, 95% CI: -3.98 to -0.13), and neuroplasticity/neurodegeneration (Beta = -1.00, 95% CI: -2.02 to -0.03), respectively. Thyroid hormones showed reductions in body composition (Beta = -1.75, 95% CI: -3.24 to -0.26) and neuroplasticity/neurodegeneration (Beta = -1.04, 95% CI: -1.96 to -0.12). Thiazides were associated with decreases across body composition (Beta = -1.55, 95% CI: -2.94 to -0.16), energetics (Beta = -2.36, 95% CI: -4.30 to -0.42), and homeostatic mechanisms (Beta = -3.83, 95% CI: -6.71 to -0.96). These findings suggest potential protective effects of certain medications on phenotypic aging. Further research is needed to validate these results, particularly with data from other populations.",
   "citations": 0
- },
- {
-  "id": "pmid-40735247",
-  "title": "Plasma GDF15 affects long-term dementia risk and alters neuro-immune signaling",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.07.18.25331297",
-  "pmid": "40735247",
-  "first_author": "Blew",
-  "n_authors": 52,
-  "position": 50,
-  "type": "Preprint",
-  "abstract": "Growth/differentiation factor-15 (GDF15) is a secreted peptide hormone and cytokine that is strongly associated with dementia risk. However, the extent to which plasma GDF15 represents a biomarker and driver of dementia risk remains unclear. Across multiple cohorts, we demonstrated that plasma GDF15 is associated with greater dementia risk over 15-to 25-year follow-up periods when measured in midlife, with stronger associations observed for vascular dementia compared to Alzheimer's disease (AD). Two-sample Mendelian randomization supported plasma GDF15's mechanistic role in AD and related dementias, while cohort studies linked it to cerebral small vessel disease, diffuse neurodegeneration, phosphorylated tau, and a cerebrospinal fluid proteomic signature indicative of neuro-immune activation. Exposure of cultured myeloid cells to recombinant GDF15 altered biological pathways that we subsequently demonstrated are predictive of dementia risk, including interferon/antiviral responses, pyruvate metabolism, and scavenging of heme. These findings support circulating GDF15's role as an early biomarker - particularly for vascular dementia and neuroinflammation - and identify the mechanisms by which it may drive dementia risk.",
-  "citations": 2
  },
  {
   "id": "pmid-40837832",
@@ -2252,20 +2210,6 @@
   "type": "Article",
   "abstract": "Low circulating taurine concentrations have been proposed as a driver of the aging process. We found that circulating taurine concentrations increased or remained unchanged with age in three geographically distinct human cohorts as well as in nonhuman primates and mice when measured longitudinally (repeatedly in the same population) or cross-sectionally (sampling distinct populations at various ages). Moreover, considerable variability was observed in associations between taurine and age-related changes in health outcomes pertaining to gross motor function and energy homeostasis. Our results suggest that changes in circulating taurine are not a universal feature of aging and that its pleiotropic effects may be dependent on the temporal and physiological context of each individual.",
   "citations": 31
- },
- {
-  "id": "pmid-40492063",
-  "title": "Sex-Specific Genetic Drivers of Memory, Executive Functioning, and Language Performance in Older Adults",
-  "journal": "medRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.05.26.25328369",
-  "pmid": "40492063",
-  "first_author": "Eissman",
-  "n_authors": 48,
-  "position": 40,
-  "type": "Preprint",
-  "abstract": "We previously identified sex-specific genetic loci associated with memory performance, a strong Alzheimer's disease (AD) endophenotype. Here, we expand on this work by conducting sex-specific, cross-ancestral, genome-wide meta-analyses of three cognitive domains (memory, executive functioning, and language) in 33,918 older adults (57% female; 41% cognitively impaired; mean age=73 years) from 10 aging and AD cohorts. All three domains were comparably heritable across sexes. Genome-wide meta-analyses identified three novel loci: a female-specific language decline-associated locus, VRK2 (rs13387871), which is a published candidate for neuropsychiatric traits involving language ability; a male-specific memory decline-associated locus among cognitive impaired, DCHS2 (rs12501200), which is a published candidate gene for AD age-at-onset; and a sex-interaction with baseline executive functioning, AGA (rs1380012), among cognitive impaired. We additionally provide evidence for shared genetic architecture between lifetime estrogen exposure and AD-related cognitive decline. Overall, we identified sex-specific variants, genes, and pathways relating to three cognitive domains among older adults.",
-  "citations": 0
  },
  {
   "id": "pmid-40517411",
@@ -2630,20 +2574,6 @@
   "type": "Article",
   "abstract": "Gait speed is a robust health biomarker in older adults, correlating with the risk of physical and cognitive impairments, including dementia. Myelination plays a crucial role in neurotransmission and consequently affects various functions, yet the connection between myelination and motor functions such as gait speed is not well understood. Understanding this link could offer insights into diagnosing and treating neurodegenerative diseases that impair mobility. This study analyzed 437 longitudinal observations from 138 cognitively unimpaired adults, aged 22 to 94 years, to investigate the relationship between myelin content and changes in gait speed over an average of 6.42 years. Myelin content was quantified using a novel multicomponent magnetic resonance relaxometry method, and both usual and rapid gait speeds (UGS, RGS) were measured following standard protocols. Adjusting for covariates, we found a significant fixed effect of myelin content on UGS and RGS. Longitudinally, lower myelin content was linked to a greater decline in UGS, particularly in brain regions associated with motor planning. These results suggest that changes in UGS may serve as a reliable marker of neurodegeneration, particularly in cognitively unimpaired adults. Interestingly, the relationship between myelin content and changes in RGS was only observed in a limited number of brain regions, although the reason for such local susceptibility remains unknown. These findings enhance our understanding of the critical role of myelination in gait performance in unimpaired adults and provide evidence of the interconnection between myelin content and motor function impairment.",
   "citations": 16
- },
- {
-  "id": "pmid-40568166",
-  "title": "Temporal dynamics of proteome and phosphorproteome during neuronal differentiation in the reference KOLF2.1J iPSC line",
-  "journal": "bioRxiv",
-  "year": 2025,
-  "doi": "10.1101/2025.03.25.645331",
-  "pmid": "40568166",
-  "first_author": "Hao",
-  "n_authors": 22,
-  "position": 18,
-  "type": "Preprint",
-  "abstract": "Induced pluripotent stem cell (iPSC)-derived neurons have emerged as a powerful model to investigate both neuronal development and neurodegenerative diseases. Although transcriptomics and imaging have been applied to characterize neuronal development signatures, comprehensive datasets of protein and post-translational modifications (PTMs) are not readily available. Here, we applied quantitative proteomics and phosphoproteomics to profile the differentiation of the KOLF2.1J iPSC line, the first reference line of the iPSC Neurodegenerative Disease Initiative (iNDI) project. We developed an automated workflow enabling high-coverage enrichment of proteins and phosphoproteins. Our results revealed molecular signatures across proteomic and phosphoproteomic landscapes during differentiation of iPSC-derived neurons. Proteomic data highlighted distinct changes in mitochondrial pathways throughout the course of differentiation, while phosphoproteomics revealed specific regulatory dynamics in GTPase signaling pathways and microtubule proteins. Additionally, phosphosite dynamics exhibited discordant trends compared to protein expression, particularly in processes related to axon functions and RNA transport. Furthermore, we mapped the kinase dynamic changes that are critical for neuronal development and maturation. We developed an interactive Web app (https://niacard.shinyapps.io/Phosphoproteome/) to visualize temporal landscape dynamics of protein and phosphosite expression. By establishing baselines of proteomic and phosphoproteomic profiles for neuronal differentiation, this dataset offers a valuable resource for future research into neuronal development and neurodegenerative diseases using this reference iPSC line.",
-  "citations": 4
  },
  {
   "id": "pmid-40140376",
@@ -3400,34 +3330,6 @@
   "type": "Article",
   "abstract": "Emerging evidence suggests that altered myelination is an important pathophysiologic correlate of several neurodegenerative diseases, including Alzheimer and Parkinson's diseases. Thus, improving myelin integrity may be an effective intervention to prevent and treat age-associated neurodegenerative pathologies. It has been suggested that cardiorespiratory fitness (CRF) may preserve and enhance cerebral myelination throughout the adult lifespan, but this hypothesis has not been fully tested. Among cognitively normal participants from two well-characterized studies spanning a wide age range, we assessed CRF operationalized as the maximum rate of oxygen consumption (VO2max) and myelin content defined by myelin water fraction (MWF) estimated through our advanced multicomponent relaxometry MRI method. We found significant positive correlations between VO2max and MWF across several white matter regions. Interestingly, the effect size of this association was higher in brain regions susceptible to early degeneration, including the frontal lobes and major white matter fiber tracts. Further, the interaction between age and VO2max exhibited i) a steeper positive slope in the older age group, suggesting that the association of VO2max with MWF is stronger at middle and older ages and ii) a steeper negative slope in the lower VO2max group, indicating that lower VO2max levels are associated with lower myelination with increasing age. Finally, the nonlinear pattern of myelin maturation and decline is VO2max-dependent with the higher VO2max group reaching the MWF peak at later ages. This study provides evidence of an interconnection between CRF and cerebral myelination and suggests therapeutic strategies for promoting brain health and attenuating white matter degeneration.",
   "citations": 20
- },
- {
-  "id": "pmid-39229162",
-  "title": "The CALERIE™ Genomic Data Resource",
-  "journal": "bioRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.05.17.594714",
-  "pmid": "39229162",
-  "first_author": "Ryan",
-  "n_authors": 17,
-  "position": 14,
-  "type": "Preprint",
-  "abstract": "Caloric restriction (CR) slows biological aging and prolongs healthy lifespan in model organisms. Findings from CALERIE-2™ - the first ever randomized, controlled trial of long-term CR in healthy, non-obese humans - broadly supports a similar pattern of effects in humans. To expand our understanding of the molecular pathways and biological processes underpinning CR effects in humans, we generated a series of genomic datasets from stored biospecimens collected from n=218 participants during the trial. These data constitute the first publicly-accessible genomic data resource for a randomized controlled trial of an intervention targeting the biology of aging. Datasets include whole-genome SNP genotypes, and three-timepoint-longitudinal DNA methylation, mRNA, and small RNA datasets generated from blood, skeletal muscle, and adipose tissue samples (total sample n=2327). The CALERIE Genomic Data Resource described in this article is available from the Aging Research Biobank. This mult-itissue, multi-omic, longitudinal data resource has great potential to advance translational geroscience.",
-  "citations": 3
- },
- {
-  "id": "pmid-39371126",
-  "title": "A plasma proteomic signature links secretome of senescent monocytes to aging- and obesity-related clinical outcomes in humans",
-  "journal": "medRxiv",
-  "year": 2024,
-  "doi": "10.1101/2024.08.01.24311368",
-  "pmid": "39371126",
-  "first_author": "Olinger",
-  "n_authors": 16,
-  "position": 15,
-  "type": "Preprint",
-  "abstract": "Cellular senescence increases with age and contributes to age-related declines and pathologies. We identified circulating biomarkers of senescence associated with diverse clinical traits in humans to facilitate future non-invasive assessment of individual senescence burden and efficacy testing of novel senotherapeutics. Using a novel nanoparticle-based proteomic workflow, we profiled the senescence-associated secretory phenotype (SASP) in monocytes and examined these proteins in plasma samples (N = 1060) from the Baltimore Longitudinal Study of Aging (BLSA). Machine learning models trained on monocyte SASP associated with several age-related phenotypes in a test cohort, including body fat composition, blood lipids, inflammation, and mobility-related traits, among others. Notably, a subset of SASP-based predictions, including a 'high impact' SASP panel that predicts age- and obesity-related clinical traits, were validated in InCHIANTI, an independent aging cohort. These results demonstrate the clinical relevance of the circulating SASP and identify relevant biomarkers of senescence that could inform future clinical studies.",
-  "citations": 3
  },
  {
   "id": "pmid-38981884",
@@ -4928,20 +4830,6 @@
   "citations": 2
  },
  {
-  "id": "pmid-37461588",
-  "title": "Temporal trends, sex differences, and age-related disease influence in Neutrophil, Lymphocyte count and Neutrophil to Lymphocyte-ratio. Results from InCHIANTI follow-up study",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-3111431/v2",
-  "pmid": "37461588",
-  "first_author": "Pellegrino",
-  "n_authors": 9,
-  "position": 9,
-  "type": "Preprint",
-  "abstract": "Background Neutrophils and lymphocytes represent the larger percentage of all white bloodcells, they vary with age, with a progressive increase of the ratio in the first years of life, and then tend to remain at similar levels in steady state condition during adult age. Neutrophils to lymphocytes-ratio (NL-ratio) was proposed as an effective and low-cost marker to monitor and predict the evolution of severalclinical conditions. The main objective of the study is to analyze its temporal trend variation, over twenty years' follow-up, according to age, sex, and main clinical diagnosis, in a large representative Italian population. Methods The InCHIANTI study enrolled representative samples from the registry list of two towns in Tuscany, Italy. Baseline data were collected in 1998, and last follow-up visits were made in 2015-18. 1343 out of the 1453 participants enrolled were included, and consented to donate a blood sample. All subjects were assessed and followed for life-style, clinical condition, physical performance, and underwent an instrumental diagnostic session. Results The NL-ratio showed a statistically significant interaction between birth-cohort and time of the study (p-value=0.005). A gender dimorphism was recognized in the neutrophils absolute count and in the NL-ratio. Moreover, in female participants only, those who reported CHF had lower neutrophil-count and NL-ratio; whereas an increase in creatinine clearance was directly associated with NL-ratio. In male subjects, an increase of BMI was inversely associated with both NL-ratio and neutrophils-count during the follow-up; a similar association but in the opposite direction was observed in female participants. Conclusion NL-ratio is a more reliable predictor of healthy aging than absolute lymphocytes and/or neutrophils counts. It is associated with the changes induced by disease, lifestyle, and environmental challenges in the immune system. NL-ratio confirms the gender dimorphism in the occurrence of inflammation-driven diseases, thus providing additional evidence for the necessity of tailored sex-specific measures to prevent and treat such diseases.",
-  "citations": 3
- },
- {
   "id": "pmid-37532724",
   "title": "Genetic insights into resting heart rate and its role in cardiovascular disease",
   "journal": "Nat Commun",
@@ -5516,20 +5404,6 @@
   "citations": 8
  },
  {
-  "id": "pmid-36993430",
-  "title": "Multiomics integration of 22 immune-mediated monogenic diseases reveals an emergent axis of human immune health",
-  "journal": "Res Sq",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-2070975/v1",
-  "pmid": "36993430",
-  "first_author": "Sparks",
-  "n_authors": 49,
-  "position": 32,
-  "type": "Preprint",
-  "abstract": "Monogenic diseases are often studied in isolation due to their rarity. Here we utilize multiomics to assess 22 monogenic immune-mediated conditions with age- and sex-matched healthy controls. Despite clearly detectable disease-specific and \"pan-disease\" signatures, individuals possess stable personal immune states over time. Temporally stable differences among subjects tend to dominate over differences attributable to disease conditions or medication use. Unsupervised principal variation analysis of personal immune states and machine learning classification distinguishing between healthy controls and patients converge to a metric of immune health (IHM). The IHM discriminates healthy from multiple polygenic autoimmune and inflammatory disease states in independent cohorts, marks healthy aging, and is a pre-vaccination predictor of antibody responses to influenza vaccination in the elderly. We identified easy-to-measure circulating protein biomarker surrogates of the IHM that capture immune health variations beyond age. Our work provides a conceptual framework and biomarkers for defining and measuring human immune health.",
-  "citations": 0
- },
- {
   "id": "pmid-36979123",
   "title": "Upregulation of Sarcolemmal Hemichannels and Inflammatory Transcripts with Neuromuscular Junction Instability during Lower Limb Unloading in Humans",
   "journal": "Biology (Basel)",
@@ -5724,19 +5598,6 @@
   "type": "Article",
   "abstract": "The reported primary dementia-protective benefits of angiotensin II type 1 receptor (AT1R) blockers (ARB) are believed, at least in part, to arise from systemic effects on blood pressure. However, there is a specific and independently regulated brain renin-angiotensin system (RAS). Brain RAS acts mainly through three receptor subtypes; AT1R, AT2R, and AT4R. The AT1R promotes inflammation and mitochondrial reactive oxygen species generation. AT2R increases nitric oxide. AT4R is essential for dopamine and acetylcholine release. It is unknown whether ARB use is associated with changes in the brain RAS. Here, we compared the impact of treatment with ARB on not cognitively impaired individuals and individuals with Alzheimer's dementia using postmortem frontal-cortex samples of age- and sex-matched participants (70-90 years old, n = 30 in each group). We show that ARB use is associated with higher brain AT4R, lower oxidative stress, and amyloid-β burden in NCI participants. In AD, ARB use was associated with lower brain AT1R but had no impact on inflammation, oxidative stress, or amyloid-β burden. Our results may suggest a potential role for AT4R in the salutary effects for ARB on the brains of not cognitively impaired older adults.",
   "citations": 11
- },
- {
-  "id": "pmid-36748000",
-  "title": "Gene-SGAN: a method for discovering disease subtypes with imaging and genetic signatures via multi-view weakly-supervised deep clustering",
-  "journal": "ArXiv",
-  "year": 2023,
-  "doi": "",
-  "pmid": "36748000",
-  "first_author": "Yang",
-  "n_authors": 28,
-  "position": 15,
-  "type": "Preprint",
-  "abstract": "Disease heterogeneity has been a critical challenge for precision diagnosis and treatment, especially in neurologic and neuropsychiatric diseases. Many diseases can display multiple distinct brain phenotypes across individuals, potentially reflecting disease subtypes that can be captured using MRI and machine learning methods. However, biological interpretability and treatment relevance are limited if the derived subtypes are not associated with genetic drivers or susceptibility factors. Herein, we describe Gene-SGAN - a multi-view, weakly-supervised deep clustering method - which dissects disease heterogeneity by jointly considering phenotypic and genetic data, thereby conferring genetic correlations to the disease subtypes and associated endophenotypic signatures. We first validate the generalizability, interpretability, and robustness of Gene-SGAN in semi-synthetic experiments. We then demonstrate its application to real multi-site datasets from 28,858 individuals, deriving subtypes of Alzheimer's disease and brain endophenotypes associated with hypertension, from MRI and SNP data. Derived brain phenotypes displayed significant differences in neuroanatomical patterns, genetic determinants, biological and clinical biomarkers, indicating potentially distinct underlying neuropathologic processes, genetic drivers, and susceptibility factors. Overall, Gene-SGAN is broadly applicable to disease subtyping and endophenotype discovery, and is herein tested on disease-related, genetically-driven neuroimaging phenotypes."
  },
  {
   "id": "pmid-36653033",
