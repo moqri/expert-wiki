@@ -9,6 +9,10 @@ ALLOWED_ORIGINS = "https://expert.wiki,https://www.expert.wiki"
 MODEL = "claude-opus-5-5"
 EFFORT = "low"
 
+# Workers AI, used to embed the question
+[ai]
+binding = "AI"
+
 # 8 questions per minute per visitor IP
 [[ratelimits]]
 name = "LIMITER"

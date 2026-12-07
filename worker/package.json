@@ -2,7 +2,8 @@
   "name": "expert-wiki-ask",
   "scripts": {
     "deploy": "wrangler deploy",
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "test": "node --test"
   },
   "dependencies": {
   },

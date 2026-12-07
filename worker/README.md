@@ -32,9 +32,31 @@ can't hold an API key, so this small Worker does.
 - `EFFORT`: `low` keeps answers fast.
 - `LIMITER`: 8 questions per minute per visitor.
 - `ALLOWED_ORIGINS`: sites allowed to call it.
+- `AI`: the Workers AI binding that embeds each question (see below).
 
 Expert pages with more than 40 papers send the 40 most relevant abstracts
 for each question.
+
+## Matching questions by meaning
+
+A question in everyday words ("does working out help?") shares few words
+with abstracts written in technical ones ("physical exercise",
+"cardiorespiratory fitness"). So the 40 abstracts are picked by meaning as
+well as by shared words:
+
+1. `python3 tools/build_embeddings.py` writes `/<slug>/embeddings.json`, one
+   vector per abstract, for every expert with more than 40 abstracts. It
+   needs `pip install sentence-transformers`. Run it after `papers.json`
+   changes and commit the result; unchanged abstracts are reused.
+2. The Worker embeds the question with the same model
+   (`@cf/baai/bge-small-en-v1.5`) through
+   [Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/),
+   which the free plan includes. It sends Claude the 30 abstracts closest in
+   meaning, then the best word matches.
+
+If the `AI` binding or an expert's `embeddings.json` is missing, the Worker
+picks by shared words alone, as it did before. `npm test` checks this on the
+two questions from issue #89.
 
 ## Expert panel review (`/review/`)
 
