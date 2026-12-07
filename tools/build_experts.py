@@ -122,14 +122,6 @@ def cite_name(p):
     return f"{who} {p.get('year')}"
 
 
-def paper_url(p):
-    if p.get("doi"):
-        return "https://doi.org/" + p["doi"]
-    if p.get("pmid"):
-        return "https://pubmed.ncbi.nlm.nih.gov/" + p["pmid"] + "/"
-    return ""
-
-
 def role(p):
     pos, n = p.get("position") or 0, p.get("n_authors") or 0
     if pos == 1:
