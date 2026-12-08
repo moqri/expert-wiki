@@ -16,7 +16,7 @@ highlights:
   - "**System-specific aging.** Developed [Systems Age](paper:pmid-40954326), which estimates aging of 11 physiological systems from a single blood methylation profile (*Nature Aging* 2025)."
   - "**Determinants and mechanisms.** Reported accelerated epigenetic aging with [earlier menopause](paper:pmid-27457926) and in the [prefrontal cortex in Alzheimer's disease](paper:pmid-26684672), and linked epigenetic aging to [replication-driven changes shared with cancer](paper:pmid-37467337)."
 tags: [Epigenetic clocks, Clinical biological age, Health and mortality risk, Brain and Alzheimer's, Lifestyle and social factors, Cells and reprogramming, Animal models]
-search: '(Levine ME[Author] OR Levine Morgan[Author]) AND aging-related terms'   # kept records naming Morgan E. Levine, or initials-only records with USC, UCLA, Yale or Altos affiliation
+search: 'Levine Morgan[Author] OR (Levine ME[Author] AND (Southern California[Affiliation] OR UCLA[Affiliation] OR Los Angeles[Affiliation] OR Yale[Affiliation] OR Altos[Affiliation]))'   # kept records naming Morgan E. Levine, or initials-only records with USC, UCLA, Yale or Altos affiliation
 links:
   - {label: PubMed, url: "https://pubmed.ncbi.nlm.nih.gov/?term=Levine+Morgan+E%5BAuthor%5D"}
 questions:
