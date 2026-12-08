@@ -75,10 +75,13 @@
   // Fallback when the review service is unavailable: the most relevant passages from the expert's papers.
   function localReview(card, slug, q) {
     return fetch('/' + slug + '/corpus.json').then(function (r) { return r.json(); }).then(function (c) {
+      // A paper with no abstract would still score on title words alone and surface
+      // with an empty quote, since there is no abstract text to pull a passage from.
+      var papers = c.papers.filter(function (p) { return p.abstract; });
       var qw = words(q), set = {}; qw.forEach(function (w) { set[w] = 1; });
-      var df = {}, N = c.papers.length;
-      c.papers.forEach(function (p) { p._w = words(p.title + ' ' + (p.abstract || '')); var seen = {}; p._w.forEach(function (w) { if (!seen[w]) { seen[w] = 1; df[w] = (df[w] || 0) + 1; } }); });
-      var top = c.papers.map(function (p) {
+      var df = {}, N = papers.length;
+      papers.forEach(function (p) { p._w = words(p.title + ' ' + p.abstract); var seen = {}; p._w.forEach(function (w) { if (!seen[w]) { seen[w] = 1; df[w] = (df[w] || 0) + 1; } }); });
+      var top = papers.map(function (p) {
         var s = 0, seen = {}; p._w.forEach(function (w) { if (set[w] && !seen[w]) { seen[w] = 1; s += Math.log(1 + N / df[w]); } });
         var best = '', bs = 0; (p.abstract || '').split(/\.\s+/).forEach(function (t) { var k = words(t).filter(function (w) { return set[w]; }).length; if (k > bs && t.length > 40) { bs = k; best = t; } });
         return { p: p, s: s, quote: best.length > 260 ? best.slice(0, 257) + '…' : best };
