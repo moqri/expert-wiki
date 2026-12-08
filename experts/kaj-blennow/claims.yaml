@@ -141,7 +141,7 @@
 - rank: 21
   figure: "Inflammation first"
   figure_label: raised TNF-α in spinal fluid before Alzheimer's dementia
-  statement: Among 56 people with mild cognitive impairment, only those who progressed to Alzheimer's within 9 months had higher spinal fluid levels of the inflammatory signal TNF-α than controls, along with lower anti-inflammatory TGF-β and lower amyloid-β42, pointing to brain inflammation as an early event.
+  statement: Among 56 people with mild cognitive impairment, spinal fluid had less of the anti-inflammatory signal TGF-β than in 25 controls. Only those who progressed to Alzheimer's within 9 months had higher levels of the inflammatory signal TNF-α than controls, along with lower amyloid-β42, pointing to brain inflammation as an early event.
   paper: pmid-12933918
   evidence: Prospective study, 56 people with MCI and 25 controls
   tags: [Spinal fluid tests, Synapses and nerve damage]
