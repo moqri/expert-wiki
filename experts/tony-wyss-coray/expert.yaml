@@ -17,6 +17,7 @@ highlights:
   - "**Microglia in aging.** Identified lipid-droplet-accumulating microglia as a dysfunctional state in the aging brain ([*Nature Neuroscience* 2020](paper:pmid-31959936)) and showed that CD22 blockade restores microglial phagocytosis in aged mice ([*Nature* 2019](paper:pmid-30944478))."
 tags: [Young blood and brain rejuvenation, Organ aging clocks, Blood and spinal fluid biomarkers, Microglia, Brain barriers, Immune cells in the brain, APOE4, Amyloid and clearance]
 search: 'Wyss-Coray T[Author]'   # fetched with --first-name Tony (last name matched as "Wyss-Coray"); all 342 PubMed hits for Wyss-Coray checked, 11 errata and 2 namesakes (Christina/C Wyss-Coray) dropped, 20 preprints with published versions dropped
+last_name: Wyss-Coray   # the slug's last part ("coray") never matches PubMed's surname
 questions:
   - "Can young blood make an old brain work better?"
   - "Can a blood test tell how fast my brain is aging?"

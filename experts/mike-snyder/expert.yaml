@@ -17,6 +17,7 @@ highlights:
   - "**Genomics technologies.** Developed [proteome chips](paper:pmid-11474067) for global analysis of protein activities and co-authored a widely cited review of [RNA-Seq](paper:pmid-19015660)."
 tags: [Aging trajectories, Biomarkers of aging, Wearables, Blood sugar and metabolism, Multi-omics profiling, Microbiome and environment, Genomics tools]
 search: 'Snyder M[Author] AND (Stanford[Affiliation] OR Yale[Affiliation])'
+first_name: Michael   # PubMed lists him as "Snyder, Michael P", so the new-paper check can't match "Mike"
 links:
   - {label: Lab website, url: https://snyderlab.stanford.edu/}
 questions:

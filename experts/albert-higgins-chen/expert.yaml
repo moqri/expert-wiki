@@ -17,6 +17,7 @@ highlights:
   - "**Psychiatric illness and aging.** Reported accelerated mortality-linked epigenetic aging in schizophrenia, driven partly by smoking ([*Biological Psychiatry* 2020](paper:pmid-32199607)), and reviewed mechanisms linking epigenetic aging and mental health ([*Biological Psychiatry* 2023](paper:pmid-36764569))."
 tags: [Clock reliability, New aging clocks, Testing longevity treatments, Mental health and aging, Brain aging and Alzheimer's, Cell aging and energy, Standards for aging biomarkers]
 search: 'Higgins-Chen[Author]'   # fetched with --first-name Albert --last-name Higgins-Chen; all 40 PubMed hits checked, all Higgins-Chen's; 6 preprints with published versions dropped
+last_name: Higgins-Chen   # the slug's last part ("chen") never matches PubMed's surname
 links:
   - {label: PubMed, url: "https://pubmed.ncbi.nlm.nih.gov/?term=Higgins-Chen%5BAuthor%5D"}
 questions:
