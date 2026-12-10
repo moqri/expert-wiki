@@ -29,8 +29,12 @@ def matches(art, last, first):
     for x in art.findall(".//AuthorList/Author"):
         if (x.findtext("LastName") or "").lower() != last:
             continue
-        fn = (x.findtext("ForeName") or "").replace(".", "").replace(" ", "")
-        if fn.lower().startswith(first) or (len(fn) <= 3 and fn.isupper() and fn[:1].lower() == first[:1]):
+        fn = (x.findtext("ForeName") or "").strip()
+        # Only the initials check collapses spaces/periods ("J. A." -> "JA"); the full-name
+        # check must use fn as PubMed wrote it, or stripping can join two separate given names
+        # into a false prefix match (e.g. "Jo Anders" -> "joanders".startswith("joan")).
+        bare = fn.replace(".", "").replace(" ", "")
+        if fn.lower().startswith(first) or (len(bare) <= 3 and bare.isupper() and bare[:1].lower() == first[:1]):
             return True
     return False
 
