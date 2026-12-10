@@ -8,6 +8,7 @@ first name (to drop namesakes). Review the output by hand afterwards: drop
 errata, preprints whose published version is present, and anything not theirs.
 """
 import argparse
+import html
 import json
 import pathlib
 import re
@@ -29,8 +30,17 @@ def get(url):
     raise RuntimeError("failed: " + url)
 
 
+# PubMed abstracts sometimes have inline formatting tags (p, i, sub, sup, ...)
+# stored as escaped text rather than real XML elements; strip only those known
+# tag names so a literal "<"/">" used as a comparison symbol ("P < 0.05") is left alone.
+_TAG = re.compile(r"</?(p|i|b|em|strong|sub|sup|span|div|br)\s*/?>", re.I)
+
+
 def text(el):
-    return re.sub(r"\s+", " ", "".join(el.itertext())).strip() if el is not None else ""
+    if el is None:
+        return ""
+    raw = html.unescape("".join(el.itertext()))
+    return re.sub(r"\s+", " ", _TAG.sub(" ", raw)).strip()
 
 
 def main():
