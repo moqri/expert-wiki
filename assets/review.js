@@ -6,7 +6,7 @@
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var url = function (p) { return p.doi ? 'https://doi.org/' + p.doi : (p.pmid ? 'https://pubmed.ncbi.nlm.nih.gov/' + p.pmid + '/' : ''); };
   var STOP = 'a an and are as at be by can do does for from how in is it of on or that the this to was what when which who why with you your about his her their they there these those has have had not we our using study studies here into than more between among'.split(' ');
-  var words = function (s) { return (String(s).toLowerCase().match(/[a-z0-9+\-]{3,}/g) || []).filter(function (w) { return STOP.indexOf(w) < 0; }); };
+  var words = function (s) { return (String(s).toLowerCase().match(/[a-z0-9+\-]{2,}/g) || []).filter(function (w) { return STOP.indexOf(w) < 0; }); };
   var byslug = {}; R.experts.forEach(function (x) { byslug[x.slug] = x; });
 
   function renderPick() {
