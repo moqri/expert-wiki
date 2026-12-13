@@ -116,9 +116,7 @@ def feed(ex, papers):
 def cite_name(p):
     first = p.get("first_author") or ""
     n = p.get("n_authors") or 1
-    who = first if n == 1 else (f"{first} and colleagues" if n > 2 else first)
-    if n > 2:
-        who = f"{first} et al."
+    who = first if n <= 2 else f"{first} et al."
     return f"{who} {p.get('year')}"
 
 
