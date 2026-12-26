@@ -201,7 +201,7 @@
   var corpus = function () { return corpusP || (corpusP = fetch('corpus.json').then(function (r) { return r.json(); })); };
   // eval/run.js scores localSearch() by loading the code from the STOP line below up to the showLocal definition.
   // Keep both variable names (STOP, showLocal) so the eval can find them.
-  var STOP = 'a an and are as at be by can do does for from how in is it of on or that the this to was what when which who why with you your about his her their they there these those has have had not'.split(' ');
+  var STOP = 'a an and are as at be by can do does for from how in is it of on or that the this to was what when which who why with you your about his her their they there these those has have had not any he she him its relate related relates studied study studies research researched paper papers'.split(' ');
   var words = function (s) { return (s.toLowerCase().match(/[a-z0-9+\-]{2,}/g) || []).filter(function (w) { return STOP.indexOf(w) < 0; }); };
 
   var localSearch = function (q) {
