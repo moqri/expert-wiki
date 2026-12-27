@@ -55,12 +55,13 @@ def main():
             for n, x in enumerate(authors, 1):
                 if (x.findtext("LastName") or "").lower() == last:
                     fn = (x.findtext("ForeName") or "").strip()
-                    ini = (x.findtext("Initials") or fn[:1]).strip()
                     want = a.first_name.lower()
                     bare = fn.replace(".", "").replace(" ", "")
-                    # full first name, or initials only (e.g. "RJ") starting with the right letter
+                    # full first name, or initials only (e.g. "RJ") starting with the right letter;
+                    # fall back to the Initials field when PubMed gives no ForeName at all
+                    short = bare or (x.findtext("Initials") or "").strip()
                     if (not want or fn.lower().startswith(want)
-                            or (len(bare) <= 3 and bare.isupper() and ini[:1].lower() == want[:1])):
+                            or (len(short) <= 3 and short.isupper() and short[:1].lower() == want[:1])):
                         pos = n
                         break
                     near = fn

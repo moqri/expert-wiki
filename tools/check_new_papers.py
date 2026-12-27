@@ -30,7 +30,10 @@ def matches(art, last, first):
         if (x.findtext("LastName") or "").lower() != last:
             continue
         fn = (x.findtext("ForeName") or "").replace(".", "").replace(" ", "")
-        if fn.lower().startswith(first) or (len(fn) <= 3 and fn.isupper() and fn[:1].lower() == first[:1]):
+        # Older PubMed records sometimes carry only Initials, no ForeName at all; fall back
+        # to it so the initials-only check still has something to compare.
+        short = fn or (x.findtext("Initials") or "").replace(".", "").replace(" ", "")
+        if fn.lower().startswith(first) or (len(short) <= 3 and short.isupper() and short[:1].lower() == first[:1]):
             return True
     return False
 
