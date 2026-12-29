@@ -46,7 +46,7 @@ def check(slug):
     have = {p.get("pmid") for p in json.loads((d / "papers.json").read_text())}
     pend_path = d / "pending.json"
     pending = json.loads(pend_path.read_text()) if pend_path.exists() else []
-    rejected = set(ex.get("not_mine") or [])
+    rejected = {str(pmid) for pmid in (ex.get("not_mine") or [])}
     seen = have | {p["pmid"] for p in pending} | rejected
     q = urllib.parse.urlencode({"db": "pubmed", "term": query, "reldate": 120, "datetype": "edat", "retmax": 200, "retmode": "json"})
     ids = [i for i in json.loads(get(EUTILS + "esearch.fcgi?" + q))["esearchresult"]["idlist"] if i not in seen]
